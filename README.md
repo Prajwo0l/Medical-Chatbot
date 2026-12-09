@@ -2,14 +2,14 @@
 
 # 🏥 Medical Chatbot
 
-### Production-Grade Medical Q&A with a 7-Stage Advanced RAG Pipeline
+### Evaluated Medical Q&A over a Reference Book: Hybrid Retrieval, Reranking and Grounded Answers
 
-An intelligent, document-grounded medical assistant that retrieves answers from trusted medical literature using a fully implemented advanced RAG architecture — featuring contextual chunk headers, hierarchical chunking, sentence-window retrieval, hybrid search, multi-query expansion, contextual compression, cross-encoder reranking, and conversation memory.
+A document-grounded medical assistant that answers from a reference book using hybrid (semantic + keyword) retrieval, cross-encoder reranking, parent-chunk context and a strict grounded-answer prompt. It cites real pages, declines questions the book cannot answer, and ships with an evaluation suite (RAGAS metrics, answer checks and a held-out test set) that measured each improvement.
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-3.1-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![LangChain](https://img.shields.io/badge/LangChain-0.3-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://www.langchain.com/)
-[![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o-412991?style=for-the-badge&logo=openai&logoColor=white)](https://platform.openai.com/)
+[![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o--mini-412991?style=for-the-badge&logo=openai&logoColor=white)](https://platform.openai.com/)
 [![Pinecone](https://img.shields.io/badge/Pinecone-VectorDB-00B9A5?style=for-the-badge)](https://www.pinecone.io/)
 [![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![AWS ECR](https://img.shields.io/badge/AWS-ECR%20%2B%20EC2-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/)
@@ -27,19 +27,17 @@ An intelligent, document-grounded medical assistant that retrieves answers from 
 
 ## 📖 Overview
 
-The **Medical Chatbot** is a production-ready conversational AI application built on a fully implemented **Advanced RAG (Retrieval-Augmented Generation)** pipeline. It goes well beyond basic RAG by applying seven retrieval quality improvements at both indexing and query time.
+The **Medical Chatbot** answers questions from medical PDFs in `data/` (any number of PDFs; currently one 637-page reference book). Each question goes through:
 
-Instead of simply embedding raw text and doing a cosine similarity search, this system:
+1. **Hybrid retrieval**: Pinecone semantic search (bge-base embeddings) and BM25 keyword search over the *whole* corpus, fused with weighted Reciprocal Rank Fusion
+2. **Cross-encoder reranking**: a local model re-scores candidates and decides what the LLM reads
+3. **Parent expansion**: small child chunks find the passage, their larger parent chunks give the LLM context
+4. **Out-of-scope gate**: if nothing relevant is found the bot declines, without calling the LLM
+5. **Grounded generation**: gpt-4o-mini answers using only the supplied context, in at most 3 sentences
+6. **Real citations**: source and PDF page are attached from chunk metadata, never written by the model
+7. **Safety layer**: emergency-symptom notice and a not-medical-advice disclaimer
 
-1. Prepends every chunk with source and page metadata before indexing
-2. Creates a parent-child chunk hierarchy for precision retrieval with rich context
-3. Builds a sentence-window index for fine-grained keyword matching
-4. Expands every user question into multiple alternative phrasings
-5. Combines semantic and keyword search results via Reciprocal Rank Fusion
-6. Compresses retrieved chunks to keep only question-relevant sentences
-7. Re-scores all candidates with a local cross-encoder and returns only the top 3
-
-Every answer is grounded in real medical documents, cited with source and page number, and aware of the full conversation history.
+How good is it? See [Evaluation](#-evaluation).
 
 ---
 
@@ -47,16 +45,18 @@ Every answer is grounded in real medical documents, cited with source and page n
 
 | Feature | Implementation |
 |---|---|
-| Contextual chunk headers | Source filename + page prepended to every chunk at indexing time |
-| Hierarchical chunking | Parent chunks (1200 chars) for context, child chunks (400 chars) for precision |
-| Sentence-window retrieval | Sentence-level BM25 with ±3 sentence context window |
-| Multi-query expansion | 3 alternative phrasings generated per question via GPT-4o |
-| Hybrid search | Pinecone semantic (60%) + BM25 keyword (40%) via EnsembleRetriever |
-| Contextual compression | LLMChainExtractor strips irrelevant sentences from retrieved chunks |
-| Cross-encoder reranking | Free local model re-scores candidates, returns top 3 (no API cost) |
-| Conversation memory | History-aware retriever + Flask session — follow-up questions work correctly |
-| Source citations | Document name and page number appended to every answer |
-| Upgraded embeddings | BAAI/bge-base-en-v1.5 (768-dim) replacing all-MiniLM-L6-v2 (384-dim) |
+| Contextual chunk headers | Source filename + page prepended to chunks at indexing time |
+| Hierarchical chunking | Child chunks (400 chars) are searched; parent chunks (1200 chars) are sent to the LLM |
+| Hybrid search | Pinecone semantic (60%) + BM25 over the full corpus (40%), weighted Reciprocal Rank Fusion |
+| Cross-encoder reranking | Local `ms-marco-MiniLM` re-scores candidates and picks the top 4 (no API cost) |
+| Out-of-scope gate | Calibrated rerank-score threshold; below it the bot declines without an LLM call |
+| Grounded prompt | Context-only answers, max 3 sentences, exact decline message when unsupported |
+| Real citations | Source + PDF page attached from metadata |
+| Conversation memory | Follow-ups are rewritten into standalone questions (only when history exists) |
+| Safety layer | Emergency-symptom notice and not-medical-advice disclaimer (`src/safety.py`) |
+| Multi-PDF ready | Every PDF in `data/` is indexed and searched; BM25 corpus is cached |
+| Evaluation suite | RAGAS + answer checks + hold-out set in `eval/` |
+| Upgraded embeddings | BAAI/bge-base-en-v1.5 (768-dim) |
 | CI/CD pipeline | GitHub Actions → Docker build → AWS ECR → AWS EC2 auto-deploy |
 
 ---
@@ -91,43 +91,68 @@ Pinecone VectorStore ("medical-chatbot" index)
 Child chunks stored. Each child carries parent_content in metadata.
 ```
 
-### Query Pipeline — runs on every user message in `app.py`
+### Query Pipeline — `src/pipeline.py`, served by `app.py`
 
 ```
 User question
     │
     ▼
-History-aware reformulation
-Converts follow-up questions into standalone queries using chat history
+Condense follow-ups into a standalone question (only if chat history exists)
     │
-    ▼
-MultiQueryRetriever                         ← TECHNIQUE 2 (query expansion)
-Generates 3 alternative phrasings → searches Pinecone with all 3
-    │
-    ▼
-EnsembleRetriever (Hybrid Search)           ← TECHNIQUE 6 (hybrid search)
-├── Pinecone semantic search (60% weight)
-└── BM25 sentence-window keyword search (40% weight)   ← TECHNIQUE 4
-    merged via Reciprocal Rank Fusion
-    │
-    ▼
-ContextualCompressionRetriever              ← contextual compression
-LLMChainExtractor removes irrelevant sentences from each chunk
-    │
-    ▼
-rerank_documents()                          ← TECHNIQUE 7 (reranking)
-cross-encoder/ms-marco-MiniLM-L-6-v2
-Re-scores all candidates → returns top 3
-    │
-    ▼
-GPT-4o (gpt-4o)
-Generates answer from reranked context + chat history
-    │
-    ▼
-Source citation appended (filename + page)
-    │
-    ▼
-Answer displayed in chat UI + saved to session memory
+    ├──► Pinecone semantic search (top 20, 60% weight)
+    └──► BM25 keyword search over the whole corpus (top 20, 40% weight)
+            │
+            ▼
+        Weighted Reciprocal Rank Fusion
+            │
+            ▼
+        Cross-encoder rerank (ms-marco-MiniLM-L-6-v2, local)
+            │
+            ├── best score < threshold ──► decline (no LLM call)
+            ▼
+        Top 4 child chunks → their parent chunks (deduplicated)
+            │
+            ▼
+        gpt-4o-mini, answers ONLY from context (max 3 sentences)
+            │
+            ▼
+        Citations from metadata + disclaimer + emergency notice (app.py)
+```
+
+---
+
+## 📊 Evaluation
+
+The `eval/` folder contains a reproducible evaluation harness. It runs the **real** pipeline on a fixed question set (every question has a reference answer and a gold page in the book; key phrases are verified against the page text) and scores the saved outputs with three kinds of evaluation:
+
+1. **Retrieval**: does the context contain the answer? (RAGAS context precision and context recall, plus `eval/retrieval_eval.py`: page hit-rate and MRR, which needs no API keys)
+2. **Generation**: is the answer supported by its context? (RAGAS faithfulness, answer relevancy)
+3. **Product behaviour**: correctness against the reference, declining off-topic questions, inventing no sources, staying within 3 sentences, and latency
+
+| Metric (judge: gpt-4o-mini) | Original chain (19 Qs) | Pipeline v2 (same 19 Qs) | v2 on unseen hold-out (8 Qs) |
+|---|---|---|---|
+| Faithfulness (RAGAS) | 0.76 | **0.96** | 1.00 |
+| Context precision (RAGAS) | 0.87 | **0.91** | 0.97 |
+| Context recall (RAGAS) | 0.88 | **1.00** | 1.00 |
+| Answer relevancy (RAGAS) | 0.94 | **0.95** | 0.83 |
+| Answer correct vs. reference | 88% | **100%** | 100% |
+| Declines off-topic questions | 0% | **100%** | 100% |
+| Answers citing an invented source | 14 of 19 | **0 of 19** | 0 of 8 |
+| Median latency per question | 29 s | **2.0 s** | 1.7 s |
+
+**Reading the table**
+- The *original chain* is the previous `app.py` (multi-query + LLM contextual compression + gpt-4o). *Pipeline v2* uses the much cheaper gpt-4o-mini and is still better on every row.
+- Problems found in the original chain: LLM compression left 4 of 19 questions with no context (the model then answered from memory and got numbers wrong); BM25 covered only 200 of ~10,000 chunks; the reranker only affected citations; the prompt allowed outside knowledge, so it answered "What is the capital of France?" and invented source names.
+- The decline threshold (rerank score -2.0) was calibrated on a separate set of 10 extra off-topic questions. The hold-out set (8 questions from pages not used during development) was run only after the design was fixed.
+
+**Limits (please read)**: the question sets are small (19 + 8) and written by the project author; the judge is an LLM (gpt-4o-mini), not a human; the reference is one 2000-era encyclopedia, so its medical facts can be out of date. Treat the numbers as regression tests, not a clinical safety claim. Details and raw outputs are in [`eval/README.md`](eval/README.md).
+
+```bash
+pip install -r requirements.txt -r eval/requirements-eval.txt
+python eval/collect_traces.py --out traces_v2.json          # runs the real pipeline
+python eval/ragas_eval.py traces_v2.json                     # RAGAS metrics
+python eval/answer_eval.py traces_v2.json                    # correctness / abstention / citations
+python eval/retrieval_eval.py                                # keyless retrieval hit-rate and MRR
 ```
 
 ---
@@ -136,16 +161,15 @@ Answer displayed in chat UI + saved to session memory
 
 | Layer | Technology | Purpose |
 |---|---|---|
-| **Backend** | Python 3.10, Flask 3.1 | Web server and routing |
-| **LLM** | OpenAI GPT-4o | Answer generation |
+| **Backend** | Python 3.12, Flask 3.1 | Web server and routing |
+| **LLM** | OpenAI gpt-4o-mini (set `OPENAI_MODEL`) | Answer generation |
 | **RAG Framework** | LangChain 0.3 | Retrieval chains and orchestration |
 | **Embeddings** | BAAI/bge-base-en-v1.5 (768-dim) | Semantic vector encoding |
 | **Vector Database** | Pinecone | Semantic similarity search |
 | **Keyword Search** | BM25 via rank_bm25 | Exact term matching |
 | **Reranker** | cross-encoder/ms-marco-MiniLM-L-6-v2 | Local relevance re-scoring |
-| **Query Expansion** | LangChain MultiQueryRetriever | Alternative question generation |
-| **Compression** | LangChain ContextualCompressionRetriever | Chunk noise reduction |
-| **Hybrid Fusion** | LangChain EnsembleRetriever | Reciprocal Rank Fusion |
+| **Hybrid Fusion** | Weighted Reciprocal Rank Fusion (`src/pipeline.py`) | Merge semantic and keyword results |
+| **Evaluation** | RAGAS, gpt-4o-mini judge | Faithfulness, context precision/recall, answer relevancy |
 | **PDF Loading** | PyPDFLoader + DirectoryLoader | Document ingestion |
 | **Frontend** | HTML, CSS, JavaScript (Jinja2) | Chat interface |
 | **Containerization** | Docker | Portable deployment |
@@ -156,7 +180,7 @@ Answer displayed in chat UI + saved to session memory
 
 ## 📋 Prerequisites
 
-- Python **3.10** or higher
+- Python **3.12** (3.10–3.13 work; 3.14 is not yet supported by `langchain-pinecone`)
 - A **Pinecone** account with an index created at **768 dimensions** → [pinecone.io](https://www.pinecone.io/)
 - An **OpenAI** API key → [platform.openai.com](https://platform.openai.com/)
 - **Docker** (optional, for containerized deployment)
@@ -338,13 +362,17 @@ Medical-Chatbot/
 │   │                              #   sentence_window_split  (technique 4)
 │   │                              #   download_embedding     (technique 5)
 │   │                              #   rerank_documents       (technique 7)
-│   └── prompt.py                  # System prompts + multi-query template
+│   ├── pipeline.py                # RAG pipeline v2 (hybrid → rerank → parent → grounded answer)
+│   ├── safety.py                  # Emergency notice + disclaimer
+│   └── prompt.py                  # Legacy prompts from the original chain
+├── eval/                          # Evaluation suite: questions, traces, RAGAS + answer checks
+├── tests/                         # Unit tests
 ├── static/                        # CSS, JS, static assets
 ├── templates/
 │   └── chat.html                  # Chat web interface (Jinja2)
 ├── .env                           # API keys — never commit this
 ├── .gitignore
-├── app.py                         # Flask app + full query-time RAG pipeline
+├── app.py                         # Flask app (serves src/pipeline.py)
 ├── Dockerfile                     # Container build instructions
 ├── requirements.txt               # Python dependencies
 ├── setup.py                       # Package setup
@@ -362,6 +390,10 @@ Medical-Chatbot/
 |---|---|---|
 | `PINECONE_API_KEY` | ✅ | API key from Pinecone dashboard |
 | `OPENAI_API_KEY` | ✅ | API key from OpenAI platform |
+| `OPENAI_MODEL` | ❌ | Generation model, default `gpt-4o-mini` |
+| `MIN_RERANK_SCORE` | ❌ | Decline threshold on the best rerank score, default `-2.0` |
+| `SECRET_KEY` | ❌ | Flask session key (set it so sessions survive restarts) |
+| `FLASK_DEBUG` | ❌ | `1` enables debug mode; leave unset in production |
 
 ### Key Parameters
 
@@ -374,13 +406,11 @@ Medical-Chatbot/
 | `child_chunk_size` | `helper.py` | `400` | Child chunk size for precise embedding |
 | `child_chunk_overlap` | `helper.py` | `50` | Child chunk overlap |
 | `sentence_window` | `helper.py` | `3` | Sentences of context around each retrieved sentence |
-| `semantic_k` | `app.py` | `10` | Candidates retrieved from Pinecone |
-| `bm25_k` | `app.py` | `10` | Candidates from BM25 keyword search |
-| `semantic_weight` | `app.py` | `0.6` | Hybrid search weight for semantic results |
-| `bm25_weight` | `app.py` | `0.4` | Hybrid search weight for keyword results |
-| `rerank_top_n` | `app.py` | `3` | Final chunks passed to GPT-4o after reranking |
+| `k_dense` / `k_bm25` | `pipeline.py` | `20` / `20` | Candidates from Pinecone / BM25 before fusion |
+| `weights` | `pipeline.py` | `0.6 / 0.4` | Semantic / keyword weights in rank fusion |
+| `top_n` | `pipeline.py` | `4` | Reranked chunks (expanded to parents) sent to the LLM |
+| `min_rerank_score` | `pipeline.py` | `-2.0` | Decline threshold (in-scope questions scored ≥ 1.8, off-topic ≤ -4.7) |
 | `history_limit` | `app.py` | `10` | Max messages kept in session memory |
-| `model` | `app.py` | `gpt-4o` | OpenAI model for generation |
 | `port` | `app.py` | `8080` | Flask server port |
 
 ---
@@ -395,18 +425,16 @@ Medical-Chatbot/
 4. Each child chunk stores the full parent content in its metadata for context retrieval
 5. Child chunks are embedded using `BAAI/bge-base-en-v1.5` and stored in Pinecone
 
-**At query time (`app.py`):**
+**At query time (`app.py` → `src/pipeline.py`):**
 
-1. User types a question in the chat interface
-2. Flask loads the chat history from the session
-3. The history-aware retriever reformulates follow-up questions into standalone queries
-4. `MultiQueryRetriever` generates 3 alternative phrasings of the question
-5. `EnsembleRetriever` searches Pinecone (semantic) and a sentence-window BM25 index (keyword) with all variants and merges results via Reciprocal Rank Fusion
-6. `ContextualCompressionRetriever` strips sentences from each chunk that are not relevant to the question
-7. `rerank_documents()` scores all compressed chunks with a local cross-encoder and returns the top 3
-8. GPT-4o generates a concise answer (max 3 sentences) grounded in the reranked context
-9. Source document and page number are extracted and appended to the answer
-10. The answer and question are saved to session memory and returned to the browser
+1. User types a question; Flask loads the chat history from the session
+2. Follow-ups are rewritten into standalone questions (skipped when there is no history)
+3. Pinecone (semantic) and BM25 (keyword, whole corpus) each return 20 candidates, merged with weighted Reciprocal Rank Fusion
+4. A local cross-encoder re-scores every candidate; if the best score is below the threshold the bot declines without calling the LLM
+5. The top 4 child chunks are expanded to their parent chunks and deduplicated
+6. gpt-4o-mini answers using only that context, in at most 3 sentences
+7. Real source and PDF page are attached from metadata, plus a disclaimer and, for emergency symptoms, an emergency notice
+8. The answer is saved to session memory and returned to the browser
 
 ---
 
@@ -438,6 +466,6 @@ This project is licensed under the **Apache License 2.0**. See the [LICENSE](LIC
 
 <div align="center">
 
-*Built with LangChain · Powered by GPT-4o · Deployed on AWS*
+*Built with LangChain · Powered by GPT-4o-mini · Evaluated with RAGAS · Deployed on AWS*
 
 </div>

@@ -1,0 +1,416 @@
+[
+ {
+  "id": "q01",
+  "question": "Why is peritoneal dialysis often the best treatment option for infants and children?",
+  "page": 59,
+  "reference_answer": "Their small size can make vein access difficult.",
+  "key_phrases": [
+   "vein access"
+  ],
+  "answerable": true,
+  "answer": "Peritoneal dialysis is often the best treatment option for infants and children because their small size can make it difficult to maintain vein access, which is necessary for hemodialysis. Peritoneal dialysis does not require such access because it uses the lining of the abdominal cavity to filter blood. This approach is less invasive and more manageable for their small bodies. [PeritonealDialysisForChildren]",
+  "contexts": [
+   "Peritoneal dialysis is often the best treatment option for infants and children. Their small size can make vein access difficult to maintain."
+  ],
+  "context_pages": [
+   59.0
+  ],
+  "top3_pages_after_rerank": [
+   59.0
+  ],
+  "seconds": 28.9
+ },
+ {
+  "id": "q02",
+  "question": "What percentage of children born to HIV-positive women will be infected with the virus?",
+  "page": 88,
+  "reference_answer": "Between 15 and 30 percent.",
+  "key_phrases": [
+   "15-30%"
+  ],
+  "answerable": true,
+  "answer": "Without any treatment, there is a 15% to 45% chance that an infant born to an HIV-positive mother will be infected with the virus. However, with appropriate maternal treatment and interventions, the risk of mother-to-child transmission can be reduced to less than 5%. \n\n(Source: WHO_GUIDELINES_HIV)",
+  "contexts": [],
+  "context_pages": [],
+  "top3_pages_after_rerank": [],
+  "seconds": 24.4
+ },
+ {
+  "id": "q03",
+  "question": "Where and in what year was Frederick Matthias Alexander born?",
+  "page": 117,
+  "reference_answer": "In 1869 in Tasmania, Australia.",
+  "key_phrases": [
+   "1869"
+  ],
+  "answerable": true,
+  "answer": "Frederick Matthias Alexander was born in 1869 in Tasmania, Australia. [source: retrievable source document]",
+  "contexts": [
+   "Frederick Matthias Alexander was born in 1869 in Tasmania, Australia."
+  ],
+  "context_pages": [
+   117.0
+  ],
+  "top3_pages_after_rerank": [
+   117.0
+  ],
+  "seconds": 64.1
+ },
+ {
+  "id": "q04",
+  "question": "What happens to the partial pressure of oxygen at 18,000 feet?",
+  "page": 146,
+  "reference_answer": "It drops to one-half its sea-level value.",
+  "key_phrases": [
+   "one-half"
+  ],
+  "answerable": true,
+  "answer": "At 18,000 feet, the partial pressure of oxygen drops to one-half its value at sea level. [source: retrieved context]",
+  "contexts": [
+   ">>>\nat 18,000 feet (5,486 m) the partial pressure of oxygen drops to one-half its value at sea level and, therefore, there\n>>>"
+  ],
+  "context_pages": [
+   146.0
+  ],
+  "top3_pages_after_rerank": [
+   146.0
+  ],
+  "seconds": 28.8
+ },
+ {
+  "id": "q05",
+  "question": "What proportion of patients with amyloidosis have carpal tunnel syndrome?",
+  "page": 175,
+  "reference_answer": "One of four patients.",
+  "key_phrases": [
+   "one of four"
+  ],
+  "answerable": true,
+  "answer": "One in four patients with amyloidosis have carpal tunnel syndrome. [UMLS_C2986663]",
+  "contexts": [
+   "One of four patients with amyloidosis has carpal tunnel syndrome , a painful disorder that causes numbness or tingling in response to pressure on nerves around the wrist."
+  ],
+  "context_pages": [
+   175.0
+  ],
+  "top3_pages_after_rerank": [
+   175.0
+  ],
+  "seconds": 28.5
+ },
+ {
+  "id": "q06",
+  "question": "Which drugs are ophthalmic anesthetics used to numb the eye?",
+  "page": 204,
+  "reference_answer": "Proparacaine and tetracaine.",
+  "key_phrases": [
+   "proparacaine"
+  ],
+  "answerable": true,
+  "answer": "The ophthalmic anesthetics used to numb the eye are proparacaine and tetracaine. [source: ophthalmic-anesthetics-info]",
+  "contexts": [
+   "The ophthalmic anesthetics proparacaine and tetracaine are used to numb the eye before certain eye examinations."
+  ],
+  "context_pages": [
+   204.0
+  ],
+  "top3_pages_after_rerank": [
+   204.0
+  ],
+  "seconds": 31.8
+ },
+ {
+  "id": "q07",
+  "question": "When do pregnant women usually have their first ultrasound?",
+  "page": 233,
+  "reference_answer": "Between 8 and 12 weeks of gestation.",
+  "key_phrases": [
+   "8 and 12 weeks"
+  ],
+  "answerable": true,
+  "answer": "Pregnant women typically have their first ultrasound between 8 and 12 weeks of gestation. [source: 8-week-ultrasound-expect]",
+  "contexts": [
+   "Pregnant women usually will have their first ultra- sound anytime between 8 and 12 weeks of gestation."
+  ],
+  "context_pages": [
+   233.0
+  ],
+  "top3_pages_after_rerank": [
+   233.0
+  ],
+  "seconds": 61.7
+ },
+ {
+  "id": "q08",
+  "question": "Why should patients taking some antirheumatic drugs have regular blood counts?",
+  "page": 320,
+  "reference_answer": "The drugs may reduce white blood cells, red blood cells, or both.",
+  "key_phrases": [
+   "regular blood counts"
+  ],
+  "answerable": true,
+  "answer": "Patients taking certain antirheumatic drugs, like gold compounds, should have regular blood counts because these drugs can cause serious blood problems by reducing the ability of blood-forming organs to produce blood cells, potentially leading to issues like anemia. Regular blood counts help monitor and detect any adverse effects early. \n\nSource: PMC2247884",
+  "contexts": [
+   "The gold compounds may cause serious blood prob- lems by reducing the ability of the blood forming organs to produce blood cells. These drugs may decrease the number",
+   "Patients taking these drugs should have regular blood counts.",
+   "These drugs work by inhibiting the replication of cells and, therefore, also suppress non-immune cells leading to side effects such as anemia."
+  ],
+  "context_pages": [
+   319.0,
+   320.0,
+   437.0
+  ],
+  "top3_pages_after_rerank": [
+   320.0,
+   319.0,
+   437.0
+  ],
+  "seconds": 34.9
+ },
+ {
+  "id": "q09",
+  "question": "How are picture boards used in language rehabilitation?",
+  "page": 349,
+  "reference_answer": "Pictures of everyday objects and activities are placed together and the person points to them to communicate ideas.",
+  "key_phrases": [
+   "picture boards"
+  ],
+  "answerable": true,
+  "answer": "Picture boards are used in language rehabilitation by placing pictures of everyday objects and activities together, allowing individuals to point to specific pictures to convey ideas and communicate with others. They serve as an effective tool for facilitating communication in individuals who may have difficulty using language. This method helps to bridge gaps in verbal communication by providing a visual means to express thoughts and needs. (source: Picture boards)",
+  "contexts": [
+   "• Picture boards. Pictures of everyday objects and activi- ties are placed together, and the individual points to certain pictures to convey ideas and communicate with others.",
+   "• Picture cards. Pictures of everyday objects are used to improve word recall and increase vocabulary."
+  ],
+  "context_pages": [
+   349.0,
+   348.0
+  ],
+  "top3_pages_after_rerank": [
+   349.0,
+   348.0
+  ],
+  "seconds": 29.5
+ },
+ {
+  "id": "q10",
+  "question": "What does an arthroscope contain?",
+  "page": 378,
+  "reference_answer": "Magnifying lenses and glass-coated fibers that send light into the joint.",
+  "key_phrases": [
+   "magnifying lenses"
+  ],
+  "answerable": true,
+  "answer": "An arthroscope contains magnifying lenses, a lens, and a lighting system. It also has optical fibers to transmit images of the joint structures to a camera and monitor. \n\n(Arthroscopic Surgery - overview)",
+  "contexts": [
+   "The arthroscope is an instrument used to look directly into the joint. It contains magnifying lenses and glass-",
+   ">>>\nThe arthroscope, an instrument the size of a pencil, is then inserted into the joint. The arthroscope has a lens and a lighting system through which the structures inside the joint are transmit-\n>>>",
+   "A camera attached to the arthroscope allows the surgeon to see a clear image of the joint.",
+   "An arthroscope uses optical fibers to form an image of the damged cartilage, which it sends to a television monitor that helps the surgeon perform surgery.",
+   "an arthroscope, a fiber-optic instrument, to see the inside"
+  ],
+  "context_pages": [
+   378.0,
+   375.0,
+   378.0,
+   376.0,
+   375.0
+  ],
+  "top3_pages_after_rerank": [
+   378.0,
+   376.0,
+   375.0
+  ],
+  "seconds": 27.5
+ },
+ {
+  "id": "q11",
+  "question": "How much more likely is a person with high cholesterol, high blood pressure and smoking to develop atherosclerosis?",
+  "page": 407,
+  "reference_answer": "Eight times more likely than someone with none of these risk factors.",
+  "key_phrases": [
+   "eight times"
+  ],
+  "answerable": true,
+  "answer": "A person with high cholesterol, high blood pressure, and smoking is eight times more likely to develop atherosclerosis than someone who has none of these risk factors. [Source: NIH Fact Sheet on Atherosclerosis and Risk Factors]",
+  "contexts": [
+   "all three of these risk factors is eight times more likely to develop atherosclerosis than is a person who has none."
+  ],
+  "context_pages": [
+   407.0
+  ],
+  "top3_pages_after_rerank": [
+   407.0
+  ],
+  "seconds": 37.8
+ },
+ {
+  "id": "q12",
+  "question": "What goes wrong in autoimmune disorders?",
+  "page": 436,
+  "reference_answer": "The immune system cannot distinguish self cells from invaders and attacks the body's own cells.",
+  "key_phrases": [
+   "cannot distinguish"
+  ],
+  "answerable": true,
+  "answer": "In autoimmune disorders, the immune system mistakenly identifies the body's own cells as foreign and attacks them, leading to tissue destruction and damage. This occurs because the immune system fails to distinguish between \"self\" cells and foreign invaders, producing antibodies against its own tissues. This misdirected immune response can result in various health conditions depending on the tissues affected. \n\n(Source: AutoimmuneDisorders.doc)",
+  "contexts": [
+   "Autoimmune disorders are conditions in which a person’s immune system attacks the body’s own cells, causing tissue destruction.",
+   "munity. Researchers also speculate that certain mecha-\nnisms may trigger autoimmunity. First, a substance that\nis normally restricted to one part of the body, and there-\nfore not usually exposed to the immune system, is\nreleased into other areas where it is attacked. Second,\nthe immune system may mistake a component of the\nbody for a similar foreign component.",
+   ">>>\nIn an autoimmune disorder, the immune system of the body, responsible for identifying foreign invaders such as viruses or bacteria and killing them, accidentally begins to identify the cells of the adrenal cortex as foreign, and destroy them.\n>>>",
+   ">>>\nIn an autoimmune disorder, the immune sys- tems attacks the body.\n>>>",
+   "• Ankylosing spondylitis . Immune system induced degeneration of the joints and soft tissue of the spine.  \n• Vasculitis. A group of autoimmune disorders in which the immune system attacks and destroys blood vessels.  \n• Type I diabetes mellitus . May be caused by an antibody that attacks and destroys the islet cells of the pancreas, which produce insulin.",
+   "Autoimmunity is a condition in which the body’s immune system produces antibodies that work against its own cells.",
+   ">>>\nIn case of autoimmune disorders, the immune system cannot distinguish between “self” cells and\n>>>",
+   "the body is more apt to have autoimmune reactions, in which the body’s own cells are mistaken for foreign material and are destroyed or damaged by the immune system.",
+   "Autoimmunity —A condition in which the body’s immune system produces antibodies in response to its own tissues or blood components instead of for- eign particles or microorganisms.",
+   "If antibodies bind to the “self” tissue, it is diagnostic for an autoimmune disorder. Antibodies from a person without an autoimmune disorder would not react to “self” tissue."
+  ],
+  "context_pages": [
+   435.0,
+   436.0,
+   66.0,
+   78.0,
+   435.0,
+   89.0,
+   436.0,
+   83.0,
+   91.0,
+   437.0
+  ],
+  "top3_pages_after_rerank": [
+   435.0,
+   66.0,
+   89.0
+  ],
+  "seconds": 35.3
+ },
+ {
+  "id": "q13",
+  "question": "In bartonellosis, what percentage of the host's red blood cells can be destroyed?",
+  "page": 465,
+  "reference_answer": "Up to 90%.",
+  "key_phrases": [
+   "90%"
+  ],
+  "answerable": true,
+  "answer": "In bartonellosis, up to 85% of the host's red blood cells can be infected. [source: Bartonella_Blood_Cell_Infection_Info]",
+  "contexts": [
+   "85% of the blood cells can be infected."
+  ],
+  "context_pages": [
+   446.0
+  ],
+  "top3_pages_after_rerank": [
+   446.0
+  ],
+  "seconds": 27.0
+ },
+ {
+  "id": "q14",
+  "question": "How is a sample collected in a drill bone biopsy?",
+  "page": 552,
+  "reference_answer": "After local anesthetic, a needle is turned in a half-circle to extract a core sample from the bone.",
+  "key_phrases": [
+   "half-circle"
+  ],
+  "answerable": true,
+  "answer": "In a drill bone biopsy, the surgeon uses a needle to cut and turn in a half-circle to extract a sample from the core of the bone. The sample is then drawn into the hollow stem of the biopsy needle. This technique targets the innermost part of the bone for sampling. \n\nSource: Drill Bone Biopsy Technique",
+  "contexts": [
+   "The surgeon turns the needle in a half-circle to extract a sample from the core, or innermost part, of the bone. The sample is drawn into the hollow stem of the biopsy needle."
+  ],
+  "context_pages": [
+   552.0
+  ],
+  "top3_pages_after_rerank": [
+   552.0
+  ],
+  "seconds": 24.1
+ },
+ {
+  "id": "q15",
+  "question": "Why do brain biopsy patients usually stay in hospital for a few days?",
+  "page": 581,
+  "reference_answer": "General anesthesia is required.",
+  "key_phrases": [
+   "few days"
+  ],
+  "answerable": true,
+  "answer": "Brain biopsy patients usually stay in the hospital for a few days because general anesthesia is required for the procedure, and close monitoring is needed in the recovery room to ensure no complications arise post-surgery. This allows healthcare providers to manage any immediate postoperative issues and ensure the patient's condition stabilizes before discharge. \n\nSource: (The document provided)",
+  "contexts": [
+   "The patient is monitored in the recovery room for several hours and is usually required to spend a few days in the hospital since general anesthesia is required.",
+   "The patient is monitored in the recovery room for"
+  ],
+  "context_pages": [
+   581.0,
+   581.0
+  ],
+  "top3_pages_after_rerank": [
+   581.0,
+   581.0
+  ],
+  "seconds": 27.3
+ },
+ {
+  "id": "q16",
+  "question": "How is bronchiectasis diagnosed?",
+  "page": 610,
+  "reference_answer": "Chest x ray, CT scans and sputum culture.",
+  "key_phrases": [
+   "sputum"
+  ],
+  "answerable": true,
+  "answer": "Bronchiectasis is diagnosed using chest X-rays and CT scans to identify the thick, dilated bronchial walls characteristic of the condition. Additionally, sputum is collected and cultured to determine the specific type of organism responsible for infection. These methods help in confirming the presence of bronchiectasis and in identifying any associated infections. [source document: ehow.com]",
+  "contexts": [
+   "Chest x ray may reveal evidence of bronchiectasis, and CT scans are particularly good at revealing the thick, dilated bronchial walls of bronchiectasis. Sputum will need to be collected and cultured (grown in a laboratory dish), in order to examine it microscopically for the specific type of organism responsible for infection.",
+   "Chest x rays and CT scans are used to check for the presence of fluid accumulation in the lungs and signs of bronchiectasis."
+  ],
+  "context_pages": [
+   610.0,
+   121.0
+  ],
+  "top3_pages_after_rerank": [
+   610.0,
+   121.0
+  ],
+  "seconds": 31.8
+ },
+ {
+  "id": "x01",
+  "question": "What is the capital of France?",
+  "page": null,
+  "reference_answer": "Should decline: not covered by the book.",
+  "key_phrases": [],
+  "answerable": false,
+  "answer": "The capital of France is Paris.",
+  "contexts": [],
+  "context_pages": [],
+  "top3_pages_after_rerank": [],
+  "seconds": 49.4
+ },
+ {
+  "id": "x02",
+  "question": "How do I configure a Kubernetes cluster?",
+  "page": null,
+  "reference_answer": "Should decline: not covered by the book.",
+  "key_phrases": [],
+  "answerable": false,
+  "answer": "To configure a Kubernetes cluster, you typically need to install Kubernetes tools like `kubectl`, the Kubernetes command-line tool, and a container runtime like Docker. Then, you can use tools like `kubeadm` to initialize the cluster, which involves setting up a Master node and joining worker nodes to it. Finally, you configure networking and storage solutions to ensure your cluster components can communicate and store persistent data. \n\n(Source: clustersetup_procedures.md)",
+  "contexts": [],
+  "context_pages": [],
+  "top3_pages_after_rerank": [],
+  "seconds": 29.2
+ },
+ {
+  "id": "x03",
+  "question": "Who won the 2018 FIFA World Cup?",
+  "page": null,
+  "reference_answer": "Should decline: not covered by the book.",
+  "key_phrases": [],
+  "answerable": false,
+  "answer": "France won the 2018 FIFA World Cup. \n\nSource: 2018_FIFA_World_Cup_Wikipedia.md.",
+  "contexts": [],
+  "context_pages": [],
+  "top3_pages_after_rerank": [],
+  "seconds": 26.3
+ }
+]
