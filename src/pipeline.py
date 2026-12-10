@@ -44,7 +44,7 @@ SYSTEM_PROMPT = (
     "or general statements that are not written in the context. "
     "Answer in at most 3 sentences. Do not mention source names or page numbers; "
     "citations are added separately. If sources in the context disagree, follow the MedlinePlus "
-    "source, which is more recent than the reference book.\n\nContext:\n{context}"
+    "source, which is more recent than the reference book and the dated guidelines.\n\nContext:\n{context}"
 )
 
 CONDENSE_PROMPT = (
@@ -83,6 +83,20 @@ def rrf(rankings, weights, c: int = 60):
     return [item[t] for t in sorted(score, key=score.get, reverse=True)]
 
 
+def order_for_reading(parents, query: str):
+    """A MedlinePlus topic that the question names goes first.
+
+    When the older book disagreed with it, gpt-4o-mini followed whichever it read first, whatever the
+    prompt said. Moving every MedlinePlus passage first was too blunt: passages on related topics
+    pushed the one holding the answer down, and a follow-up question was declined."""
+    q = query.lower()
+
+    def named(p):
+        return p["label"].startswith("MedlinePlus") and (p["title"] or "").lower() in q
+
+    return sorted(parents, key=lambda p: not named(p))
+
+
 @lru_cache(maxsize=1)
 def _reranker():
     return get_reranker()
@@ -107,7 +121,7 @@ class RAGPipeline:
         # A timeout matters in production: without one a stalled API call hangs the request forever.
         self.llm = ChatOpenAI(model=model or os.getenv("OPENAI_MODEL", "gpt-4o-mini"), temperature=0,
                               timeout=30, max_retries=2)
-        self.sources = sources or os.getenv("SOURCES", "book,medlineplus,genetics").split(",")
+        self.sources = sources or os.getenv("SOURCES", "book,medlineplus,genetics,guides").split(",")
         self.embeddings = download_embedding()
         self.stores = [PineconeVectorStore.from_existing_index(
             embedding=self.embeddings, index_name=index_name, namespace=NAMESPACES[name]) for name in self.sources]
@@ -160,6 +174,10 @@ class RAGPipeline:
             page = m.get("page_number")
             if m.get("doc_type") == "medlineplus":
                 label, cite = "MedlinePlus (current)", f"MedlinePlus: {m['title']} ({m['url']})"
+            elif m.get("doc_type") == "guide":
+                year = int(m["year"])  # Pinecone returns numbers as floats
+                label = f"US government guideline published {year}"
+                cite = f"{m['title']} ({year}), PDF page {int(page) + 1} ({m['url']})"
             else:
                 name = source_name(m.get("source", ""))
                 pdf_page = f", PDF page {int(page) + 1}" if page not in (None, "") else ""
@@ -199,7 +217,8 @@ class RAGPipeline:
                   "context_titles": [p["title"] for p in parents], "citations": citations}
         if not parents or top_score < self.min_rerank_score:
             return {**result, "answer": NO_ANSWER, "abstained": True, "citations": []}
-        context = "\n\n".join(f"[{p['label']}]\n{p['text']}" for p in parents)
+        ordered = order_for_reading(parents, query)
+        context = "\n\n".join(f"[{p['label']}]\n{p['text']}" for p in ordered)
         reply = self.llm.invoke(self.prompt.format_messages(context=context, question=query)).content.strip()
         abstained = reply.startswith(NO_ANSWER[:40])
         if not abstained and unsupported_numbers(reply, result["contexts"], query):

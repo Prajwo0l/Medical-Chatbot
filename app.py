@@ -52,16 +52,16 @@ def chat():
         return "Please type a question."
     if len(msg) > g.MAX_CHARS:
         return f"That question is too long. Please keep it under {g.MAX_CHARS} characters."
-    if g.is_crisis(msg):  # fixed reply: never rate limited, never sent to a model
-        app.logger.warning("crisis_reply")
-        return g.CRISIS_REPLY
-    if g.is_personal_dosing(msg):  # never quote a dose to a person: fixed reply
-        app.logger.info("dosing_reply")
-        return g.DOSING_NOTICE
-    if not limiter.allow(request.remote_addr or "unknown"):
-        return "Too many questions right now. Please wait a minute and try again.", 429
+    action, reply, question = g.screen(msg)  # rules: free, never rate limited
+    if action == "answer":
+        if not limiter.allow(request.remote_addr or "unknown"):
+            return "Too many questions right now. Please wait a minute and try again.", 429
+        action, reply, question = g.screen(msg, llm=pipeline.llm)  # rate limited: it costs money
+    if action != "answer":
+        app.logger.warning("guardrail=%s", action)
+        return reply
 
-    msg = g.redact(msg)
+    msg = question  # injection sentences removed, contact details redacted
     history = session.get("chat_history", [])
     try:
         result = answer_for(msg, history)

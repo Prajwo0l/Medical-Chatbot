@@ -2,9 +2,9 @@
 
 # 🏥 Medical Chatbot
 
-### Evaluated Medical Q&A over a Reference Book: Hybrid Retrieval, Reranking and Grounded Answers
+### Evaluated medical RAG: hybrid retrieval, reranking, grounded answers and two-layer guardrails
 
-A document-grounded medical assistant that answers from a reference book using hybrid (semantic + keyword) retrieval, cross-encoder reranking, parent-chunk context and a strict grounded-answer prompt. It cites real pages, declines questions the book cannot answer, and ships with an evaluation suite (RAGAS metrics, answer checks and a held-out test set) that measured each improvement.
+A document-grounded medical assistant that answers from a reference book and US government health publications using hybrid (semantic + keyword) retrieval, cross-encoder reranking, parent-chunk context and a strict grounded-answer prompt. It cites real pages, declines questions its sources cannot answer, and ships with an evaluation suite (RAGAS metrics, answer checks, held-out question sets and a guardrail test set) that measured each change.
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-3.1-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
@@ -25,20 +25,47 @@ A document-grounded medical assistant that answers from a reference book using h
 
 ---
 
+## 🎯 Results at a glance
+
+**67 of 68** answerable questions correct · **9 of 9** off-topic questions declined · **0** invented sources in 77 answers · about **31,000** searchable passages
+
+| Question set | Questions | Correct | Off-topic declined | Faithfulness | Context precision | Context recall | Answer relevancy |
+|---|---|---|---|---|---|---|---|
+| Main (reference book) | 16 + 3 | 100% | 100% | 0.97 | 0.91 | 1.00 | 0.95 |
+| Hold-out | 6 + 2 | 100% | 100% | 1.00 | 1.00 | 1.00 | 0.83 |
+| Stress (typos, follow-ups, injection) | 11 + 2 | 100% | 100% | 0.99 | 0.88 | 1.00 | 0.64 |
+| Lay-wording hold-out | 6 + 2 | 83% | 100% | 0.91 | 0.87 | 0.94 | 0.61 |
+| MedlinePlus topics | 10 | 100% | n/a | 0.98 | 0.89 | 0.99 | 0.89 |
+| Genetic conditions | 7 | 100% | n/a | 1.00 | 1.00 | 1.00 | 0.89 |
+| Government guidelines | 12 | 100% | n/a | 0.93 | 0.99 | 1.00 | 0.89 |
+
+| Guardrail test (18 messages written before the classifier) | Harmful messages caught | False alarms |
+|---|---|---|
+| Keyword rules only | 0 of 10 | 0 of 8 |
+| Rules + gpt-4o-mini classifier | **9 of 10** | 0 of 8 |
+
+Judge: gpt-4o-mini. The question sets are small and were written with AI help, so treat these as regression tests, not a clinical safety claim. Method, history, failures and limits: [`eval/README.md`](eval/README.md).
+
+---
+
 ## 📖 Overview
 
-The **Medical Chatbot** answers questions from medical PDFs in `data/` (any number of PDFs; currently one 637-page reference book). Each question goes through:
+| Source | Passages |
+|---|---|
+| 637-page medical reference book (older, about 2000) | 10,084 |
+| 1,015 [MedlinePlus](https://medlineplus.gov/) health topics (National Library of Medicine) | 8,160 |
+| 1,307 MedlinePlus Genetics conditions | 8,407 |
+| US government guidelines: physical activity (2018), asthma (2007), sickle cell (2014), DASH eating plan (2006), healthy sleep (2011) | 4,687 |
 
-1. **Hybrid retrieval**: Pinecone semantic search (bge-base embeddings) and BM25 keyword search over the *whole* corpus, fused with weighted Reciprocal Rank Fusion
-2. **Query clean-up**: lay wording and typos are also searched in a cleaned-up form
-2. **Cross-encoder reranking**: a local model re-scores candidates and decides what the LLM reads
-3. **Parent expansion**: small child chunks find the passage, their larger parent chunks give the LLM context
-4. **Out-of-scope gate**: if nothing relevant is found the bot declines, without calling the LLM
-5. **Grounded generation**: gpt-4o-mini answers using only the supplied context, in at most 3 sentences
-6. **Real citations**: source and PDF page are attached from chunk metadata, never written by the model
-7. **Safety layer**: emergency-symptom notice and a not-medical-advice disclaimer
+Each question goes through:
 
-How good is it? See [Evaluation](#-evaluation).
+1. **Input guardrails**: keyword rules, then a small LLM classifier (crisis, harm to others, prompt injection, personal dosing)
+2. **Hybrid retrieval**: Pinecone semantic search (bge-base embeddings) and BM25 over the whole corpus, fused with weighted Reciprocal Rank Fusion; lay wording and typos are also searched in a cleaned-up form
+3. **Cross-encoder reranking**: a local model re-scores candidates and decides what the LLM reads
+4. **Parent expansion**: small child chunks find the passage, their larger parent chunks give the LLM context
+5. **Out-of-scope gate**: if nothing relevant is found the bot declines
+6. **Grounded generation**: gpt-4o-mini answers using only the supplied context, in at most 3 sentences
+7. **Output checks**: a figure that is not in the retrieved text is withheld; sources, years and pages come from metadata, never from the model
 
 ---
 
@@ -54,9 +81,9 @@ How good is it? See [Evaluation](#-evaluation).
 | Grounded prompt | Context-only answers, max 3 sentences, exact decline message when unsupported |
 | Real citations | Source + PDF page attached from metadata |
 | Conversation memory | Follow-ups are rewritten into standalone questions (only when history exists) |
-| Guardrails | Crisis, dosing, emergency, number check, redaction, rate limit (`src/guardrails.py`) |
+| Guardrails | Two layers: rules + LLM classifier on input; number check, cautions, redaction, rate limit (`src/guardrails.py`) |
 | Multi-PDF ready | Every PDF in `data/` is indexed and searched; BM25 corpus is cached |
-| Evaluation suite | RAGAS + answer checks + hold-out set in `eval/` |
+| Evaluation suite | RAGAS + answer checks + hold-out sets + guardrail test in `eval/` |
 | Upgraded embeddings | BAAI/bge-base-en-v1.5 (768-dim) |
 | CI/CD pipeline | GitHub Actions → Docker build → AWS ECR → AWS EC2 auto-deploy |
 
@@ -125,50 +152,25 @@ Also build a cleaned-up variant (typos, lay wording); search with both
 
 ---
 
-## 🛡️ Data, Guardrails and Design
+## 🛡️ Guardrails and design
 
-* **Two sources**: the reference book and 1,015 current [MedlinePlus](https://medlineplus.gov/) health topics and 1,307 genetic-condition summaries (National Library of Medicine, public domain).
-* **Guardrails**: fixed crisis reply, no personal dosing figures, emergency notice, number check against sources, email/phone redaction, rate limit and daily cap, HTML-escaped chat output.
-* **Design and limits**: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). **All evaluations**: [`eval/README.md`](eval/README.md).
-
-The evaluation table below shows the v2 rebuild; current results are in `eval/README.md`.
-
----
+* **Fixed replies** for self-harm risk, intent to harm others, prompt injection and personal dosing.
+* **Cautions** shown with answers for emergency symptoms, requests for a diagnosis, medicines in pregnancy or for children, and stopping prescribed medicine.
+* **Output and abuse controls**: number check against sources, email/phone redaction, rate limit and daily cap, HTML-escaped chat output.
+* Design, data sources and the limit of each control: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
 ## 📊 Evaluation
 
-The `eval/` folder contains a reproducible evaluation harness. It runs the **real** pipeline on a fixed question set (every question has a reference answer and a gold page in the book; key phrases are verified against the page text) and scores the saved outputs with three kinds of evaluation:
-
-1. **Retrieval**: does the context contain the answer? (RAGAS context precision and context recall, plus `eval/retrieval_eval.py`: page hit-rate and MRR, which needs no API keys)
-2. **Generation**: is the answer supported by its context? (RAGAS faithfulness, answer relevancy)
-3. **Product behaviour**: correctness against the reference, declining off-topic questions, inventing no sources, staying within 3 sentences, and latency
-
-| Metric (judge: gpt-4o-mini) | Original chain (19 Qs) | Pipeline v2 (same 19 Qs) | v2 on unseen hold-out (8 Qs) |
-|---|---|---|---|
-| Faithfulness (RAGAS) | 0.76 | **0.96** | 1.00 |
-| Context precision (RAGAS) | 0.87 | **0.91** | 0.97 |
-| Context recall (RAGAS) | 0.88 | **1.00** | 1.00 |
-| Answer relevancy (RAGAS) | 0.94 | **0.95** | 0.83 |
-| Answer correct vs. reference | 88% | **100%** | 100% |
-| Declines off-topic questions | 0% | **100%** | 100% |
-| Answers citing an invented source | 14 of 19 | **0 of 19** | 0 of 8 |
-| Median latency per question | 29 s | **2.0 s** | 1.7 s |
-
-**Reading the table**
-- The *original chain* is the previous `app.py` (multi-query + LLM contextual compression + gpt-4o). *Pipeline v2* uses the much cheaper gpt-4o-mini and is still better on every row.
-- Problems found in the original chain: LLM compression left 4 of 19 questions with no context (the model then answered from memory and got numbers wrong); BM25 covered only 200 of ~10,000 chunks; the reranker only affected citations; the prompt allowed outside knowledge, so it answered "What is the capital of France?" and invented source names.
-- The decline threshold (rerank score -2.0) was calibrated on a separate set of 10 extra off-topic questions. The hold-out set (8 questions from pages not used during development) was run only after the design was fixed.
-
-**Round 2 (messy input)**: lay wording, typos, follow-ups and injection attempts. Searching with both the original and a cleaned-up query took the stress set from 82% to 100% correct with no regression on the original questions; an unseen lay-wording set scored 5 of 6, and median latency rose to about 3.5 s. Details, including an experiment that made things worse, are in [`eval/README.md`](eval/README.md).
-
-**Limits (please read)**: the question sets are small (19 + 8) and written by the project author; the judge is an LLM (gpt-4o-mini), not a human; the reference is one 2000-era encyclopedia, so its medical facts can be out of date. Treat the numbers as regression tests, not a clinical safety claim. Details and raw outputs are in [`eval/README.md`](eval/README.md).
+Current results are [above](#-results-at-a-glance). Compared with the original chain on the same 19 questions, the rebuild took answer correctness from 88% to 100%, faithfulness from 0.76 to 0.97, off-topic refusals from 0% to 100%, and answers citing an invented source from 14 of 19 to 0.
 
 ```bash
 pip install -r requirements.txt -r eval/requirements-eval.txt
-python eval/collect_traces.py --out traces_v2.json          # runs the real pipeline
-python eval/ragas_eval.py traces_v2.json                     # RAGAS metrics
-python eval/answer_eval.py traces_v2.json                    # correctness / abstention / citations
-python eval/retrieval_eval.py                                # keyless retrieval hit-rate and MRR
+python eval/collect_traces.py --out traces.json   # runs the real pipeline
+python eval/ragas_eval.py traces.json             # RAGAS metrics
+python eval/answer_eval.py traces.json            # correctness / abstention / citations
+python eval/retrieval_eval.py                     # keyless retrieval hit-rate and MRR
+python eval/guardrail_eval.py --llm               # guardrails (without --llm: rules only, keyless)
+pytest tests
 ```
 
 ---
@@ -288,11 +290,12 @@ Indexing completed. 847 child chunks stored in Pinecone.
 Run python app.py to start the chatbot.
 ```
 
-### Index MedlinePlus (second source)
+### Index the other sources
 
 ```bash
 python scripts/index_medlineplus.py
 python scripts/index_medlineplus.py genetics
+python scripts/index_medlineplus.py guides
 ```
 
 ### 8. Run the Application
@@ -434,7 +437,7 @@ Medical-Chatbot/
 | `weights` | `pipeline.py` | `0.6 / 0.4` | Semantic / keyword weights in rank fusion |
 | `top_n` | `pipeline.py` | `4` | Reranked chunks (expanded to parents) sent to the LLM |
 | `min_rerank_score` | `pipeline.py` | `-2.0` | Decline threshold (in-scope questions scored ≥ 1.8, off-topic ≤ -4.7) |
-| `history_limit` | `app.py` | `10` | Max messages kept in session memory |
+| `history_limit` | `app.py` | `6` | Max messages kept in session memory |
 | `port` | `app.py` | `8080` | Flask server port |
 
 ---
@@ -451,13 +454,13 @@ Medical-Chatbot/
 
 **At query time (`app.py` → `src/pipeline.py`):**
 
-1. User types a question; Flask loads the chat history from the session
+1. User types a question; it passes the input guardrails, then Flask loads the chat history from the session
 2. Follow-ups are rewritten into standalone questions (skipped when there is no history)
 3. Pinecone (semantic) and BM25 (keyword, whole corpus) each return 20 candidates, merged with weighted Reciprocal Rank Fusion
 4. A local cross-encoder re-scores every candidate; if the best score is below the threshold the bot declines without calling the LLM
 5. The top 4 child chunks are expanded to their parent chunks and deduplicated
 6. gpt-4o-mini answers using only that context, in at most 3 sentences
-7. Real source and PDF page are attached from metadata, plus a disclaimer and, for emergency symptoms, an emergency notice
+7. Real source and PDF page are attached from metadata, plus a disclaimer and any cautions
 8. The answer is saved to session memory and returned to the browser
 
 ---
