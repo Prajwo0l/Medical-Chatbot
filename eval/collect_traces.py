@@ -36,7 +36,7 @@ def main():
     traces = []
     for q in qs:
         t0 = time.time()
-        res = pipe.answer(q["question"], [])
+        res = pipe.answer(q["question"], q.get("history", []))
         traces.append({
             **q,
             "answer": res["answer"],
@@ -45,6 +45,8 @@ def main():
             "top_rerank_score": round(res["top_score"], 2),
             "abstained": res["abstained"],
             "seconds": round(time.time() - t0, 1),
+            "condensed_query": res["query"],
+            "cleaned_query": res["cleaned_query"],
         })
         print(f"{q['id']} {traces[-1]['seconds']}s  score={res['top_score']:.1f}  answer={res['answer'][:90]!r}", flush=True)
         (HERE / args.out).write_text(json.dumps(traces, indent=1, ensure_ascii=False))

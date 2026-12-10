@@ -28,7 +28,7 @@ load_dotenv(HERE.parent / ".env")
 
 async def main(name):
     traces = [t for t in json.loads((HERE / name).read_text()) if t["answerable"]]
-    client = AsyncOpenAI()
+    client = AsyncOpenAI(timeout=60, max_retries=3)
     llm = llm_factory(JUDGE_MODEL, client=client)
     emb = OpenAIEmbeddings(client=client, model="text-embedding-3-small")
     metrics = {
@@ -46,7 +46,7 @@ async def main(name):
         for k, m in metrics.items():
             try:
                 if k == "faithfulness":
-                    r = await m.ascore(user_input=t["question"], response=t["answer"], retrieved_contexts=ctx)
+                    r = await asyncio.wait_for(m.ascore(user_input=t["question"], response=t["answer"], retrieved_contexts=ctx), 180)
                 elif k == "context_precision":
                     r = await m.ascore(user_input=t["question"], reference=t["reference_answer"], retrieved_contexts=ctx)
                 elif k == "context_recall":

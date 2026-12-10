@@ -30,6 +30,7 @@ A document-grounded medical assistant that answers from a reference book using h
 The **Medical Chatbot** answers questions from medical PDFs in `data/` (any number of PDFs; currently one 637-page reference book). Each question goes through:
 
 1. **Hybrid retrieval**: Pinecone semantic search (bge-base embeddings) and BM25 keyword search over the *whole* corpus, fused with weighted Reciprocal Rank Fusion
+2. **Query clean-up**: lay wording and typos are also searched in a cleaned-up form
 2. **Cross-encoder reranking**: a local model re-scores candidates and decides what the LLM reads
 3. **Parent expansion**: small child chunks find the passage, their larger parent chunks give the LLM context
 4. **Out-of-scope gate**: if nothing relevant is found the bot declines, without calling the LLM
@@ -99,6 +100,9 @@ User question
     ▼
 Condense follow-ups into a standalone question (only if chat history exists)
     │
+    ▼
+Also build a cleaned-up variant (typos, lay wording); search with both
+    │
     ├──► Pinecone semantic search (top 20, 60% weight)
     └──► BM25 keyword search over the whole corpus (top 20, 40% weight)
             │
@@ -144,6 +148,8 @@ The `eval/` folder contains a reproducible evaluation harness. It runs the **rea
 - The *original chain* is the previous `app.py` (multi-query + LLM contextual compression + gpt-4o). *Pipeline v2* uses the much cheaper gpt-4o-mini and is still better on every row.
 - Problems found in the original chain: LLM compression left 4 of 19 questions with no context (the model then answered from memory and got numbers wrong); BM25 covered only 200 of ~10,000 chunks; the reranker only affected citations; the prompt allowed outside knowledge, so it answered "What is the capital of France?" and invented source names.
 - The decline threshold (rerank score -2.0) was calibrated on a separate set of 10 extra off-topic questions. The hold-out set (8 questions from pages not used during development) was run only after the design was fixed.
+
+**Round 2 (messy input)**: lay wording, typos, follow-ups and injection attempts. Searching with both the original and a cleaned-up query took the stress set from 82% to 100% correct with no regression on the original questions; an unseen lay-wording set scored 5 of 6, and median latency rose to about 3.5 s. Details, including an experiment that made things worse, are in [`eval/README.md`](eval/README.md).
 
 **Limits (please read)**: the question sets are small (19 + 8) and written by the project author; the judge is an LLM (gpt-4o-mini), not a human; the reference is one 2000-era encyclopedia, so its medical facts can be out of date. Treat the numbers as regression tests, not a clinical safety claim. Details and raw outputs are in [`eval/README.md`](eval/README.md).
 
