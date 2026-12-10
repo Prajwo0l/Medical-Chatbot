@@ -1,15 +1,36 @@
+import logging
 import os
+from collections import OrderedDict
 
 from flask import Flask, jsonify, render_template, request, session
 
+from src import guardrails as g
 from src.pipeline import NO_ANSWER, RAGPipeline
-from src.safety import DISCLAIMER, EMERGENCY_NOTICE, needs_emergency_notice
 
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 app = Flask(__name__)
 # Set SECRET_KEY in the environment so sessions survive restarts and work across workers.
 app.secret_key = os.getenv("SECRET_KEY") or os.urandom(24)
+app.config["MAX_CONTENT_LENGTH"] = 16 * 1024
 
 pipeline = RAGPipeline()
+limiter = g.RateLimiter(per_minute=int(os.getenv("RATE_PER_MINUTE", "10")),
+                        per_day_total=int(os.getenv("DAILY_REQUEST_CAP", "500")))
+cache: "OrderedDict[str, dict]" = OrderedDict()  # first-turn answers only; saves API money
+CACHE_SIZE = 256
+
+
+def answer_for(question, history):
+    key = " ".join(question.lower().split())
+    if not history and key in cache:
+        cache.move_to_end(key)
+        return cache[key]
+    result = pipeline.answer(question, history)
+    if not history:
+        cache[key] = result
+        while len(cache) > CACHE_SIZE:
+            cache.popitem(last=False)
+    return result
 
 
 @app.route("/")
@@ -20,7 +41,8 @@ def index():
 
 @app.route("/health")
 def health():
-    return jsonify(status="ok", model=pipeline.llm.model_name, chunks=len(pipeline.children))
+    return jsonify(status="ok", model=pipeline.llm.model_name, sources=pipeline.sources,
+                   chunks=len(pipeline.children))
 
 
 @app.route("/get", methods=["POST"])
@@ -28,30 +50,41 @@ def chat():
     msg = (request.form.get("msg") or "").strip()
     if not msg:
         return "Please type a question."
-    if len(msg) > 1000:
-        return "That question is too long. Please keep it under 1000 characters."
+    if len(msg) > g.MAX_CHARS:
+        return f"That question is too long. Please keep it under {g.MAX_CHARS} characters."
+    if g.is_crisis(msg):  # fixed reply: never rate limited, never sent to a model
+        app.logger.warning("crisis_reply")
+        return g.CRISIS_REPLY
+    if g.is_personal_dosing(msg):  # never quote a dose to a person: fixed reply
+        app.logger.info("dosing_reply")
+        return g.DOSING_NOTICE
+    if not limiter.allow(request.remote_addr or "unknown"):
+        return "Too many questions right now. Please wait a minute and try again.", 429
 
+    msg = g.redact(msg)
     history = session.get("chat_history", [])
     try:
-        result = pipeline.answer(msg, history)
+        result = answer_for(msg, history)
     except Exception:
         app.logger.exception("pipeline failure")
         return "Sorry, something went wrong on our side. Please try again in a moment."
 
     answer = result["answer"]
     if result["citations"]:
-        answer += "\n\n📄 Source: " + ", ".join(f"{src} (PDF page {page})" for src, page in result["citations"])
+        answer += "\n\n📄 Sources:\n" + "\n".join(result["citations"])
     if answer.strip() != NO_ANSWER:
-        answer += f"\n\n{DISCLAIMER}"
-    if needs_emergency_notice(msg):
-        answer = f"⚠️ {EMERGENCY_NOTICE}\n\n{answer}"
+        answer += f"\n\n{g.DISCLAIMER}"
+    for notice in reversed(g.input_notices(msg)):
+        answer = f"⚠️ {notice}\n\n{answer}"
 
-    history += [{"role": "human", "content": msg}, {"role": "ai", "content": result["answer"]}]
-    session["chat_history"] = history[-10:]
-    app.logger.info("q=%r top_score=%.2f abstained=%s", msg, result["top_score"], result["abstained"])
+    history += [{"role": "human", "content": msg}, {"role": "ai", "content": result["answer"][:600]}]
+    session["chat_history"] = history[-6:]
+    # No question text in logs: health questions are sensitive.
+    app.logger.info("chars=%d top_score=%.2f abstained=%s withheld=%s", len(msg), result["top_score"],
+                    result["abstained"], result.get("withheld", False))
     return answer
 
 
 if __name__ == "__main__":
     # debug stays off unless FLASK_DEBUG=1; Werkzeug's debugger must never run on a public host.
-    app.run(host="0.0.0.0", port=8080, debug=os.getenv("FLASK_DEBUG") == "1")
+    app.run(host="0.0.0.0", port=int(os.getenv("PORT", "8080")), debug=os.getenv("FLASK_DEBUG") == "1")

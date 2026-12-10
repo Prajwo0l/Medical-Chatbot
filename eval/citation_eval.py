@@ -8,7 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from src.pipeline import CITE_MARGIN, RAGPipeline  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
-pipe = RAGPipeline()
+pipe = RAGPipeline(sources=["book"])  # gold labels are book pages
 qs = [json.loads(l) for f in ("questions.jsonl", "questions_holdout.jsonl") for l in (HERE / f).read_text().splitlines()]
 hits, counts, missed = 0, [], []
 answerable = [q for q in qs if q["answerable"]]

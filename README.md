@@ -54,7 +54,7 @@ How good is it? See [Evaluation](#-evaluation).
 | Grounded prompt | Context-only answers, max 3 sentences, exact decline message when unsupported |
 | Real citations | Source + PDF page attached from metadata |
 | Conversation memory | Follow-ups are rewritten into standalone questions (only when history exists) |
-| Safety layer | Emergency-symptom notice and not-medical-advice disclaimer (`src/safety.py`) |
+| Guardrails | Crisis, dosing, emergency, number check, redaction, rate limit (`src/guardrails.py`) |
 | Multi-PDF ready | Every PDF in `data/` is indexed and searched; BM25 corpus is cached |
 | Evaluation suite | RAGAS + answer checks + hold-out set in `eval/` |
 | Upgraded embeddings | BAAI/bge-base-en-v1.5 (768-dim) |
@@ -122,6 +122,16 @@ Also build a cleaned-up variant (typos, lay wording); search with both
             ▼
         Citations from metadata + disclaimer + emergency notice (app.py)
 ```
+
+---
+
+## 🛡️ Data, Guardrails and Design
+
+* **Two sources**: the reference book and 1,015 current [MedlinePlus](https://medlineplus.gov/) health topics (National Library of Medicine, public-domain summaries).
+* **Guardrails**: fixed crisis reply, no personal dosing figures, emergency notice, number check against sources, email/phone redaction, rate limit and daily cap, HTML-escaped chat output.
+* **Design and limits**: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). **All evaluations**: [`eval/README.md`](eval/README.md).
+
+The evaluation table below shows the v2 rebuild; current v3 results are in `eval/README.md`.
 
 ---
 
@@ -278,6 +288,12 @@ Indexing completed. 847 child chunks stored in Pinecone.
 Run python app.py to start the chatbot.
 ```
 
+### Index MedlinePlus (second source)
+
+```bash
+python scripts/index_medlineplus.py
+```
+
 ### 8. Run the Application
 
 ```bash
@@ -369,7 +385,8 @@ Medical-Chatbot/
 │   │                              #   download_embedding     (technique 5)
 │   │                              #   rerank_documents       (technique 7)
 │   ├── pipeline.py                # RAG pipeline v2 (hybrid → rerank → parent → grounded answer)
-│   ├── safety.py                  # Emergency notice + disclaimer
+│   ├── guardrails.py              # Input/output guardrails + rate limiter
+│   ├── corpus.py                  # Knowledge sources and chunking
 │   └── prompt.py                  # Legacy prompts from the original chain
 ├── eval/                          # Evaluation suite: questions, traces, RAGAS + answer checks
 ├── tests/                         # Unit tests

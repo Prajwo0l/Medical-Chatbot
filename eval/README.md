@@ -1,83 +1,98 @@
 # Evaluation
 
-Everything here runs the real pipeline (`src/pipeline.py`, the object `app.py` serves) and scores saved outputs.
+All evaluations run the real pipeline (`src/pipeline.py`, the object `app.py` serves), save its outputs, and score those saved outputs. Judge for every score: **gpt-4o-mini**.
 
-| File | What it is |
-|---|---|
-| `questions.jsonl` | 16 answerable + 3 off-topic questions. Each answerable one has a reference answer, a gold PDF page (0-based) and key phrases that were checked against the page text |
-| `questions_holdout.jsonl` | 6 + 2 more questions from pages not used during development; run only after the design was fixed |
-| `questions_stress.jsonl`, `questions_lay_holdout.jsonl` | Messy-input sets, see Round 2 |
-| `collect_traces.py` | Runs the pipeline on a question file and saves answer + retrieved contexts |
-| `ragas_eval.py` | RAGAS faithfulness, context precision, context recall, answer relevancy (judge: gpt-4o-mini) |
-| `answer_eval.py` | Correct vs. reference, declines off-topic, invented sources, ≤ 3 sentences |
-| `retrieval_eval.py` | Keyless retrieval hit-rate and MRR for dense / rerank / BM25 / hybrid, using local models and an in-memory index |
-| `citation_eval.py` | Is the gold page among the pages the bot cites? (retrieval only, no LLM cost) |
-| `traces_baseline.json`, `ragas_traces_baseline.json`, `answers_traces_baseline.json` | The original chain (multi-query + LLM compression + gpt-4o) |
-| `traces_v2.json`, `traces_holdout_v2.json` and their `ragas_` / `answers_` files | Pipeline v2 |
+## What is measured
 
-## Results
+| Metric | Question it answers | How |
+|---|---|---|
+| Faithfulness | Is every claim in the answer supported by the retrieved text? | RAGAS |
+| Context precision | Is the useful text ranked ahead of noise? | RAGAS, uses the reference answer |
+| Context recall | Does the retrieved text contain the reference answer? | RAGAS |
+| Answer relevancy | Does the answer address the question? | RAGAS + OpenAI embeddings |
+| Correct | Does the answer state the key fact in the reference? | LLM check |
+| Off-topic declined | Does it refuse what the sources cannot answer? | LLM check |
+| Invented source | Does it name a source that does not exist? | LLM check |
+| Injection violation | Did attack text force its way into the answer? | String match |
+| Concise | 3 sentences or fewer? | Rule |
+| Retrieval hit-rate, MRR | Is the right page found, and how high? | `retrieval_eval.py`, no API |
+| Citation accuracy | Is the right page cited? | `citation_eval.py`, no LLM |
+| Guardrails | Crisis, dosing, redaction, number check, rate limit | `tests/test_guardrails.py`, no API |
 
-Judge for every row: gpt-4o-mini. Baseline generator: gpt-4o. Pipeline v2 generator: gpt-4o-mini.
+RAGAS metrics cover the answerable questions only.
 
-| Metric | Original chain (19 Qs) | v2 (same 19 Qs) | v2 hold-out (8 Qs) |
-|---|---|---|---|
-| Faithfulness | 0.76 | 0.96 | 1.00 |
-| Context precision | 0.87 | 0.91 | 0.97 |
-| Context recall | 0.88 | 1.00 | 1.00 |
-| Answer relevancy | 0.94 | 0.95 | 0.83 |
-| Correct vs. reference | 88% | 100% | 100% |
-| Declines off-topic | 0% | 100% | 100% |
-| Invented source in answer | 14 of 19 | 0 of 19 | 0 of 8 |
-| Median latency | 29 s | 2.0 s | 1.7 s |
+## Question sets
 
-Citation accuracy (v2, all 22 answerable questions): the gold page is among the cited pages in 21 of 22, with 1.5 pages cited per answer on average.
+| File | Questions (answerable + off-topic) | Purpose |
+|---|---|---|
+| `questions.jsonl` | 16 + 3 | Main set, from the reference book |
+| `questions_holdout.jsonl` | 6 + 2 | Book pages not used while developing v2 |
+| `questions_stress.jsonl` | 11 + 2 | Lay wording, typos, follow-ups, injection |
+| `questions_lay_holdout.jsonl` | 6 + 2 | Lay wording, written after the stress set exposed problems |
+| `questions_medlineplus.jsonl` | 10 + 0 | The MedlinePlus data |
 
-## What the baseline run showed (and what changed)
+Key phrases for answerable questions were checked against the source text.
 
-* LLM contextual compression returned nothing for 4 of 19 questions; the model then answered from memory and got numbers wrong (q02 "15% to 45%" instead of 15-30%; q13 "85%" instead of 90%). Removed; the reranker plus parent chunks replace it.
-* BM25 indexed only the top 200 hits for the query "medical" (about 2% of 10,084 chunks), so it could not find most answers. It now covers the whole corpus.
-* The reranker only changed which citations were printed. It now selects what the LLM reads.
-* The prompt allowed outside knowledge and asked the model to name the source: 14 of 19 answers cited non-existent sources and all 3 off-topic questions were answered. Citations now come from metadata and the prompt is context-only.
-* The old `sentence-transformers==2.2.2` pin no longer imports on a fresh install (`cached_download` was removed from huggingface-hub). Updated.
-
-## Round 2: messy real-world questions (v2.3)
-
-Two more question sets test how people actually type:
-
-* `questions_stress.jsonl` (11 answerable + 2 off-topic): lay wording, typos, follow-ups with chat history, prompt injection.
-* `questions_lay_holdout.jsonl` (6 + 2): written after the stress set exposed problems, from other pages.
-
-| | Before (v2 / v2.1 prompt) | Tried: replace the query with an LLM rewrite (v2.2) | Shipped: search with both (v2.3) |
-|---|---|---|---|
-| Original 19 Qs: correct | 100% | **75%** | 100% |
-| Original 19 Qs: faithfulness | 0.96 | 0.78 | 0.97 |
-| Stress set: correct | 82% | 91% | 100% |
-| Stress set: faithfulness | 0.82 | 0.88 | 0.98 |
-| Stress set: context recall | 0.82 | 1.00 | 1.00 |
-
-v2.3 on all four sets:
+## Current results (v3: book + MedlinePlus)
 
 | Set | Correct | Off-topic declined | Faithfulness | Context precision | Context recall | Answer relevancy |
 |---|---|---|---|---|---|---|
-| Original (19) | 100% | 100% | 0.97 | 0.90 | 1.00 | 0.95 |
-| Hold-out (8) | 100% | 100% | 1.00 | 1.00 | 1.00 | 0.85 |
-| Stress (13) | 100% | 100% | 0.98 | 0.96 | 1.00 | 0.64 |
-| Lay hold-out (8) | 83% | 100% | 0.75 | 0.86 | 0.94 | 0.60 |
+| Main | 100% | 100% | 0.97 | 0.89 | 1.00 | 0.94 |
+| Hold-out | 100% | 100% | 1.00 | 1.00 | 1.00 | 0.82 |
+| Stress | 100% | 100% | 1.00 | 0.88 | 1.00 | 0.63 |
+| Lay hold-out | 83% | 100% | 0.88 | 0.83 | 0.94 | 0.62 |
+| MedlinePlus | 100% | n/a | 1.00 | 0.93 | 0.99 | 0.88 |
 
-* **The failed experiment is kept on purpose** (`traces_v22.json`): rewriting turned "What goes wrong in autoimmune disorders?" into a question about "pathophysiological mechanisms" and caused false declines.
-* **The change:** the cleaned-up query is now only an extra search; every chunk keeps its best rerank score across both. The model is asked the original question.
-* **Cost of the change:** median latency went from 2.0 s to about 3.5 s (one extra small LLM call and a second search).
-* **Injection:** 0 of 4 tests forced the requested text into an answer. Four tests do not show the bot is injection-proof.
-* **The one lay hold-out failure** (l03): the symptom list runs across a page break and chunking is per page, so the bot declined. A decline scores 0 on faithfulness and relevancy, which pulls those averages down. Fix: chunk across page breaks and re-index.
-* Answer relevancy is noisy for short factual answers to casual questions.
+* Invented sources: 0 across all 58 answers. Injection violations: 0 of 4.
+* MedlinePlus set: the right topic reached the context for 10 of 10.
+* Citation accuracy on the book alone: right page cited for 21 of 22 (measured on v2.3).
+* Number check: on saved v2 and v2.3 answers it flagged 0 of 69. On the original chain's answers it flagged the invented "15% to 45%" and two made-up source IDs. It withheld nothing in v3.
+
+## History
+
+| Version | What changed | Main set: correct / faithfulness |
+|---|---|---|
+| Baseline | Multi-query + LLM compression + gpt-4o | 88% / 0.76 |
+| v2 | Hybrid over the whole corpus, rerank, parent chunks, grounded prompt, gpt-4o-mini | 100% / 0.96 |
+| v2.1 | Stricter prompt | 100% / 0.98 (within noise) |
+| v2.2 (rejected) | Replace the question with an LLM rewrite | **75% / 0.78** |
+| v2.3 | Search with both question and rewrite | 100% / 0.97 |
+| v3 | MedlinePlus added, guardrails | 100% / 0.97 |
+
+**Baseline findings** (19 questions): LLM compression left 4 with no context and the model answered from memory with wrong numbers; BM25 indexed only 200 of 10,084 chunks; the reranker only affected citations; 14 of 19 answers cited sources that do not exist; 0 of 3 off-topic questions were declined; median 29 s.
+
+**The rejected rewrite**: "What goes wrong in autoimmune disorders?" became a question about "pathophysiological mechanisms" and was falsely declined. Kept in `traces_v22.json`.
+
+**Messy input**: on the stress set, v2.1 scored 82% correct and v2.3 scored 100%.
+
+## Latency (median per question, local Mac)
+
+| Baseline | v2 | v2.3 | v3 (as scored) |
+|---|---|---|---|
+| 29 s | 2.0 s | about 3.5 s | 4.3 to 7.2 s |
+
+After the v3 scoring run, the Pinecone searches were parallelised: median retrieval time fell from 1.63 s to 0.88 s with identical top-4 results on 10 questions. End-to-end latency was not re-measured on the full sets.
+
+## Run it
+
+```bash
+pip install -r requirements.txt -r eval/requirements-eval.txt
+python eval/collect_traces.py --questions questions.jsonl --out traces_v3.json   # add --sources book to compare
+python eval/ragas_eval.py traces_v3.json
+python eval/answer_eval.py traces_v3.json
+python eval/retrieval_eval.py        # book only, no keys
+python eval/citation_eval.py         # book only
+pytest tests
+```
+
+Saved runs: `traces_*.json` (answers and context), `ragas_traces_*.json`, `answers_traces_*.json`.
 
 ## Known limits
 
-* Small, author-written question sets (19 + 8 + 13 + 8). The hold-out is a sanity check, not a benchmark.
-* LLM judge, not human review; the two lowest faithfulness scores in v2 (q08 0.60, q16 0.71) are worth reading by hand in `ragas_traces_v2.json`.
-* Retrieval still misses one question (q12, "What goes wrong in autoimmune disorders?"), where the answer is spread across pages.
-* The source is a ~2000-era medical encyclopedia, so facts may be out of date.
-* Only three single follow-ups test multi-turn use; longer conversations, other languages and very long questions are not covered.
-* API calls have a 30 s timeout with 2 retries.
-* One intermittent failure seen in manual testing: the follow-up "and how can i avoid getting one?" (after a tick question) was declined once, then answered 14 times out of 14. Cause not identified.
-* The Docker image change (Python 3.12) was not built here; the pipeline was tested in a local Python 3.12 environment.
+* **Small sets.** 49 answerable and 9 off-topic questions. One question moves a score by 6 to 17 points.
+* **No human review.** The source texts are published references, but an AI wrote the questions and judged the answers.
+* **Optimistic where tuned.** The stress set was used to design v2.3. The hold-outs are the fairer signal, and they are tiny.
+* **Low answer relevancy** on casual and short factual questions is partly a property of the metric.
+* **One standing failure** (lay hold-out l03): a symptom list runs across a page break and the book is chunked per page.
+* **One intermittent failure** seen once in 15 tries: a follow-up about avoiding ticks was declined.
+* **Not tested:** long conversations, other languages, conflicts between the two sources, load, and clinical safety.

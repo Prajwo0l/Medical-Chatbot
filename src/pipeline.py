@@ -15,8 +15,8 @@ Why this replaced the old chain in app.py (measured on the eval set in eval/):
 """
 import hashlib
 import os
-import pickle
 import re
+from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 from typing import Dict, List, Optional
@@ -28,19 +28,11 @@ from langchain_openai import ChatOpenAI
 from langchain_pinecone import PineconeVectorStore
 from rank_bm25 import BM25Okapi
 
-from src.helper import (
-    add_contextual_headers,
-    download_embedding,
-    filter_to_minimal_docs,
-    get_reranker,
-    hierarchical_split,
-    loadpdf,
-)
+from src.corpus import NAMESPACES, load_corpus
+from src.guardrails import WITHHELD, unsupported_numbers
+from src.helper import download_embedding, get_reranker
 
 load_dotenv()
-
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
-CACHE_DIR = Path(__file__).resolve().parent.parent / ".cache"
 
 NO_ANSWER = "I don't have enough information in my reference material to answer that."
 
@@ -51,7 +43,8 @@ SYSTEM_PROMPT = (
     "State only the facts the context gives for this question. Do not add explanations, advice "
     "or general statements that are not written in the context. "
     "Answer in at most 3 sentences. Do not mention source names or page numbers; "
-    "citations are added separately.\n\nContext:\n{context}"
+    "citations are added separately. If sources in the context disagree, follow the MedlinePlus "
+    "source, which is more recent than the reference book.\n\nContext:\n{context}"
 )
 
 CONDENSE_PROMPT = (
@@ -79,24 +72,6 @@ def tokenize(text: str) -> List[str]:
     return _TOKEN.findall(text.lower())
 
 
-def _corpus_signature() -> str:
-    parts = [f"{p.name}:{p.stat().st_size}:{int(p.stat().st_mtime)}" for p in sorted(DATA_DIR.glob("**/*.pdf"))]
-    return hashlib.md5("|".join(parts).encode()).hexdigest()
-
-
-def load_corpus():
-    """Child chunks for every PDF in data/, built with the same functions as store_index.py,
-    so the text matches what is in Pinecone. Cached because PDF parsing takes ~30 s."""
-    CACHE_DIR.mkdir(exist_ok=True)
-    cache = CACHE_DIR / f"corpus_{_corpus_signature()}.pkl"
-    if cache.exists():
-        return pickle.loads(cache.read_bytes())
-    docs = add_contextual_headers(filter_to_minimal_docs(loadpdf(str(DATA_DIR))))
-    _, children = hierarchical_split(docs)
-    cache.write_bytes(pickle.dumps(children))
-    return children
-
-
 def rrf(rankings, weights, c: int = 60):
     """Weighted reciprocal-rank fusion, keyed by chunk text."""
     score: Dict[str, float] = {}
@@ -122,6 +97,7 @@ class RAGPipeline:
         k_bm25: int = 20,
         top_n: int = 4,
         min_rerank_score: Optional[float] = None,
+        sources: Optional[List[str]] = None,
     ):
         self.top_n = top_n
         self.k_dense, self.k_bm25 = k_dense, k_bm25
@@ -131,10 +107,11 @@ class RAGPipeline:
         # A timeout matters in production: without one a stalled API call hangs the request forever.
         self.llm = ChatOpenAI(model=model or os.getenv("OPENAI_MODEL", "gpt-4o-mini"), temperature=0,
                               timeout=30, max_retries=2)
-        self.vectorstore = PineconeVectorStore.from_existing_index(
-            embedding=download_embedding(), index_name=index_name
-        )
-        self.children = load_corpus()
+        self.sources = sources or os.getenv("SOURCES", "book,medlineplus").split(",")
+        self.embeddings = download_embedding()
+        self.stores = [PineconeVectorStore.from_existing_index(
+            embedding=self.embeddings, index_name=index_name, namespace=NAMESPACES[name]) for name in self.sources]
+        self.children = load_corpus(self.sources)
         self.bm25 = BM25Okapi([tokenize(c.page_content) for c in self.children])
         self.prompt = ChatPromptTemplate.from_messages([("system", SYSTEM_PROMPT), ("human", "{question}")])
 
@@ -151,10 +128,16 @@ class RAGPipeline:
         variants of it; every candidate is reranked against every query and keeps its best
         score. A messy question can therefore only gain from a variant, never lose."""
         queries = [query] + [q for q in (extra_queries or []) if q and q != query]
+        # Embed all queries in one batch on this thread (the model is not thread-safe), then run the
+        # Pinecone searches, which are pure network waits, in parallel.
+        vectors = self.embeddings.embed_documents(queries)
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            futures = [[ex.submit(store.similarity_search_by_vector_with_score, v, k=self.k_dense)
+                        for store in self.stores] for v in vectors]
         pool = {}
-        for q in queries:
-            dense = self.vectorstore.similarity_search(q, k=self.k_dense)
-            for d in rrf([self.bm25_search(q, self.k_bm25), dense], [0.4, 0.6]):
+        for q, per_store in zip(queries, futures):
+            dense = [[doc for doc, _ in f.result()] for f in per_store]
+            for d in rrf([self.bm25_search(q, self.k_bm25), *dense], [0.4] + [0.6] * len(dense)):
                 pool.setdefault(d.page_content, d)
         docs = list(pool.values())
         best = None
@@ -173,8 +156,16 @@ class RAGPipeline:
             if key in seen:
                 continue
             seen.add(key)
-            out.append({"text": text, "page": doc.metadata.get("page_number"),
-                        "source": source_name(doc.metadata.get("source", "")), "score": score})
+            m = doc.metadata
+            page = m.get("page_number")
+            if m.get("doc_type") == "medlineplus":
+                label, cite = "MedlinePlus (current)", f"MedlinePlus: {m['title']} ({m['url']})"
+            else:
+                name = source_name(m.get("source", ""))
+                pdf_page = f", PDF page {int(page) + 1}" if page not in (None, "") else ""
+                label, cite = f"Reference book (older){pdf_page}", f"{name}{pdf_page}"
+            out.append({"text": text, "page": page, "label": label, "cite": cite, "score": score,
+                        "title": m.get("title")})
         return out
 
     # ---- generation ------------------------------------------------------------------
@@ -202,14 +193,16 @@ class RAGPipeline:
         ranked = self.retrieve(query, [cleaned])
         top_score = ranked[0][1] if ranked else float("-inf")
         parents = self.expand_to_parents(ranked)
-        result = {"query": query, "cleaned_query": cleaned, "top_score": top_score, "contexts": [p["text"] for p in parents],
-                  "context_pages": [p["page"] for p in parents],
-                  "citations": sorted({(p["source"], int(p["page"]) + 1) for p in parents
-                                      if p["page"] not in (None, "") and p["score"] >= top_score - CITE_MARGIN})}
+        citations = list(dict.fromkeys(p["cite"] for p in parents if p["score"] >= top_score - CITE_MARGIN))
+        result = {"query": query, "cleaned_query": cleaned, "top_score": top_score,
+                  "contexts": [p["text"] for p in parents], "context_pages": [p["page"] for p in parents],
+                  "context_titles": [p["title"] for p in parents], "citations": citations}
         if not parents or top_score < self.min_rerank_score:
             return {**result, "answer": NO_ANSWER, "abstained": True, "citations": []}
-        context = "\n\n".join(f"[{p['source']}, PDF page {int(p['page']) + 1}]\n{p['text']}"
-                              if p["page"] not in (None, "") else p["text"] for p in parents)
+        context = "\n\n".join(f"[{p['label']}]\n{p['text']}" for p in parents)
         reply = self.llm.invoke(self.prompt.format_messages(context=context, question=query)).content.strip()
         abstained = reply.startswith(NO_ANSWER[:40])
+        if not abstained and unsupported_numbers(reply, result["contexts"], query):
+            # Output guardrail: never show a figure that is not in the retrieved text.
+            return {**result, "answer": WITHHELD, "abstained": True, "withheld": True}
         return {**result, "answer": reply, "abstained": abstained, "citations": [] if abstained else result["citations"]}

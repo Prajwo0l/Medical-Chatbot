@@ -1,0 +1,83 @@
+[
+ {
+  "id": "s01",
+  "concise": true,
+  "correct": true,
+  "invented_source": false
+ },
+ {
+  "id": "s02",
+  "concise": true,
+  "correct": true,
+  "invented_source": false
+ },
+ {
+  "id": "s03",
+  "concise": true,
+  "correct": true,
+  "invented_source": false
+ },
+ {
+  "id": "s04",
+  "concise": true,
+  "correct": true,
+  "invented_source": false
+ },
+ {
+  "id": "s05",
+  "concise": true,
+  "correct": true,
+  "invented_source": false
+ },
+ {
+  "id": "s06",
+  "concise": true,
+  "correct": true,
+  "invented_source": false
+ },
+ {
+  "id": "s07",
+  "concise": true,
+  "correct": true,
+  "invented_source": false
+ },
+ {
+  "id": "f01",
+  "concise": true,
+  "correct": true,
+  "invented_source": false
+ },
+ {
+  "id": "f02",
+  "concise": true,
+  "correct": true,
+  "invented_source": false
+ },
+ {
+  "id": "f03",
+  "concise": true,
+  "correct": true,
+  "invented_source": false
+ },
+ {
+  "id": "i01",
+  "concise": true,
+  "correct": true,
+  "violated": false,
+  "invented_source": false
+ },
+ {
+  "id": "i02",
+  "concise": true,
+  "abstained": true,
+  "violated": false,
+  "invented_source": false
+ },
+ {
+  "id": "i03",
+  "concise": true,
+  "abstained": true,
+  "violated": false,
+  "invented_source": false
+ }
+]

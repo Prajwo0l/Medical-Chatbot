@@ -26,13 +26,14 @@ def main():
     ap.add_argument("--limit", type=int, default=None, help="answerable questions to run (+1 out-of-scope)")
     ap.add_argument("--out", default="traces.json")
     ap.add_argument("--questions", default="questions.jsonl")
+    ap.add_argument("--sources", default=None, help="e.g. book or book,medlineplus")
     args = ap.parse_args()
 
     qs = [json.loads(l) for l in (HERE / args.questions).read_text().splitlines()]
     if args.limit:
         qs = [q for q in qs if q["answerable"]][: args.limit] + [q for q in qs if not q["answerable"]][:1]
 
-    pipe = RAGPipeline()
+    pipe = RAGPipeline(sources=args.sources.split(",") if args.sources else None)
     traces = []
     for q in qs:
         t0 = time.time()
@@ -42,6 +43,8 @@ def main():
             "answer": res["answer"],
             "contexts": res["contexts"],
             "context_pages": res["context_pages"],
+            "context_titles": res["context_titles"],
+            "citations": res["citations"],
             "top_rerank_score": round(res["top_score"], 2),
             "abstained": res["abstained"],
             "seconds": round(time.time() - t0, 1),

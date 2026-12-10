@@ -29,7 +29,7 @@ load_dotenv(HERE.parent / ".env")
 async def main(name):
     traces = [t for t in json.loads((HERE / name).read_text()) if t["answerable"]]
     client = AsyncOpenAI(timeout=60, max_retries=3)
-    llm = llm_factory(JUDGE_MODEL, client=client)
+    llm = llm_factory(JUDGE_MODEL, client=client, max_tokens=4096)
     emb = OpenAIEmbeddings(client=client, model="text-embedding-3-small")
     metrics = {
         "faithfulness": Faithfulness(llm=llm),

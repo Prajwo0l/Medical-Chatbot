@@ -1,0 +1,372 @@
+[
+ {
+  "id": "m01",
+  "question": "How does dengue spread?",
+  "page": null,
+  "title": "Dengue",
+  "reference_answer": "Through the bite of an infected mosquito; not directly person to person, though it can pass to a baby in pregnancy.",
+  "key_phrases": [
+   "mosquito"
+  ],
+  "answerable": true,
+  "answer": "Dengue spreads to people through the bite of an infected mosquito. It does not spread directly from person to person. However, the infection can be passed to the baby during pregnancy and, in rare cases, can spread through a blood transfusion, organ transplant, or needle stick injury.",
+  "contexts": [
+   "Dengue\nWhat is dengue?\nDengue is a viral infection. It can be caused by four related viruses. You can get it if an infected mosquito bites you. It is common in warm, wet areas of the world. Although rare, it can be found in some parts of the United States. Outbreaks are more common during rainy seasons.\nHow does dengue spread?\nDengue spreads to people through the bite of an infected mosquito. It does not spread directly from person to person. However, the infection can be passed to the baby during pregnancy. In rare cases, it can spread through a blood transfusion, organ transplant, or needle stick injury (an accidental injury from a used needle)..\nWhat are the symptoms of dengue and severe dengue?\nAbout one in four people infected with dengue will get sick. For those who do get sick, the infection can be mild or severe. The symptoms of dengue include:\n- A high fever\n- Nausea and vomiting\n- Rash\n- Aches and pains (eye pain, usually behind the eyes, and pain in the muscles, joints, or bones)\nThe symptoms usually last two to seven days.",
+   "Chikungunya\nChikungunya is a virus that spread by the same kinds of mosquitoes that spread dengue and Zika virus. Rarely, the virus can spread from the pregnant parent to their newborn around the time of birth. It may also spread through contact with infected blood. There have been outbreaks of chikungunya virus in Africa, Asia, Europe, the Indian and Pacific Oceans, the Caribbean, and Central and South America.\nMost people who have chikungunya will have symptoms, which can be severe. They usually start 3-7 days after being bitten by an infected mosquito. The most common symptoms are fever and joint pain. Other symptoms may include headache, muscle pain, joint swelling, and rash.\nMost people feel better within a week. In some cases, however, the joint pain may last for months. People at risk for more severe disease include newborns, older adults, and people with diseases such as high blood pressure, diabetes, or heart disease.\nA blood test can show whether you have chikungunya virus. There are no medicines to treat it. Drinking lots of fluids, resting, and taking non-aspirin pain relievers might help you feel better.",
+   "Mosquito Bites\n- Dengue, a viral infection that causes a high fever, headaches, joint and muscle pain, vomiting, and a rash. Most people get better within a few weeks. In some cases, it can become very severe, even life-threatening. Dengue is rare in the United States.\n- Malaria, a parasitic disease that causes serious symptoms such as high fevers, shaking chills, and flu-like illness. It can be life-threatening, but there are drugs to treat it. Malaria is a major health problem in many tropical and subtropical areas of the world. Almost all cases of malaria in the United States are in people who traveled to other countries.\n- West Nile Virus (WNV), a viral infection that often has no symptoms. In those that do have symptoms, they are usually mild, and include fever, headache, and nausea. In rare cases, the virus can enter the brain, and it can be life-threatening. WNV has spread across the continental United States."
+  ],
+  "context_pages": [
+   null,
+   null,
+   null
+  ],
+  "context_titles": [
+   "Dengue",
+   "Chikungunya",
+   "Mosquito Bites"
+  ],
+  "citations": [
+   "MedlinePlus: Dengue (https://medlineplus.gov/dengue.html)"
+  ],
+  "top_rerank_score": 11.05,
+  "abstained": false,
+  "seconds": 9.9,
+  "condensed_query": "How does dengue spread?",
+  "cleaned_query": "How is dengue transmitted?"
+ },
+ {
+  "id": "m02",
+  "question": "What share of people infected with dengue actually get sick?",
+  "page": null,
+  "title": "Dengue",
+  "reference_answer": "About one in four.",
+  "key_phrases": [
+   "one in four"
+  ],
+  "answerable": true,
+  "answer": "About one in four people infected with dengue will get sick.",
+  "contexts": [
+   "Dengue\nWhat is dengue?\nDengue is a viral infection. It can be caused by four related viruses. You can get it if an infected mosquito bites you. It is common in warm, wet areas of the world. Although rare, it can be found in some parts of the United States. Outbreaks are more common during rainy seasons.\nHow does dengue spread?\nDengue spreads to people through the bite of an infected mosquito. It does not spread directly from person to person. However, the infection can be passed to the baby during pregnancy. In rare cases, it can spread through a blood transfusion, organ transplant, or needle stick injury (an accidental injury from a used needle)..\nWhat are the symptoms of dengue and severe dengue?\nAbout one in four people infected with dengue will get sick. For those who do get sick, the infection can be mild or severe. The symptoms of dengue include:\n- A high fever\n- Nausea and vomiting\n- Rash\n- Aches and pains (eye pain, usually behind the eyes, and pain in the muscles, joints, or bones)\nThe symptoms usually last two to seven days.",
+   "Dengue\n- Rash\n- Aches and pains (eye pain, usually behind the eyes, and pain in the muscles, joints, or bones)\nThe symptoms usually last two to seven days.\nSevere dengue is a serious form of the illness. About 1 in 20 people who get sick with dengue will develop severe dengue. It can cause shock, internal bleeding, and even death. People are more likely to develop severe dengue if they have had dengue before, are pregnant, or are infants.\nWatch for signs and symptoms of severe dengue. Warning signs usually begin about 24 - 48 hours after your fever has gone away. If you or your family member have these signs, get immediate medical care:\n- Severe abdominal (belly) pain and tenderness\n- Vomiting at least 3 times in 24 hours\n- Bleeding from the nose or gums\n- Vomiting blood, or blood in the stool (poop)\n- Feeling tired, restless, or irritable\nHow is dengue diagnosed?\nThere is a blood test which can show if you have been infected with dengue.\nWhat are the treatments for dengue?\nThere is no specific medicine to treat dengue. Most people will get better after about a week. But if you think you might have dengue:\n- See a health care provider and mention any recent travel.",
+   "Mosquito Bites\n- Dengue, a viral infection that causes a high fever, headaches, joint and muscle pain, vomiting, and a rash. Most people get better within a few weeks. In some cases, it can become very severe, even life-threatening. Dengue is rare in the United States.\n- Malaria, a parasitic disease that causes serious symptoms such as high fevers, shaking chills, and flu-like illness. It can be life-threatening, but there are drugs to treat it. Malaria is a major health problem in many tropical and subtropical areas of the world. Almost all cases of malaria in the United States are in people who traveled to other countries.\n- West Nile Virus (WNV), a viral infection that often has no symptoms. In those that do have symptoms, they are usually mild, and include fever, headache, and nausea. In rare cases, the virus can enter the brain, and it can be life-threatening. WNV has spread across the continental United States.",
+   "and bones, causing inflammation of the bone and bone\nmarrow or septic arthritis.\nCat-scratch disease is caused by Bartonella hense-\nlae, a bacterium that is carried in cat saliva; infection\nmay be transmitted by a bite or scratch. Approximately\n22,000 cases are reported each year in the United States;\nworldwide, nine out of every 100,000 individuals\nbecome infected. More than 80% of reported cases occur\nin persons under the age of 21. The disease is not nor-\nmally severe in individuals with healthy immune sys-\ntems. Symptoms may become serious, however, in\nimmunocompromised individuals, such as those with\nacquired immune deficiency syndrome ( AIDS) or those\nundergoing chemotherapy. Common symptoms include\nan inflamed sore in the area of the bite or scratch,\nswollen lymph nodes, fever, fatigue, and rash.\nRabies is caused by a virus that is transmitted through\nthe bite of an animal that is already infected. More than\n90% of animal rabies cases occur in wild animals such as\nskunks, bats, and raccoons, with domestic animals such as\ndogs and cats accounting for less than 10%. The World\nHealth Organization (WHO) estimates that between"
+  ],
+  "context_pages": [
+   null,
+   null,
+   null,
+   220.0
+  ],
+  "context_titles": [
+   "Dengue",
+   "Dengue",
+   "Mosquito Bites",
+   null
+  ],
+  "citations": [
+   "MedlinePlus: Dengue (https://medlineplus.gov/dengue.html)"
+  ],
+  "top_rerank_score": 6.7,
+  "abstained": false,
+  "seconds": 4.3,
+  "condensed_query": "What share of people infected with dengue actually get sick?",
+  "cleaned_query": "What percentage of individuals infected with dengue virus develop symptoms?"
+ },
+ {
+  "id": "m03",
+  "question": "What are common triggers of an asthma attack?",
+  "page": null,
+  "title": "Asthma",
+  "reference_answer": "Allergens such as dust mites, mold, pets and pollen, and irritants such as smoke, cold air, infections and some medicines.",
+  "key_phrases": [
+   "dust mites"
+  ],
+  "answerable": true,
+  "answer": "Common triggers of an asthma attack include allergens such as dust mites, mold, pets, and pollen from grass, trees, and weeds. Nonallergic triggers can include breathing in cold air, certain medicines, household chemicals, infections like colds and flu, outdoor air pollution, and tobacco smoke. Additionally, emotions, exposure to cold, and some medical conditions can also bring on attacks.",
+  "contexts": [
+   "Asthma\nWhat is asthma?\nAsthma is a chronic (long-term) lung disease. It affects your airways, the tubes that carry air in and out of your lungs. When you have asthma, your airways can become inflamed and narrowed. This can cause wheezing, coughing, and tightness in your chest. When these symptoms get worse than usual, it is called an asthma attack or flare-up.\nWhat causes asthma?\nThe exact cause of asthma is unknown. Genetics and your environment likely play a role in who gets asthma.\nAn asthma attack can happen when you are exposed to an asthma trigger. An asthma trigger is something that can set off or worsen your asthma symptoms. Different triggers can cause different types of asthma:\n- Allergic asthma is caused by allergens. Allergens are substances that cause an allergic reaction. They can include:\n- Dust mites \n- Mold\n- Pets \n- Pollen from grass, trees, and weeds\n- Waste from pests such as cockroaches and mice\n- Nonallergic asthma is caused by triggers that are not allergens, such as:\n- Breathing in cold air\n- Certain medicines\n- Household chemicals\n- Infections such as colds and the flu\n- Outdoor air pollution\n- Tobacco smoke",
+   "• mites in house dust\n• fungi (molds) that grow indoors\n• cockroach allergens\n• pollen\n• occupational exposure to chemicals, fumes, or particles\nof industrial materials in the air\nInhaling tobacco smoke, either by smoking or being\nnear people who are smoking, can irritate the airways\nand trigger an asthmatic attack. Air pollutants can have a\nsimilar effect. In addition, there are three important fac-\ntors that regularly produce attacks in certain asthmatic\npatients, and they may sometimes be the sole cause of\nsymptoms. They are:\nGALE ENCYCLOPEDIA OF MEDICINE 2380\nAsthma\nGEM - 0001 to 0432 - A  10/22/03 1:43 PM  Page 380",
+   "Asthma in Children\nWhat is asthma? \nAsthma is a chronic (long-term) lung disease. It affects your airways, the tubes that carry air in and out of your lungs. When you have asthma, your airways can become inflamed and narrowed. This can cause wheezing, coughing, and tightness in your chest. When these symptoms get worse than usual, it is called an asthma attack or flare-up.\nHow does asthma affect children? \nAsthma often starts during childhood, usually before age 5. Many children have asthma - it is the most common chronic disease of childhood. It can cause children to miss school and end up in the hospital. But treatments can help manage asthma.\nWhat causes asthma in children?\nThe exact cause of asthma is unknown. Genetics and environment likely play a role in which children get asthma.\nAn asthma attack can happen when your child is exposed to an asthma trigger. An asthma trigger is something that can set off or worsen asthma symptoms. Different triggers can cause different types of asthma:\n- Allergic asthma is caused by allergens. Allergens are substances that cause an allergic reaction. They can include\n- Dust mites \n- Mold\n- Pets \n- Pollen from grass, trees, and weeds",
+   "emotions, exposure to cold, certain medicines and some\nmedical conditions also can bring on attacks.\nThe two main approaches to dealing with asthma are\navoiding substances and situations that trigger attacks\nand using medicines that treat or prevent the symptoms.\nWith a combination of the two, most people with asthma\ncan find relief and live normal lives.\nDescription\nThree types of drugs are used in treating and pre-\nventing asthma attacks:\nGALE ENCYCLOPEDIA OF MEDICINE 2236\nAntiasthmatic drugs\nGEM - 0001 to 0432 - A  10/22/03 1:42 PM  Page 236"
+  ],
+  "context_pages": [
+   null,
+   393.0,
+   null,
+   249.0
+  ],
+  "context_titles": [
+   "Asthma",
+   null,
+   "Asthma in Children",
+   null
+  ],
+  "citations": [
+   "MedlinePlus: Asthma (https://medlineplus.gov/asthma.html)",
+   "Medical_book.pdf, PDF page 394",
+   "MedlinePlus: Asthma in Children (https://medlineplus.gov/asthmainchildren.html)",
+   "Medical_book.pdf, PDF page 250"
+  ],
+  "top_rerank_score": 5.42,
+  "abstained": false,
+  "seconds": 4.2,
+  "condensed_query": "What are common triggers of an asthma attack?",
+  "cleaned_query": "What are common triggers of asthma attacks?"
+ },
+ {
+  "id": "m04",
+  "question": "In a blood pressure reading, what does the systolic number measure?",
+  "page": null,
+  "title": "High Blood Pressure",
+  "reference_answer": "The pressure when the heart beats and pumps blood.",
+  "key_phrases": [
+   "systolic"
+  ],
+  "answerable": true,
+  "answer": "The systolic number measures pressure inside your arteries when your heart beats.",
+  "contexts": [
+   "How to Prevent High Blood Pressure\nAround half of American adults have high blood pressure (hypertension). Many of those people don't know they have it because there are usually no warning signs. This can be dangerous, because high blood pressure can lead to life-threatening conditions like heart attack or stroke. The good news is that you can often prevent or treat high blood pressure. Early diagnosis and heart-healthy lifestyle changes can keep high blood pressure from seriously damaging your health.\nWhat is blood pressure?\nEach time your heart beats, it pumps blood into your arteries (the blood vessels that carry blood from your heart to the tissues and organs in your body). Blood pressure is the force of your blood pushing against the walls of your arteries. Blood pressure is measured as two numbers:\n- Systolic pressure (the first and higher number) measures pressure inside your arteries when your heart beats\n- Diastolic pressure (the second and lower number) measures the pressure inside your arteries when your heart rests between beats\nAs an example, a blood pressure reading of 120/80 means a systolic of 120 and a diastolic of 80.\nHow is high blood pressure diagnosed?",
+   "High Blood Pressure\nWhat is blood pressure?\nBlood pressure is the force of your blood pushing against the walls of your arteries. Each time your heart beats, it pumps blood into the arteries. Your blood pressure is highest when your heart beats, pumping the blood. This is called systolic pressure. When your heart is at rest, between beats, your blood pressure falls. This is called diastolic pressure.\nYour blood pressure reading uses these two numbers. Usually the systolic number comes before or above the diastolic number. For example, 120/80 means a systolic of 120 and a diastolic of 80.\nHow is high blood pressure diagnosed?\nHigh blood pressure usually has no symptoms. So the only way to find out if you have it is to get regular blood pressure checks from your health care provider. Your provider will use a gauge, a stethoscope or electronic sensor, and a blood pressure cuff. They will take two or more readings at separate appointments before making a diagnosis.\n Blood Pressure Category\n Systolic Blood Pressure\n Diastolic Blood Pressure\n Normal\n Less than 120\n and\n Less than 80\n Elevated\n 120 - 129\n and\n Less than 80\n High Blood Pressure Stage 1\n 130 - 139\n or\n 80 - 89\n High Blood Pressure Stage 2",
+   "How to Prevent High Blood Pressure\nAs an example, a blood pressure reading of 120/80 means a systolic of 120 and a diastolic of 80.\nHow is high blood pressure diagnosed?\nHigh blood pressure usually has no symptoms. So the only way to find out if you have it is to get regular blood pressure checks from your health care provider. Your provider will use a gauge, a stethoscope or electronic sensor, and a blood pressure cuff. They will take two or more readings at separate appointments before making a diagnosis:\n Blood Pressure Category\n Systolic Blood Pressure\n Diastolic Blood Pressure\n Normal\n Less than 120\n and\n Less than 80\n Elevated\n 120 - 129\n and\n Less than 80\n High Blood Pressure Stage 1\n 130 - 139\n or\n 80 - 89\n High Blood Pressure Stage 2\n 140 or higher\n or\n 90 or higher\n Hypertensive Crisis (dangerously high blood pressure - seek medical care right away)\n Higher than 180\n and\n Higher than 120\nFor children and teens, the provider compares the blood pressure reading to what is normal for other kids who are the same age, height, and sex.\nWho is more likely to develop high blood pressure?\nAnyone can develop high blood pressure, but there are certain factors that can increase your risk:",
+   "Low Blood Pressure\nYou've probably heard that high blood pressure is a problem. Sometimes blood pressure that is too low can also cause problems.\nBlood pressure is the force of your blood pushing against the walls of your arteries. Each time your heart beats, it pumps out blood into the arteries. Your blood pressure is highest when your heart beats, pumping the blood. This is called systolic pressure. When your heart is at rest, between beats, your blood pressure falls. This is the diastolic pressure. Your blood pressure reading uses these two numbers. Usually they're written one above or before the other, such as 120/80. If your blood pressure reading is 90/60 or lower, you have low blood pressure. \nSome people have low blood pressure all the time. They have no symptoms and their low readings are normal for them. In other people, blood pressure drops below normal because of a medical condition or certain medicines. Some people may have symptoms of low blood pressure when standing up too quickly. Low blood pressure is a problem only if it causes dizziness, fainting or in extreme cases, shock. \nNIH: National Heart, Lung, and Blood Institute"
+  ],
+  "context_pages": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "context_titles": [
+   "How to Prevent High Blood Pressure",
+   "High Blood Pressure",
+   "How to Prevent High Blood Pressure",
+   "Low Blood Pressure"
+  ],
+  "citations": [
+   "MedlinePlus: How to Prevent High Blood Pressure (https://medlineplus.gov/howtopreventhighbloodpressure.html)",
+   "MedlinePlus: High Blood Pressure (https://medlineplus.gov/highbloodpressure.html)"
+  ],
+  "top_rerank_score": 6.77,
+  "abstained": false,
+  "seconds": 3.7,
+  "condensed_query": "In a blood pressure reading, what does the systolic number measure?",
+  "cleaned_query": "What does the systolic blood pressure measurement indicate?"
+ },
+ {
+  "id": "m05",
+  "question": "What goes wrong in the body in type 2 diabetes?",
+  "page": null,
+  "title": "Diabetes Type 2",
+  "reference_answer": "The body does not make enough insulin or does not use it well, so blood glucose stays too high.",
+  "key_phrases": [
+   "insulin"
+  ],
+  "answerable": true,
+  "answer": "In type 2 diabetes, the body doesn't make enough insulin or doesn't use insulin well, which is known as insulin resistance. As a result, glucose cannot effectively enter the cells, leading to high blood glucose levels. Over time, having too much glucose in the blood can cause health problems.",
+  "contexts": [
+   "Diabetes Type 2\nWhat is type 2 diabetes?\nType 2 diabetes is a disease in which your blood glucose, or blood sugar, levels are too high. Glucose is your main source of energy. It comes from the foods you eat. A hormone called insulin helps the glucose get into your cells to give them energy. If you have diabetes, your body doesn't make enough insulin or doesn't use insulin well. The glucose then stays in your blood and not enough goes into your cells.\nOver time, having too much glucose in your blood can cause health problems. But you can take steps to manage your diabetes and try to prevent these health problems.\nWhat causes type 2 diabetes?\nType 2 diabetes may be caused by a combination of factors:\n- Being overweight or having obesity\n- Not being physically active\n- Genetics and family history\nType 2 diabetes usually starts with insulin resistance. This is a condition in which your cells don't respond normally to insulin. As a result, your body needs more insulin to help the glucose enter your cells. At first, your body makes more insulin to try to get cells to respond. But over time, your body can't make enough insulin, and your blood glucose levels rise.\nWho is at risk for type 2 diabetes?",
+   "How to Prevent Diabetes\nWhat is diabetes?\nDiabetes, also called diabetes mellitus, is a disease that causes your blood glucose, or blood sugar, levels to be too high. There are three types of diabetes: type 1 diabetes, gestational diabetes, and type 2 diabetes. Type 2 diabetes is the most common type and may be prevented, delayed, or managed by making lifestyle changes.\nWhat is type 2 diabetes?\nIf you have type 2 diabetes, your body doesn't make enough insulin or doesn't use it well. This is called insulin resistance. Insulin is a hormone that helps glucose get into your cells. Glucose is your cells' main source of energy and comes from the foods you eat. If your body is resistant to insulin, then insulin can't get enough glucose into your cells. This then leads to glucose staying in your blood, leading to high blood glucose levels.\nOver time, having too much glucose in your blood can cause health problems. If you are at risk for type 2 diabetes, you might be able to prevent or delay developing it.\nWho is at risk for type 2 diabetes?\nMany people are at risk for type 2 diabetes. Your chances of getting it depend on a combination of risk factors such as your genes and lifestyle. The risk factors include:",
+   "Diabetes\n- Type 2 diabetes. This is the most common form of diabetes. If you have type 2 diabetes, your body may still be able to make insulin, but your cells don't respond well to insulin. They can't easily take up enough glucose from your blood.\n- Gestational diabetes. This is a form of diabetes that develops during pregnancy. It happens when your body can't make the extra insulin it needs during pregnancy.\nWhat causes diabetes?\nThe different types of diabetes have different causes:\n- Researchers think type 1 diabetes is caused by genes and factors in the environment that might trigger the disease.\n- Type 2 diabetes is caused by several factors, including lifestyle factors and genes. The lifestyle factors include not being physically active and being overweight or having obesity.\n- Researchers think gestational diabetes is caused by the hormonal changes of pregnancy along with genetic and lifestyle factors.\nWho is more likely to develop diabetes?\nThe different types of diabetes have different risk factors:\n- You can develop type 1 diabetes at any age, but it most often starts in childhood. Having a parent or sibling with type 1 diabetes may increase your chance of developing it."
+  ],
+  "context_pages": [
+   null,
+   null,
+   null
+  ],
+  "context_titles": [
+   "Diabetes Type 2",
+   "How to Prevent Diabetes",
+   "Diabetes"
+  ],
+  "citations": [
+   "MedlinePlus: Diabetes Type 2 (https://medlineplus.gov/diabetestype2.html)",
+   "MedlinePlus: How to Prevent Diabetes (https://medlineplus.gov/howtopreventdiabetes.html)",
+   "MedlinePlus: Diabetes (https://medlineplus.gov/diabetes.html)"
+  ],
+  "top_rerank_score": 6.79,
+  "abstained": false,
+  "seconds": 4.3,
+  "condensed_query": "What goes wrong in the body in type 2 diabetes?",
+  "cleaned_query": "What are the pathophysiological changes that occur in the body in type 2 diabetes?"
+ },
+ {
+  "id": "m06",
+  "question": "Can tuberculosis disease be cured?",
+  "page": null,
+  "title": "Tuberculosis",
+  "reference_answer": "It can almost always be cured with antibiotics.",
+  "key_phrases": [
+   "antibiotics"
+  ],
+  "answerable": true,
+  "answer": "Yes, TB disease (active TB) can almost always be cured with antibiotics if treated properly.",
+  "contexts": [
+   "Tuberculosis\nWhat is tuberculosis (TB)?\nTuberculosis (TB) is a bacterial disease that usually attacks the lungs. But it can also attack other parts of the body, including the kidneys, spine, and brain.\nNot everyone infected with TB bacteria (germs) becomes sick. So, there are two types of TB conditions:\n- Inactive (latent) TB infection, where the TB germs live in your body but don't make you sick. \n- TB disease (active TB) where you get sick from the TB germs. TB disease can almost always be cured with antibiotics. But if it's not treated properly, it can be fatal.\nTB is found in the U.S., but it is more common in certain other countries.\nWhat causes tuberculosis (TB)?\nTB is caused by bacteria (germs) called Mycobacterium tuberculosis. The germs spread from person to person through the air. People who have TB disease in their throat or lungs spread the germs in the air when they cough, sneeze, talk, or sing. If you breathe in the air that has the germs, you can get TB.\nTB is not spread by touching, kissing, or sharing food or dishes.\nYou're more likely to catch TB from people you live or work with than from people you see for shorter amounts of time.",
+   "Purpose\nTuberculosis is a disease caused by Mycobacterium\ntuberculae, a bacteria that is passed between people\nthrough the air. The disease can be cured with proper\ndrug therapy, but because the bacteria may become resis-\ntant to any single drug, combinations of antituberculosis\ndrugs are used to treat tuberculosis (TB) are normally\nrequired for effective treatment. At the start of the 20th\nCentury, tuberculosis was the most common cause of\ndeath in the United States, but was laregly eliminated\nwith better living conditions. It is most common in areas\nof crowding and poor ventilation, suich as crowded\nurban areas and prisons. In some areas, the AIDS epi-\ndemic has been accompanied by an increase in the preva-\nlence of tuberculosis.\nSome antituberculosis drugs also are used to treat or\nprevent other infections such as Mycobacterium avium\ncomplex (MAC), which causes disease throughout the\nbodies of people with AIDS or other diseases of the\nimmune system.\nDescription\nAntituberculosis drugs are available only with a\nphysician’s prescription and come in tablet, capsule, liq-\nuid and injectable forms. Some commonly used antitu-\nberculosis drugs are cycloserine (Seromycin), ethambu-",
+   "Tuberculosis\nWhat is the treatment for tuberculosis (TB)?\nThe treatment for both inactive TB infection and TB disease is antibiotics. To make sure you get rid of all the TB germs in your body, it's very important to follow the directions for taking your medicine.\nIf you don't follow the directions, the TB germs in your body could change and become antibiotic resistant. That means the medicine may stop working and your TB may become hard to cure.\n- For inactive TB infections, you need to take medicines for three, four, six, or nine months, depending on the treatment plan. Treatment helps make sure you don't get TB disease in the future. \n- For active TB disease, you usually need to take medicines for four, six, or nine months, depending on the treatment plan. Treatment will almost always cure you if you take your pills the right way. \n- For TB disease in your lungs or throat, you'll need to stay home for a few weeks, so you don't spread disease to other people. You can protect the people you live with by: \n- Covering your nose and mouth.\n- Opening windows when possible.\n- Not getting too close to them."
+  ],
+  "context_pages": [
+   null,
+   323.0,
+   null
+  ],
+  "context_titles": [
+   "Tuberculosis",
+   null,
+   "Tuberculosis"
+  ],
+  "citations": [
+   "MedlinePlus: Tuberculosis (https://medlineplus.gov/tuberculosis.html)",
+   "Medical_book.pdf, PDF page 324"
+  ],
+  "top_rerank_score": 9.49,
+  "abstained": false,
+  "seconds": 3.6,
+  "condensed_query": "Can tuberculosis disease be cured?",
+  "cleaned_query": "Can tuberculosis be cured?"
+ },
+ {
+  "id": "m07",
+  "question": "What is the difference between latent and active TB?",
+  "page": null,
+  "title": "Tuberculosis",
+  "reference_answer": "In latent TB the germs are in the body but do not make you sick; in active TB disease you are sick.",
+  "key_phrases": [
+   "latent"
+  ],
+  "answerable": true,
+  "answer": "Latent TB infection means the TB germs live in your body but don't make you sick, and you can't spread TB to others. Active TB disease means the TB germs are growing inside your body, making you sick, and you can spread the germs to other people. People with latent TB may get sick with active TB disease in the future if their immune system becomes weak.",
+  "contexts": [
+   "Tuberculosis\nWhat is tuberculosis (TB)?\nTuberculosis (TB) is a bacterial disease that usually attacks the lungs. But it can also attack other parts of the body, including the kidneys, spine, and brain.\nNot everyone infected with TB bacteria (germs) becomes sick. So, there are two types of TB conditions:\n- Inactive (latent) TB infection, where the TB germs live in your body but don't make you sick. \n- TB disease (active TB) where you get sick from the TB germs. TB disease can almost always be cured with antibiotics. But if it's not treated properly, it can be fatal.\nTB is found in the U.S., but it is more common in certain other countries.\nWhat causes tuberculosis (TB)?\nTB is caused by bacteria (germs) called Mycobacterium tuberculosis. The germs spread from person to person through the air. People who have TB disease in their throat or lungs spread the germs in the air when they cough, sneeze, talk, or sing. If you breathe in the air that has the germs, you can get TB.\nTB is not spread by touching, kissing, or sharing food or dishes.\nYou're more likely to catch TB from people you live or work with than from people you see for shorter amounts of time.",
+   "Tuberculosis\nWhat are the symptoms of tuberculosis (TB)?\nMost people who have TB germs in their bodies don't get sick with TB disease. Instead, they have inactive TB infection. With an inactive TB infection, you:\n- Don't have symptoms\n- Can't spread TB to others\n- Could get sick with active TB disease in the future if your immune system becomes weak for another reason\n- Need to take medicine to prevent getting sick with active TB disease in the future\nIf you have TB disease, the TB germs are active, meaning that they are growing (multiplying) inside your body and making you sick. If the TB is growing in your lungs or throat, you can spread the TB germs to other people. You can get sick with TB disease weeks to years after you're infected with TB germs.\nWith TB disease, your symptoms will depend on where the TB is growing in your body:\n- General symptoms may include: \n- Chills and fever\n- Night sweats (heavy sweating during sleep)\n- Losing weight without trying\n- Loss of appetite\n- Weakness or fatigue\n- Symptoms from TB disease in your lungs may include:\n- A cough that lasts longer than 3 weeks\n- Coughing up blood or sputum (a thick mucus from the lungs)\n- Chest pain",
+   "Tuberculosis\n- A cough that lasts longer than 3 weeks\n- Coughing up blood or sputum (a thick mucus from the lungs)\n- Chest pain\nHow is tuberculosis (TB) diagnosed?\nYour health care provider or your local health department can test you to find out if you have TB germs in your body. They will give you either a TB skin or blood test.\nIf your test shows that you have TB germs, you'll need to have other tests to see if the germs are actively growing:\n- Tests for TB disease in the lungs usually include testing samples of your sputum and having chest x-rays. \n- Tests for TB disease in other parts of your body may include tests of urine and tissue samples. \nYou may need a TB test if you have symptoms of TB disease or if you are at high risk because you are more likely to be near someone with TB disease.\nPeople who have HIV also need to get tested for TB. HIV weakens your immune system. So if you have both HIV and inactive TB, the TB can quickly become active TB disease. You will need treatment for the inactive TB as soon as possible to prevent active TB disease.\nWhat is the treatment for tuberculosis (TB)?"
+  ],
+  "context_pages": [
+   null,
+   null,
+   null
+  ],
+  "context_titles": [
+   "Tuberculosis",
+   "Tuberculosis",
+   "Tuberculosis"
+  ],
+  "citations": [
+   "MedlinePlus: Tuberculosis (https://medlineplus.gov/tuberculosis.html)"
+  ],
+  "top_rerank_score": 5.22,
+  "abstained": false,
+  "seconds": 5.3,
+  "condensed_query": "What is the difference between latent and active TB?",
+  "cleaned_query": "What is the difference between latent tuberculosis infection and active tuberculosis disease?"
+ },
+ {
+  "id": "m08",
+  "question": "An animal just bit me. What should I do to avoid rabies?",
+  "page": null,
+  "title": "Rabies",
+  "reference_answer": "Wash the wound well and get medical care right away; a series of shots can prevent rabies.",
+  "key_phrases": [
+   "wash the wound"
+  ],
+  "answerable": true,
+  "answer": "You should wash the wound well with soap and water as soon as possible and then get medical care. A series of shots can prevent rabies in people exposed to the virus, and you need to get them right away. Additionally, ensure your pets are vaccinated against rabies.",
+  "contexts": [
+   "with animals and taught to act appropriately around\nthem. An animal that is unusually aggressive or behaving\nstrangely (e.g. a raccoon that is active during the day-\ntime) should be avoided and reported to the local animal\ncontrol authorities; it may be infected with the rabies\nvirus. All pets should be vaccinated against rabies and\nwild animals should not be taken in as pets. People\nshould also avoid trying to break up fights between ani-\nmals and should as a rule approach unknown cats and\ndogs very cautiously, especially on their territory. Final-\nly, animals should not be trained to fight.\nResources\nBOOKS\nKizer, Kenneth W. “Animal Bites.” In Infectious Diseases. 2nd\ned. Ed. Sherwood L. Gorbach, John G. Bartlett, and Neil\nR. Blacklow. Philadelphia: W. B. Saunders, 1998.\nPERIODICALS\nDumyati, Ghinwa K., Nayef El-Daher, and C. Richard Magnussen.\n“Animal and Human Bite Wounds: Immunization, Prophylax-\nis, and Treatment.”Consultant37 (June 1997): 1501.\nLewis, Katherine T., and Melissa Stiles. “Management of Cat\nand Dog Bites.”American Family Physician 52 (August\n1995): 479.\nPresutti, R. John. “Bite Wounds: Early Treatment and Prophy-",
+   "Rabies\nRabies is a deadly animal disease caused by a virus. It can happen in wild animals, including raccoons, skunks, bats and foxes, or in dogs, cats or farm animals. People get it from the bite of an infected animal. \nIn people, symptoms of rabies include fever, headache and fatigue, then confusion, hallucinations and paralysis. Once the symptoms begin, the disease is usually fatal. A series of shots can prevent rabies in people exposed to the virus. You need to get them right away. If an animal bites you, wash the wound well; then get medical care. \nTo help prevent rabies:\n- Vaccinate your pet. Rabies vaccines are available for dogs, cats and farm animals\n- Don't let pets roam\n- Don't approach stray animals. Animals with rabies might be aggressive and vicious, or tired and weak\nCenters for Disease Control and Prevention",
+   "Animal Bites\nWild animals usually avoid people. They might attack, however, if they feel threatened, are sick, or are protecting their young or territory. Attacks by pets are more common. Animal bites rarely are life-threatening, but if they become infected, you can develop serious medical problems. \nTo prevent animal bites and complications from bites:\n- Never pet, handle, or feed unknown animals \n- Leave snakes alone\n- Watch your children closely around animals\n- Vaccinate your cats, ferrets, and dogs against rabies\n- Spay or neuter your dog to make it less aggressive\n- Get a tetanus booster if you have not had one recently\n- Wear boots and long pants when you are in areas with venomous snakes\nIf an animal bites you, clean the wound with soap and water as soon as possible. Get medical attention if necessary.\nCenters for Disease Control and Prevention"
+  ],
+  "context_pages": [
+   221.0,
+   null,
+   null
+  ],
+  "context_titles": [
+   null,
+   "Rabies",
+   "Animal Bites"
+  ],
+  "citations": [
+   "Medical_book.pdf, PDF page 222",
+   "MedlinePlus: Rabies (https://medlineplus.gov/rabies.html)",
+   "MedlinePlus: Animal Bites (https://medlineplus.gov/animalbites.html)"
+  ],
+  "top_rerank_score": 4.66,
+  "abstained": false,
+  "seconds": 4.4,
+  "condensed_query": "An animal just bit me. What should I do to avoid rabies?",
+  "cleaned_query": "What are the recommended steps to prevent rabies after an animal bite?"
+ },
+ {
+  "id": "m09",
+  "question": "What can trigger a migraine?",
+  "page": null,
+  "title": "Migraine",
+  "reference_answer": "Stress, anxiety, hormonal changes, bright lights, loud noises, strong smells, medicines, sleep changes, caffeine and others.",
+  "key_phrases": [
+   "stress"
+  ],
+  "answerable": true,
+  "answer": "Migraine triggers can include stress, anxiety, hormonal changes in women, bright or flashing lights, loud noises, strong smells, certain medicines, too much or not enough sleep, sudden changes in weather or environment, overexertion, tobacco, caffeine or caffeine withdrawal, skipped meals, and medication overuse. Certain foods and ingredients, especially when combined with other triggers, can also provoke migraines, including alcohol, chocolate, aged cheeses, monosodium glutamate (MSG), some fruits and nuts, fermented or pickled goods, yeast, and cured or processed meats.",
+  "contexts": [
+   "Migraine\nWhat are migraines?\nMigraines are a recurring type of headache. They cause moderate to severe pain that is throbbing or pulsing. The pain is often on one side of your head. You may also have other symptoms, such as nausea and weakness. You may be sensitive to light and sound.\nWhat causes migraines?\nResearchers believe that migraine has a genetic cause. There are also a number of factors that can trigger a migraine. These factors vary from person to person, and they include:\n- Stress\n- Anxiety\n- Hormonal changes in women\n- Bright or flashing lights\n- Loud noises\n- Strong smells\n- Medicines\n- Too much or not enough sleep\n- Sudden changes in weather or environment\n- Overexertion (too much physical activity)\n- Tobacco\n- Caffeine or caffeine withdrawal\n- Skipped meals\n- Medication overuse (taking medicine for migraines too often)\nSome people have found that certain foods or ingredients can trigger headaches, especially when they are combined with other triggers. These foods and ingredients include:\n- Alcohol\n- Chocolate\n- Aged cheeses\n- Monosodium glutamate (MSG)\n- Some fruits and nuts\n- Fermented or pickled goods\n- Yeast\n- Cured or processed meats\nWho is at risk for migraines?",
+   "Migraine\nHow are migraines treated?\nThere is no cure for migraines. Treatment focuses on relieving symptoms and preventing additional attacks.\nThere are different types of medicines to relieve symptoms. They include triptan drugs, ergotamine drugs, and pain relievers. The sooner you take the medicine, the more effective it is.\nThere are also other things you can do to feel better:\n- Resting with your eyes closed in a quiet, darkened room\n- Placing a cool cloth or ice pack on your forehead\n- Drinking fluids\nThere are some lifestyle changes you can make to prevent migraines:\n- Stress management strategies, such as exercise, relaxation techniques, and biofeedback, may reduce the number and severity of migraines. Biofeedback uses electronic devices to teach you to control certain body functions, such as your heartbeat, blood pressure, and muscle tension.\n- Make a log of what seems to trigger your migraines. You can learn what you need to avoid, such as certain foods and medicines. It also help you figure out what you should do, such as establishing a consistent sleep schedule and eating regular meals.",
+   "ber previously familiar information or the events pre-\nceding the trauma.\n• Transient global amnesia. This type of amnesia has no\nconsistently identifiable cause, but researchers have\nsuggested that migraines or transient ischemic attacks\nmay be the trigger. (A transient ischemic attack ,\nsometimes called “a small stroke,” occurs when a\nblockage in an artery temporarily blocks off blood sup-\nply to part of the brain.) A victim experiences sudden\nconfusion and forgetfulness. Attacks can be as brief as\n30-60 minutes or can last up to 24 hours. In severe\nattacks, a person is completely disoriented and may\nexperience retrograde amnesia that extends back sever-\nal years. While very frightening for the patient, tran-\nsient global amnesia generally has an excellent progno-\nsis for recovery.\nDiagnosis\nIn diagnosing amnesia and its cause, doctors look at\nseveral factors. During a physical examination, the doc-\ntor inquires about recent traumas or illnesses, drug and\nmedication history, and checks the patient’s general\nhealth. Psychological exams may be ordered to deter-\nmine the extent of amnesia and the memory system\naffected. The doctor may also order imaging tests such as"
+  ],
+  "context_pages": [
+   null,
+   null,
+   165.0
+  ],
+  "context_titles": [
+   "Migraine",
+   "Migraine",
+   null
+  ],
+  "citations": [
+   "MedlinePlus: Migraine (https://medlineplus.gov/migraine.html)"
+  ],
+  "top_rerank_score": 8.79,
+  "abstained": false,
+  "seconds": 5.5,
+  "condensed_query": "What can trigger a migraine?",
+  "cleaned_query": "What are the common triggers for migraines?"
+ },
+ {
+  "id": "m10",
+  "question": "What is the most common cause of anemia?",
+  "page": null,
+  "title": "Anemia",
+  "reference_answer": "Not having enough iron.",
+  "key_phrases": [
+   "iron"
+  ],
+  "answerable": true,
+  "answer": "The most common cause of anemia is not having enough iron.",
+  "contexts": [
+   "white blood cells and platelets (disc-shaped cells that\nallow the blood to clot). This disorder may be inherited\nor acquired as a result of:\n• recent severe illness\n• long-term exposure to industrial chemicals\n• use of anticancer drugs and certain other medications\nANEMIA OF CHRONIC DISEASE. Cancer, chronic\ninfection or inflammation, and kidney and liver disease\noften cause mild or moderate anemia. Chronic liver fail-\nure generally produces the most severe symptoms.\nCauses and symptoms\nAnemia is caused by bleeding, decreased red blood\ncell production, or increased red blood cell destruction.\nPoor diet can contribute to vitamin deficiency and iron\ndeficiency anemias in which fewer red blood cells are\nproduced. Hereditary disorders and certain diseases can\ncause increased blood cell destruction. However, exces-\nsive bleeding is the most common cause of anemia, and\nthe speed with which blood loss occurs has a significant\neffect on the severity of symptoms. Chronic blood loss is\nusually a consequence of:\n• cancer\n• gastrointestinal tumors\n• diverticulosis\n• polyposis\n• heavy menstrual flow\n• hemorrhoids\n• nosebleeds\n• stomach ulcers\n• long-standing alcohol abuse",
+   "Anemia\nIf you have anemia, your blood does not carry enough oxygen to the rest of your body. The most common cause of anemia is not having enough iron. Your body needs iron to make hemoglobin. Hemoglobin is an iron-rich protein that gives the red color to blood. It carries oxygen from the lungs to the rest of the body.\nAnemia has three main causes: blood loss, lack of red blood cell production, and high rates of red blood cell destruction.\nConditions that may lead to anemia include:\n- Heavy periods\n- Pregnancy\n- Ulcers\n- Colon polyps or colon cancer\n- Inherited disorders\n- A diet that does not have enough iron, folic acid or vitamin B12\n- Blood disorders such as sickle cell anemia and thalassemia, or cancer\n- Aplastic anemia, a condition that can be inherited or acquired\n- G6PD deficiency, a metabolic disorder\nAnemia can make you feel tired, cold, dizzy, and irritable. You may be short of breath or have a headache.\nYour doctor will diagnose anemia with a physical exam and blood tests. Treatment depends on the kind of anemia you have.\nNIH: National Heart, Lung, and Blood Institute",
+   "Aplastic Anemia\nWhat is aplastic anemia?\nAplastic anemia is a rare but serious blood disorder. If you have it, your bone marrow doesn't make enough new blood cells. It happens when there is damage to stem cells inside your bone marrow. There are different types of aplastic anemia, including Fanconi anemia.\nWhat causes aplastic anemia?\nThe causes of aplastic anemia can include:\n- Autoimmune disorders, which are the most common cause\n- Certain inherited gene changes, such as the one that can cause Fanconi anemia\n- Toxic substances, such as pesticides, arsenic, and benzene\n- Radiation therapy and chemotherapy for cancer\n- Certain medicines\n- Viral infections such as hepatitis, Epstein-Barr virus, or HIV\n- Pregnancy\nIn many people, the cause is unknown. This is called idiopathic aplastic anemia.\nWhat are the symptoms of aplastic anemia?\nAplastic anemia can develop suddenly or slowly. It can be mild or severe. The symptoms of aplastic anemia can include:\n- Fatigue\n- Weakness\n- Dizziness\n- Shortness of breath\n- Easy bruising or bleeding\nWhat other problems can aplastic anemia cause?"
+  ],
+  "context_pages": [
+   195.0,
+   null,
+   null
+  ],
+  "context_titles": [
+   null,
+   "Anemia",
+   "Aplastic Anemia"
+  ],
+  "citations": [
+   "Medical_book.pdf, PDF page 196",
+   "MedlinePlus: Anemia (https://medlineplus.gov/anemia.html)",
+   "MedlinePlus: Aplastic Anemia (https://medlineplus.gov/aplasticanemia.html)"
+  ],
+  "top_rerank_score": 9.04,
+  "abstained": false,
+  "seconds": 2.8,
+  "condensed_query": "What is the most common cause of anemia?",
+  "cleaned_query": "What is the most common cause of anemia?"
+ }
+]

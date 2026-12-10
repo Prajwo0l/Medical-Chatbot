@@ -1,0 +1,9 @@
+.env
+.git
+.cache
+.venv*
+eval
+tests
+research
+__pycache__
+.DS_Store
