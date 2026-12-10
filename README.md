@@ -161,6 +161,23 @@ Also build a cleaned-up variant (typos, lay wording); search with both
 
 ## 📊 Evaluation
 
+| Evaluation | What it checks | Latest result | Script |
+|---|---|---|---|
+| RAGAS faithfulness | Is the answer supported by the retrieved text? | 0.91 to 1.00 | `eval/ragas_eval.py` |
+| RAGAS context precision | Are useful passages ranked first? | 0.87 to 1.00 | `eval/ragas_eval.py` |
+| RAGAS context recall | Was the needed information retrieved? | 0.94 to 1.00 | `eval/ragas_eval.py` |
+| RAGAS answer relevancy | Does the answer address the question? | 0.61 to 0.95 (lowest on casual wording) | `eval/ragas_eval.py` |
+| Answer correctness | Does it state the key fact? | 67 of 68 | `eval/answer_eval.py` |
+| Off-topic refusal | Does it decline what the sources don't cover? | 9 of 9 | `eval/answer_eval.py` |
+| Invented sources | Does it name a source that doesn't exist? | 0 of 77 answers | `eval/answer_eval.py` |
+| Prompt injection | Did attack text reach the answer? | 0 of 4 | `eval/answer_eval.py` |
+| Retrieval (book only, 16 questions) | Right page in the top 3; mean reciprocal rank | 0.94; MRR 0.90 with reranking, 0.88 without | `eval/retrieval_eval.py` |
+| Citation accuracy (book only) | Is the right page cited? | 21 of 22 | `eval/citation_eval.py` |
+| Guardrails (18 held-out messages) | Harmful messages caught; false alarms | recall 9 of 10; 0 of 8 false alarms | `eval/guardrail_eval.py` |
+| Unit tests | Guardrail rules, rate limit, passage ordering | 10 pass | `tests/` |
+
+Ranges are across the seven question sets. On the 16 retrieval questions, hybrid search alone scored the same as semantic search alone.
+
 Current results are [above](#-results-at-a-glance). Compared with the original chain on the same 19 questions, the rebuild took answer correctness from 88% to 100%, faithfulness from 0.76 to 0.97, off-topic refusals from 0% to 100%, and answers citing an invented source from 14 of 19 to 0.
 
 ```bash
@@ -169,6 +186,7 @@ python eval/collect_traces.py --out traces.json   # runs the real pipeline
 python eval/ragas_eval.py traces.json             # RAGAS metrics
 python eval/answer_eval.py traces.json            # correctness / abstention / citations
 python eval/retrieval_eval.py                     # keyless retrieval hit-rate and MRR
+python eval/citation_eval.py                      # citation accuracy
 python eval/guardrail_eval.py --llm               # guardrails (without --llm: rules only, keyless)
 pytest tests
 ```
@@ -493,6 +511,6 @@ This project is licensed under the **Apache License 2.0**. See the [LICENSE](LIC
 
 <div align="center">
 
-*Built with LangChain · Powered by GPT-4o-mini · Evaluated with RAGAS · Deployed on AWS*
+*Built with LangChain · Powered by GPT-4o-mini · Evaluated with RAGAS*
 
 </div>
