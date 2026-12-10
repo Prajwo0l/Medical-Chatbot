@@ -30,10 +30,24 @@ RAGAS metrics cover the answerable questions only.
 | `questions_stress.jsonl` | 11 + 2 | Lay wording, typos, follow-ups, injection |
 | `questions_lay_holdout.jsonl` | 6 + 2 | Lay wording, written after the stress set exposed problems |
 | `questions_medlineplus.jsonl` | 10 + 0 | The MedlinePlus data |
+| `questions_genetics.jsonl` | 7 + 0 | The MedlinePlus Genetics data |
 
 Key phrases for answerable questions were checked against the source text.
 
-## Current results (v3: book + MedlinePlus)
+## Current results (v4: book + MedlinePlus + MedlinePlus Genetics)
+
+| Set | Correct | Off-topic declined | Faithfulness | Context precision | Context recall | Answer relevancy |
+|---|---|---|---|---|---|---|
+| Main | 100% | 100% | 0.97 | 0.92 | 1.00 | 0.95 |
+| Hold-out | 100% | 100% | 1.00 | 0.97 | 1.00 | 0.83 |
+| Stress | 100% | 100% | 0.97 | 0.88 | 1.00 | 0.64 |
+| Lay hold-out | 83% | 100% | 0.86 | 0.87 | 0.94 | 0.61 |
+| MedlinePlus | 100% | n/a | 1.00 | 0.93 | 0.99 | 0.88 |
+| Genetics | 100% | n/a | 1.00 | 0.98 | 1.00 | 0.89 |
+
+Adding the genetics source changed no correctness score; other differences from v3 are within judge noise. Invented sources: 0 across all 65 answers. The right topic reached the context for 7 of 7 genetics questions. Median latency per set ranged from 3.5 to 8.2 s on a local Mac.
+
+## Previous results (v3: book + MedlinePlus)
 
 | Set | Correct | Off-topic declined | Faithfulness | Context precision | Context recall | Answer relevancy |
 |---|---|---|---|---|---|---|
@@ -58,6 +72,7 @@ Key phrases for answerable questions were checked against the source text.
 | v2.2 (rejected) | Replace the question with an LLM rewrite | **75% / 0.78** |
 | v2.3 | Search with both question and rewrite | 100% / 0.97 |
 | v3 | MedlinePlus added, guardrails | 100% / 0.97 |
+| v4 | MedlinePlus Genetics added | 100% / 0.97 |
 
 **Baseline findings** (19 questions): LLM compression left 4 with no context and the model answered from memory with wrong numbers; BM25 indexed only 200 of 10,084 chunks; the reranker only affected citations; 14 of 19 answers cited sources that do not exist; 0 of 3 off-topic questions were declined; median 29 s.
 
@@ -89,7 +104,7 @@ Saved runs: `traces_*.json` (answers and context), `ragas_traces_*.json`, `answe
 
 ## Known limits
 
-* **Small sets.** 49 answerable and 9 off-topic questions. One question moves a score by 6 to 17 points.
+* **Small sets.** 56 answerable and 9 off-topic questions. One question moves a score by 6 to 17 points.
 * **No human review.** The source texts are published references, but an AI wrote the questions and judged the answers.
 * **Optimistic where tuned.** The stress set was used to design v2.3. The hold-outs are the fairer signal, and they are tiny.
 * **Low answer relevancy** on casual and short factual questions is partly a property of the metric.

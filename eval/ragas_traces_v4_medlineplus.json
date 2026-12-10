@@ -1,0 +1,72 @@
+[
+ {
+  "id": "m01",
+  "faithfulness": 1.0,
+  "context_precision": 0.8333333332916666,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.9449731180794004
+ },
+ {
+  "id": "m02",
+  "faithfulness": 1.0,
+  "context_precision": 0.9999999999,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.9258653923522154
+ },
+ {
+  "id": "m03",
+  "faithfulness": 1.0,
+  "context_precision": 0.9999999999666667,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.9999995104015363
+ },
+ {
+  "id": "m04",
+  "faithfulness": 1.0,
+  "context_precision": 0.9999999999666667,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.9003248781102258
+ },
+ {
+  "id": "m05",
+  "faithfulness": 1.0,
+  "context_precision": 0.9999999999666667,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.6643876721628345
+ },
+ {
+  "id": "m06",
+  "faithfulness": 1.0,
+  "context_precision": 0.9999999999666667,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.9104521095910766
+ },
+ {
+  "id": "m07",
+  "faithfulness": 1.0,
+  "context_precision": 0.9999999999666667,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.9117833957258877
+ },
+ {
+  "id": "m08",
+  "faithfulness": 1.0,
+  "context_precision": 0.9999999999666667,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.7645964800576172
+ },
+ {
+  "id": "m09",
+  "faithfulness": 0.96,
+  "context_precision": 0.9999999999666667,
+  "context_recall": 0.9,
+  "answer_relevancy": 0.7985495506499084
+ },
+ {
+  "id": "m10",
+  "faithfulness": 1.0,
+  "context_precision": 0.49999999995,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.9999995076038141
+ }
+]

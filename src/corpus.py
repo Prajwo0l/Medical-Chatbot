@@ -3,6 +3,8 @@
   book         PDFs in data/, indexed by store_index.py into the default Pinecone namespace
   medlineplus  data/medlineplus.jsonl (public-domain NLM health-topic summaries),
                indexed by scripts/index_medlineplus.py into the "medlineplus" namespace
+  genetics     data/genetics.jsonl (public-domain MedlinePlus Genetics condition summaries),
+               indexed by scripts/index_medlineplus.py genetics
 """
 import hashlib
 import json
@@ -18,7 +20,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 CACHE_DIR = ROOT / ".cache"
 MEDLINEPLUS_FILE = DATA_DIR / "medlineplus.jsonl"
-NAMESPACES = {"book": "", "medlineplus": "medlineplus"}
+GENETICS_FILE = DATA_DIR / "genetics.jsonl"
+NAMESPACES = {"book": "", "medlineplus": "medlineplus", "genetics": "genetics"}
 
 
 def book_chunks():
@@ -34,23 +37,27 @@ def book_chunks():
     return children
 
 
-def medlineplus_chunks():
+def medlineplus_chunks(path=MEDLINEPLUS_FILE, prefix="mplus"):
     parent_sp = RecursiveCharacterTextSplitter(chunk_size=1200, chunk_overlap=150)
     child_sp = RecursiveCharacterTextSplitter(chunk_size=400, chunk_overlap=50)
     out = []
-    for line in MEDLINEPLUS_FILE.read_text(encoding="utf-8").splitlines():
+    for line in path.read_text(encoding="utf-8").splitlines():
         t = json.loads(line)
         for i, parent in enumerate(parent_sp.split_text(t["text"])):
             for j, child in enumerate(child_sp.split_text(parent)):
                 # The topic title goes into every chunk: "How is it treated?" is useless without it.
                 out.append(Document(page_content=f"{t['title']}\n{child}", metadata={
-                    "id": f"mplus-{t['id']}-{i}-{j}", "doc_type": "medlineplus", "title": t["title"],
+                    "id": f"{prefix}-{t['id']}-{i}-{j}", "doc_type": "medlineplus", "title": t["title"],
                     "url": t["url"], "retrieved": t["retrieved"], "source": "MedlinePlus",
                     "parent_content": f"{t['title']}\n{parent}"}))
     return out
 
 
-LOADERS = {"book": book_chunks, "medlineplus": medlineplus_chunks}
+def genetics_chunks():
+    return medlineplus_chunks(GENETICS_FILE, "genetics")
+
+
+LOADERS = {"book": book_chunks, "medlineplus": medlineplus_chunks, "genetics": genetics_chunks}
 
 
 def load_corpus(sources):

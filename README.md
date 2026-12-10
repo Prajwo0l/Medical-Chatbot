@@ -127,11 +127,11 @@ Also build a cleaned-up variant (typos, lay wording); search with both
 
 ## 🛡️ Data, Guardrails and Design
 
-* **Two sources**: the reference book and 1,015 current [MedlinePlus](https://medlineplus.gov/) health topics (National Library of Medicine, public-domain summaries).
+* **Two sources**: the reference book and 1,015 current [MedlinePlus](https://medlineplus.gov/) health topics and 1,307 genetic-condition summaries (National Library of Medicine, public domain).
 * **Guardrails**: fixed crisis reply, no personal dosing figures, emergency notice, number check against sources, email/phone redaction, rate limit and daily cap, HTML-escaped chat output.
 * **Design and limits**: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). **All evaluations**: [`eval/README.md`](eval/README.md).
 
-The evaluation table below shows the v2 rebuild; current v3 results are in `eval/README.md`.
+The evaluation table below shows the v2 rebuild; current results are in `eval/README.md`.
 
 ---
 
@@ -292,6 +292,7 @@ Run python app.py to start the chatbot.
 
 ```bash
 python scripts/index_medlineplus.py
+python scripts/index_medlineplus.py genetics
 ```
 
 ### 8. Run the Application

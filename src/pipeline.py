@@ -107,7 +107,7 @@ class RAGPipeline:
         # A timeout matters in production: without one a stalled API call hangs the request forever.
         self.llm = ChatOpenAI(model=model or os.getenv("OPENAI_MODEL", "gpt-4o-mini"), temperature=0,
                               timeout=30, max_retries=2)
-        self.sources = sources or os.getenv("SOURCES", "book,medlineplus").split(",")
+        self.sources = sources or os.getenv("SOURCES", "book,medlineplus,genetics").split(",")
         self.embeddings = download_embedding()
         self.stores = [PineconeVectorStore.from_existing_index(
             embedding=self.embeddings, index_name=index_name, namespace=NAMESPACES[name]) for name in self.sources]

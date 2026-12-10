@@ -14,7 +14,7 @@ browser ──► /get (app.py)
           src/pipeline.py
              │ condense follow-up using chat history
              │ build a cleaned-up variant (typos, lay words)
-             │ hybrid search with both: Pinecone (book + medlineplus namespaces) + BM25 (all chunks)
+             │ hybrid search with both: Pinecone (book, medlineplus, genetics) + BM25 (all chunks)
              │ cross-encoder rerank; every chunk keeps its best score
              │ best score < -2.0 ───────────────► decline
              │ top 4 chunks ──► parent chunks, labelled by source
@@ -40,6 +40,7 @@ browser ──► /get (app.py)
 |---|---|---|---|
 | Reference book (PDF) | 637 pages, 10,084 chunks | default | About year 2000, so parts are out of date |
 | MedlinePlus health topics (NLM) | 1,015 topics, 8,160 chunks | `medlineplus` | Public domain summaries, retrieved December 2026 |
+| MedlinePlus Genetics (NLM) | 1,307 conditions, 8,407 chunks | `genetics` | Public domain summaries |
 
 Credit: MedlinePlus, National Library of Medicine. Only health-topic summaries are used, not images or the licensed encyclopedia.
 
@@ -48,9 +49,11 @@ Refresh MedlinePlus (safe to repeat; IDs are deterministic, though topics remove
 ```bash
 python scripts/prepare_medlineplus.py mplus_topics_YYYY-MM-DD.xml
 python scripts/index_medlineplus.py
+python scripts/prepare_genetics.py ghr-summaries.xml
+python scripts/index_medlineplus.py genetics
 ```
 
-`SOURCES=book` switches MedlinePlus off.
+`SOURCES` selects the sources (default `book,medlineplus,genetics`; `SOURCES=book` uses only the book).
 
 > **Check the book's licence.** `data/Medical_book.pdf` is committed to a public repository. If you do not have the right to redistribute it, remove it from the repository and its history.
 
