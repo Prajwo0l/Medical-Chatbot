@@ -1,0 +1,472 @@
+[
+ {
+  "id": "d01",
+  "question": "How many minutes of moderate activity should adults get each week?",
+  "page": 7,
+  "title": "Physical Activity Guidelines",
+  "reference_answer": "At least 150 to 300 minutes a week of moderate-intensity aerobic activity.",
+  "key_phrases": [
+   "150"
+  ],
+  "answerable": true,
+  "answer": "Adults should get at least 150 to 300 minutes of moderate-intensity aerobic physical activity each week.",
+  "contexts": [
+   "Physical Activity Guidelines for Americans, 2nd edition\nNo matter what the purpose—from walking the dog, to taking a dance or exercise class, to bicycling to the\nstor\ne—all types of aerobic activity count toward meeting the key guidelines. When putting the key guidelines\ninto action, it is important to consider the total amount of activity, how often, and at what intensity. For health\nbenefits, the total amount of moderate-to-vigorous physical activity is more important than the length of each\nphysical activity episode. In general, muscle-strengthening activities do not count toward meeting the aerobic\nkey guidelines. Table 5-1 lists some examples of aerobic and muscle-strengthening activities for older adults.\nHow Much Total Activity a Week?\nOlder adults should aim to do at least 150 to 300 minutes of moderate-intensity physical activity a week, or an\nequivalent amount (75 to 150 minutes) of vigorous-intensity activity. They can also do an equivalent amount of\nactivity by doing both moderate- and vigorous-intensity activity. As is true for people of all other ages, greater\namounts of physical activity provide additional and more extensive health benefits. Older adults who do",
+   "Physical Activity Guidelines for Americans, 2nd edition\ncombination of both. A simple rule of thumb is that 1 minute of vigorous-intensity activity counts the same as 2\nminutes of moderate-intensity activity. The lower limit of vigorous-intensity physical activity (6.0 METs) is twice\nthe lower limit of moderate-intensity activity (3.0 METs). Therefore, 75 minutes of vigorous-intensity activity a\nweek is roughly equivalent to 150 minutes of moderate-intensity activity a week. The recommendation that\nadults do 150 to 300 minutes of moderate-intensity physical activity or 75 to 150 minutes of vigorous-intensity\nphysical activity are both equivalent to doing about 500-1,000 MET-minutes a week. Because the MET range\nfor vigorous-intensity physical activity has no upper limit, highly fit people can exceed 1,000 MET-minutes in 75\nminutes if they do activities requiring 13.4 METs or more (running at approximately a 7.5 minute-per-mile pace\nor faster). This amount of activity will provide additional health benefits.\nUsing Relative Intensity to Meet Guidelines Expressed in T erms\nof Absolute Intensity\nThe aerobic key guideline uses METs (i.e., absolute intensity) of 3.0 to 5.9 METs for moderate-intensity activities",
+   "How Much Exercise Do I Need?\nRegular exercise is one of the best things you can do for your health. It has many benefits. It can improve your overall health and fitness and reduce your risk for many chronic diseases. To get the most benefit, here's how much physical activity you should get:\nFor adults\nGet at least 150 to 300 minutes of moderate-intensity or 75 to 150 minutes of vigorous-intensity aerobic physical activity each week. Or you could do a combination of the two:\n- Try to spread your physical activity out over several days of the week. That's better than trying to do it all in one or two days.\n- Some days you may not have long blocks of time to do physical activity. You can start slowly and break your exercise time into chunks. Even small amounts of exercise can be helpful. \n- Aerobic activities include walking fast, jogging, swimming, and biking.\n- Moderate intensity means that while you are doing that activity you should be able to say a few words in a row but not sing. \n- Vigorous intensity means that while you are doing that activity, you won't be able to say more than a few words without stopping for a breath.\nAlso, do strengthening activities two or more days per week:",
+   "Physical Activity Guidelines for Americans, 2nd edition\nChapter 5. Active Older Adults 75\nActive Older Adults\nOlder adults who are already active and meet or exceed the key guidelines range—150 to 300 minutes a\nweek—can gain additional and more extensive health benefits by reducing sedentary behavior and increasing\nrelatively moderate-intensity aerobic activity to 300 or more minutes a week. Muscle-strengthening activities\nshould also be done at least 2 days a week.\nSpecial Considerations\nMaintaining a Healthy Body Weight\nThe amount of physical activity necessary to successfully maintain a healthy body weight depends upon caloric\nintake and varies considerably among older adults. To help achieve and maintain a healthy body weight, older\nadults should do the equivalent of 150 minutes of moderate-intensity aerobic activity each week. If necessary,\nthey should increase their weekly minutes of aerobic physical activity gradually over time and decrease caloric\nintake to a point where they can achieve energy balance and a healthy weight.\nSome older adults will need a higher level of physical activity to maintain a healthy body weight or prevent\nweight r"
+  ],
+  "context_pages": [
+   68.0,
+   108.0,
+   null,
+   74.0
+  ],
+  "context_titles": [
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "How Much Exercise Do I Need?",
+   "Physical Activity Guidelines for Americans, 2nd edition"
+  ],
+  "citations": [
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 69 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)",
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 109 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)",
+   "MedlinePlus: How Much Exercise Do I Need? (https://medlineplus.gov/howmuchexercisedoineed.html)",
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 75 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)"
+  ],
+  "top_rerank_score": 9.6,
+  "abstained": false,
+  "seconds": 7.6,
+  "condensed_query": "How many minutes of moderate activity should adults get each week?",
+  "cleaned_query": "What is the recommended duration of moderate physical activity for adults per week?"
+ },
+ {
+  "id": "d02",
+  "question": "How much daily physical activity do children and teenagers need?",
+  "page": 7,
+  "title": "Physical Activity Guidelines",
+  "reference_answer": "60 minutes or more of moderate-to-vigorous activity daily.",
+  "key_phrases": [
+   "60 minutes"
+  ],
+  "answerable": true,
+  "answer": "Children and adolescents ages 6 through 17 years should do 60 minutes (1 hour) or more of moderate-to-vigorous physical activity daily. Most of this should be either moderate- or vigorous-intensity aerobic physical activity, including vigorous-intensity physical activity on at least 3 days a week. Additionally, they should include muscle-strengthening and bone-strengthening physical activity on at least 3 days a week.",
+  "contexts": [
+   "Physical Activity Guidelines for Americans, 2nd edition\n8 Physical Activity Guidelines for Americans\nKey Guidelines\nBelow are the key guidelines included in the Physical Activity Guidelines for Americans. The later chapters\nprovide context and additional information related to these summary statements.\nKey Guidelines for Preschool-Aged Children\n• P reschool-aged children (ages 3 through 5 years) should be physically active throughout the day\nto enhance growth and development.\n• Adult caregivers of preschool-aged children should encourage active play that includes a variety\nof activity types.\nKey Guidelines for Children and Adolescents\n• It is impor tant to provide young people opportunities and encouragement to participate in\nphysical activities that are appropriate for their age, that are enjoyable, and that offer variety.\n• Children and adolescents ages 6 through 17 years should do 60 minutes (1 hour) or more of\nmoderate-to-vigorous physical activity daily:\n• Aer\nobic: Most of the 60 minutes or more per day should be either moderate- or vigorousintensity aerobic physical activity and should include vigorous-intensity physical activity on\nat least 3 days a week.\n• Muscle",
+   "Physical Activity Guidelines for Americans, 2nd edition\nchapter. Adults play an important role in providing age-appropriate opportunities for physical activity. In doing\nso, they help lay an important foundation for lifelong, health-promoting physical activity. Adults need to\nencourage active play in children and encourage sustained and structured activity as children grow older. As\nchildren become adolescents, they typically reduce their physical activity, making it all the more important for\nadults to provide age-appropriate, enjoyable opportunities for physical activity and to encourage youth to\nparticipate.\nKey Guidelines for School-Aged Children and Adolescents\nIt is important to provide young people opportunities and encouragement to participate\nin physical activities that are appropriate for their age, that are enjoyable, and that\noffer variety.\nChildren and adolescents ages 6 through 17 years should do 60 minutes (1 hour) or\nmore of moderate-to-vigorous physical activity daily:\n• Aerobic: Most of the 60 minutes or more per day should be either moderate- or\nvigorous-intensity aerobic physical activity and should include vigorous-intensity\nphysical activity on at least 3 days a week.",
+   "Physical Activity Guidelines for Americans, 2nd edition\nat least 3 days a week.\n• Muscle\n-strengthening: As part of their 60 minutes or more of daily physical activity,\nchildren and adolescents should include muscle-strengthening physical activity on at least\n3 days a week.\n• Bone\n-strengthening: As part of their 60 minutes or more of daily physical activity,\nchildren and adolescents should include bone-strengthening physical activity on at least\n3 days a week.\nKey Guidelines for Adults\n• Adults should mo ve more and sit less throughout the day. Some physical activity is better than\nnone. Adults who sit less and do any amount of moderate-to-vigorous physical activity gain\nsome health benefits.\n• For substantial health benefits, adults should do at least 150 minutes (2 hours and 30 minutes) to\n300 minutes (5 hours) a week of moderate-intensity, or 75 minutes (1 hour and 15 minutes) to 150\nminutes (2 hours and 30 minutes) a week of vigorous-intensity aerobic physical activity, or an\nequivalent combination of moderate- and vigorous-intensity aerobic activity. Preferably, aerobic\nactivity should be spread throughout the week.\n• Additional health benefits are gained by engaging in physical activity beyond the equivalent of",
+   "Physical Activity Guidelines for Americans, 2nd edition\nvigorous-intensity aerobic physical activity and should include vigorous-intensity\nphysical activity on at least 3 days a week.\n• Muscle-strengthening: As part of their 60 minutes or more of daily physical\nactivity, children and adolescents should include muscle-strengthening physical\nactivity on at least 3 days a week.\n• Bone-strengthening: As part of their 60 minutes or more of daily physical activity,\nchildren and adolescents should include bone-strengthening physical activity on at\nleast 3 days a week."
+  ],
+  "context_pages": [
+   7.0,
+   47.0,
+   7.0,
+   47.0
+  ],
+  "context_titles": [
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition"
+  ],
+  "citations": [
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 8 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)",
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 48 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)"
+  ],
+  "top_rerank_score": 9.84,
+  "abstained": false,
+  "seconds": 3.8,
+  "condensed_query": "How much daily physical activity do children and teenagers need?",
+  "cleaned_query": "What is the recommended amount of daily physical activity for children and adolescents?"
+ },
+ {
+  "id": "d03",
+  "question": "How can I tell whether exercise is moderate or vigorous by how I talk?",
+  "page": 59,
+  "title": "Physical Activity Guidelines",
+  "reference_answer": "During moderate activity you can talk but not sing; during vigorous activity you cannot say more than a few words without pausing for breath.",
+  "key_phrases": [
+   "sing"
+  ],
+  "answerable": true,
+  "answer": "As a rule of thumb, a person doing moderate-intensity aerobic activity can talk, but not sing, during the activity. In contrast, a person doing vigorous-intensity activity cannot say more than a few words without pausing for a breath.",
+  "contexts": [
+   "Physical Activity Guidelines for Americans, 2nd edition\nlengths for the maximal-effort period, the recovery period, or the ratio of the two; no universally accepted\nnumber of cycles per session or the entire duration of the session; and no precise relative intensity at\nwhich the maximal-effort component should be performed.\nSpotlight on Aerobic Activities: A Tried and True Favorite\nand Two Increasingly Popular Options\nTalk Test\nAs a rule of thumb, a person doing\nmoderate-intensity aerobic activity can\ntalk, but not sing, during the activity.\nA person doing vigorous-intensity\nactivity cannot say more than a few\nwords without pausing for a breath.",
+   "Physical Activity Guidelines for Americans, 2nd edition\n60 Physical Activity Guidelines for Americans\nWhen using relative intensity, people pay attention to how\nphysical activity affects their heart rate and breathing. As\na rule of thumb, a person doing moderate-intensity aerobic\nactivity can talk, but not sing, during the activity. A person\ndoing vigorous-intensity activity cannot say more than a few\nwords without pausing for a breath.\nOlder or less fit adults may find that activities in Table 4-1\nlabeled as moderate intensit\ny are experienced as vigorous\nintensity. These adults will gain health benefits from starting\nwith activities that would be considered light intensity and, as\nthey are able, to gradually build up to moderate- or vigorous-intensity activities. In contrast, younger or more\nfit adults may experience activities labeled as moderate intensity easy enough that they can sing while doing\nthem. These adults may need to do more vigorous-intensity activities to gain certain health benefits.\nWalking\nWalking is an easy physical activity to begin and maintain as part of a physically active lifestyle. It does\nnot require special skills, facilities, or expensive equipment. Many studies show that walking has health",
+   "Physical Activity Guidelines for Americans, 2nd edition\ntimes the amount of energy expended when a person is at rest. Moderate-intensity activities expend\n3.0 to 5.9 times the amount of energy expended at rest. The energy expenditure of vigorous-intensity\nactivities is 6.0 or more times the energy expended at rest.\n• Relative intensity is the level of effort required to do an activity. Less fit people generally require a\nhigher lev\nel of effort than more fit people to do the same activity. Relative intensity can be estimated\nusing a scale of 0 to 10, where sitting is 0 and the highest\nlevel of effort possible is 10.\nWhen using relative intensity, people pay attention to how\nphysical activit\ny affects their heart rate and breathing. As\na rule of thumb, a person doing moderate-intensity aerobic\nactivity can talk, but not sing, during the activity. A person\ndoing vigorous-intensity activity cannot say more than a few\nwords without pausing for a breath.\nEither absolute or relative intensity can be used to monitor\nprogr\ness in meeting the key guidelines. Because older\nadults expend more energy than younger adults for the same\ntask, such as walking, and because aerobic capacity declines",
+   "Physical Activity Guidelines for Americans, 2nd edition\nactivities count if they involve a moderate or greater level of effort and work the major muscle groups of the\nbody—legs, hips, back, abdomen, chest, shoulders, and arms.\nLevels of Intensity for Aerobic Activity\nChildren and adolescents ages 6 and older can meet the key guidelines by doing a combination of moderate-\nand vigorous-intensity aerobic physical activities or by doing only vigorous-intensity aerobic physical activities.\nYouth should not do only moderate-intensity activity. It is important to include vigorous-intensity activities\nbecause they lead to greater improvement in cardiorespiratory fitness.\nThe intensity of aerobic physical activity can be defined on either an absolute or a relative scale. Either scale\ncan be used to monitor the intensity of aerobic physical activity:\nAbsolute intensity\nis the amount of energy expended during the activity, without considering a person’s\ncardiorespiratory fitness.\nRelativ\ne intensity uses a person’s level of cardiorespiratory fitness to assess level of effort.\nRelative intensity describes a person’s level of effort relative\nto his or her fitness. As a rule of thumb, on a scale of 0 to 10,\nwhere sitting is 0 and the highes"
+  ],
+  "context_pages": [
+   59.0,
+   59.0,
+   70.0,
+   49.0
+  ],
+  "context_titles": [
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition"
+  ],
+  "citations": [
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 60 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)",
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 71 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)",
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 50 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)"
+  ],
+  "top_rerank_score": 4.24,
+  "abstained": false,
+  "seconds": 3.6,
+  "condensed_query": "How can I tell whether exercise is moderate or vigorous by how I talk?",
+  "cleaned_query": "How can I determine the intensity of exercise based on my ability to speak during physical activity?"
+ },
+ {
+  "id": "d04",
+  "question": "What kind of activity should older adults include besides aerobic and muscle strengthening?",
+  "page": 8,
+  "title": "Physical Activity Guidelines",
+  "reference_answer": "Balance training, as part of multicomponent activity.",
+  "key_phrases": [
+   "balance"
+  ],
+  "answerable": true,
+  "answer": "Older adults should include multicomponent physical activity that includes balance training in addition to aerobic and muscle-strengthening activities.",
+  "contexts": [
+   "Physical Activity Guidelines for Americans, 2nd edition\nChapter 5. Active Older Adults 69\nExplaining the Key Guidelines\nAs with other adults, the key guidelines for older adults focus mainly on two types of activity—aerobic and\nmuscle-strengthening. In addition, these key guidelines discuss the importance of multicomponent physical\nactivity, which includes balance training along with aerobic and muscle-strengthening activity. Each provides\nimportant health benefits, especially to improve physical function, as explained in Chapter 2. Physical Activity\nand Health.\nAerobic Activity\nAerobic activities, also called endurance or cardio activities, are physical activities in which people move their\nlarge muscles in a rhythmic manner for a sustained period of time. Brisk walking, jogging, biking, dancing, and\nswimming are all examples of aerobic activities. Aerobic activity makes a person’s heart beat more rapidly\nand breathing rate increase to meet the demands of the body’s movement. Over time, regular aerobic activity\nmakes the cardiorespiratory system stronger and more fit.\nNo matter what the purpose—from walking the dog, to taking a dance or exercise class, to bicycling to the\nstor",
+   "Physical Activity Guidelines for Americans, 2nd edition\nSummary 9\nKey Guidelines for Older Adults\nThe key guidelines for adults also apply to older adults. In addition, the following key guidelines are just\nfor older adults:\n• As part of their weekly physical activity, older adults should do multicomponent physical activity\nthat includes balance training as well as aerobic and muscle\n-strengthening activities.\n• Older adults should determine their level of effort for physical activity relative to their level of\nfitness.\n• Older adults with chronic conditions should under\nstand whether and how their conditions affect\ntheir ability to do regular physical activit\ny safely.\n• When older adults cannot do 150 minutes of moderate-intensity aerobic activity a week because\nof chronic conditions, they should be as phy\nsically active as their abilities and conditions allow.\nKey Guidelines for Women During Pregnancy and the\nPostpartum Period\n• Women should do at least 150 minutes (2 hours and 30 minutes) of moderate-intensity aerobic\nactivity a week during pregnancy and the pos\ntpartum period. Preferably, aerobic activity should\nbe spread throughout the week.",
+   "Physical Activity Guidelines for Americans, 2nd edition\ne all major muscle groups on 2 or more days a week, as these activities\nprovide additional health benefits.\nGuidelines just for older adults:\nAs part of their weekly physical activity, older adults should do multicomponent physical\nactivity that includes balance tr\naining as well as aerobic and muscle-strengthening activities.\nOlder adults should determine their level of effort for physical activity relative to their level\nof fitness.\nOlder adults with chr\nonic conditions should understand whether and how their conditions\naff\nect their ability to do regular physical activity safely.\nWhen older adults cannot do 150 minutes of moderate-intensity aerobic activity a week\nbecause of chronic conditions\n, they should be as physically active as their abilities and\nconditions allow.",
+   "Physical Activity Guidelines for Americans, 2nd edition\n70 Physical Activity Guidelines for Americans\nOlder adults should strongly consider walking as one good way to get aerobic activity. Walking has many\nhealth benefits, and it has a low risk of injury. It can be done year round and in many settings.\nTable 5-1. Examples of Physical Activities for Older Adults\nAerobic Activities Muscle-Strengthening Activities\n• Walking or hiking\n• Dancing\n• Swimming\n• Water aerobics\n• Jogging or running\n• Aerobic exercise classes\n• Some forms of yoga\n• Bicycle riding (stationary or outdoors)\n• Some yard work, such as raking and pushing\na lawn mower\n• Sports like tennis or basketball\n• Walking as part of golf\n• Strengthening exercises using exercise bands,\nweight machines, or hand-held weights\n• Body-weight exercises (push-ups, pull-ups,\nplanks, squats, lunges)\n• Digging, lifting, and carrying as part of gardening\n• Carrying groceries\n• Some yoga postures\n• Some forms of tai chi\nNote: The intensity of these activities can be either relatively moderate or relatively vigorous, depending upon an older adult’s level of fitness.\nYoga and tai chi are increasingly popular forms of physical activity."
+  ],
+  "context_pages": [
+   68.0,
+   8.0,
+   67.0,
+   69.0
+  ],
+  "context_titles": [
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition"
+  ],
+  "citations": [
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 69 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)",
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 9 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)",
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 68 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)",
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 70 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)"
+  ],
+  "top_rerank_score": 8.75,
+  "abstained": false,
+  "seconds": 3.0,
+  "condensed_query": "What kind of activity should older adults include besides aerobic and muscle strengthening?",
+  "cleaned_query": "What types of physical activities should older adults engage in in addition to aerobic and muscle-strengthening exercises?"
+ },
+ {
+  "id": "d05",
+  "question": "How much aerobic activity is advised during pregnancy?",
+  "page": 8,
+  "title": "Physical Activity Guidelines",
+  "reference_answer": "At least 150 minutes of moderate-intensity aerobic activity a week.",
+  "key_phrases": [
+   "150"
+  ],
+  "answerable": true,
+  "answer": "Women should do at least 150 minutes (2 hours and 30 minutes) of moderate-intensity aerobic activity a week during pregnancy. Preferably, aerobic activity should be spread throughout the week.",
+  "contexts": [
+   "Physical Activity Guidelines for Americans, 2nd edition\nKey Guidelines for Women During\nPregnancy and the Postpartum Period\nWomen should do at least 150 minutes (2 hours and 30 minutes) of moderate-intensity\naerobic activity a week during pregnancy and the postpartum period. Preferably, aerobic\nactivity should be spread throughout the week.\nWomen who habitually engaged in vigorous-intensity aerobic activity or who were\nphysically activ\ne before pregnancy can continue these activities during pregnancy and\nthe postpartum period.\nWomen who are pregnant should be under the care of a health care provider who can\nmonitor the progr\ness of the pregnancy. Women who are pregnant can consult their health\ncare provider about whether or how to adjust their physical activity during pregnancy and\nafter the baby is born.",
+   "Physical Activity Guidelines for Americans, 2nd edition\nSummary 9\nKey Guidelines for Older Adults\nThe key guidelines for adults also apply to older adults. In addition, the following key guidelines are just\nfor older adults:\n• As part of their weekly physical activity, older adults should do multicomponent physical activity\nthat includes balance training as well as aerobic and muscle\n-strengthening activities.\n• Older adults should determine their level of effort for physical activity relative to their level of\nfitness.\n• Older adults with chronic conditions should under\nstand whether and how their conditions affect\ntheir ability to do regular physical activit\ny safely.\n• When older adults cannot do 150 minutes of moderate-intensity aerobic activity a week because\nof chronic conditions, they should be as phy\nsically active as their abilities and conditions allow.\nKey Guidelines for Women During Pregnancy and the\nPostpartum Period\n• Women should do at least 150 minutes (2 hours and 30 minutes) of moderate-intensity aerobic\nactivity a week during pregnancy and the pos\ntpartum period. Preferably, aerobic activity should\nbe spread throughout the week.",
+   "Physical Activity Guidelines for Americans, 2nd edition\nactivity a week during pregnancy and the pos\ntpartum period. Preferably, aerobic activity should\nbe spread throughout the week.\n• Women who habitually engaged in vigorous-intensity aerobic activity or who were physically\nactive before pr\negnancy can continue these activities during pregnancy and the postpartum\nperiod.\n• Women who are pregnant should be under the care of a health care provider who can monitor the\nprogress of the pregnancy\n. Women who are pregnant can consult their health care provider about\nwhether or how to adjust their physical activity during pregnancy and after the baby is born.\nKey Guidelines for Adults With Chronic Health Conditions and\nAdults With Disabilities\n• Adults with chronic conditions or disabilities, who are able, should do at least 150 minutes (2\nhours and 30 minutes) to 300 minutes (5 hours) a week of moder\nate-intensity, or 75 minutes\n(1 hour and 15 minutes) to 150 minutes (2 hours and 30 minutes) a week of vigorous-intensity\naerobic physical activity, or an equivalent combination of moderate- and vigorous-intensity\naerobic activity. Preferably, aerobic activity should be spread throughout the week.",
+   "Physical Activity Guidelines for Americans, 2nd edition\n80 Physical Activity Guidelines for Americans\nExplaining the Key Guidelines\nWomen who are pregnant should be under the care of a health care provider with whom they can discuss\nwhether or how to adjust their physical activity during pregnancy and after the baby is born. Unless a woman\nhas medical reasons to avoid physical activity during pregnancy or the postpartum period, she can begin or\ncontinue light- to moderate-intensity aerobic and muscle-strengthening physical activity. When beginning\nphysical activity during pregnancy, women should increase the amount of physical activity gradually over time.\nWomen who habitually did vigorous-intensity activity or a lot of aerobic or muscle-strengthening physical\nactivity bef\nore pregnancy can continue to be physically active during pregnancy and after giving birth. They\ngenerally do not need to drastically reduce their activity levels, provided that they remain healthy and discuss\nwith their health care provider whether and how to adjust activity levels during this time.\nDuring pregnancy, perceived exertion is often a better indicator of intensity than heart rate or estimated\nabsolute energy r"
+  ],
+  "context_pages": [
+   79.0,
+   8.0,
+   8.0,
+   79.0
+  ],
+  "context_titles": [
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition",
+   "Physical Activity Guidelines for Americans, 2nd edition"
+  ],
+  "citations": [
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 80 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)",
+   "Physical Activity Guidelines for Americans, 2nd edition (2018), PDF page 9 (https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf)"
+  ],
+  "top_rerank_score": 8.01,
+  "abstained": false,
+  "seconds": 3.5,
+  "condensed_query": "How much aerobic activity is advised during pregnancy?",
+  "cleaned_query": "What is the recommended amount of aerobic exercise during pregnancy?"
+ },
+ {
+  "id": "d06",
+  "question": "What daily sodium levels are used for the DASH menus?",
+  "page": 6,
+  "title": "DASH",
+  "reference_answer": "2,300 and 1,500 milligrams per day.",
+  "key_phrases": [
+   "2,300",
+   "1,500"
+  ],
+  "answerable": true,
+  "answer": "The DASH menus are based on daily sodium levels of either 2,300 mg or 1,500 mg.",
+  "contexts": [
+   "Your Guide to Lowering Your Blood Pressure With DASH\n29A Week With the DASH Eating Plan\nA Week With\nthe DASH Eating Plan\nHere is a week of menus from the DASH eating plan. The menus\nallow you to have a daily sodium level of either 2,300 mg or, by\nmaking the noted changes, 1,500 mg. You'll also find that the\nmenus sometimes call for you to use lower sodium, low-fat, fat-free,\nor reduced fat versions of products.\nThe menus are based on 2,000 calories a day—serving sizes should\nbe increased or decreased for other calorie levels. To ease the\ncalculations, some of the serving sizes have been rounded off.\nAlso, some items may be in too small a quantity to have a listed\nfood group serving. Recipes for starred items are given on the later\npages. Some of these recipes give changes that can be used to lower\ntheir sodium level. Use the changes if you want to follow the DASH\neating plan at 1,500 milligrams of sodium per day.\nAbbreviations:\noz = ounce\ntsp = teaspoon\nTbsp = tablespoon\ng = gram\nmg = milligram",
+   "Your Guide to Lowering Your Blood Pressure With DASH\n1Introduction\nIntroduction\nWhat you choose to eat affects your chances of developing high\nblood pressure, or hypertension (the medical term). Recent studies\nshow that blood pressure can be lowered by following the Dietary\nApproaches to Stop Hypertension (DASH) eating plan—and by\neating less salt, also called sodium.\nWhile each step alone lowers blood pressure, the combination of the\neating plan and a reduced sodium intake gives the biggest benefit\nand may help prevent the development of high blood pressure.\nThis booklet, based on the DASH research findings, tells how\nto follow the DASH eating plan and reduce the amount of sodium\nyou consume. It offers tips on how to start and stay on the eating\nplan, as well as a week of menus and some recipes. The menus\nand recipes are given for two levels of daily sodium consumption—\n2,300 and 1,500 milligrams per day. Twenty-three hundred\nmilligrams is the highest level considered acceptable by the National\nHigh Blood Pressure Education Program. It is also the highest\namount recommended for healthy Americans by the 2005 “U.S.\nDietary Guidelines for Americans.” The 1,500 milligram level can",
+   "Your Guide to Lowering Your Blood Pressure With DASH\nBecause it is rich in fruits and vegetables, which are naturally lower\nin sodium than many other foods, the DASH eating plan makes it\neasier to consume less salt and sodium. Still, you may want to begin\nby adopting the DASH eating plan at the level of 2,300 milligrams\nof sodium per day and then further lower your sodium intake to\n1,500 milligrams per day.\nBoxes 7, 8, and 9 on pages 16–18 offer tips on how to reduce the\nsalt and sodium content in your diet, and boxes 10 and 11 on pages\n19 and 20 show how to use food labels to find lower sodium products.\nThe DASH eating plan also emphasizes potassium from food,\nespecially fruits and vegetables, to help keep blood pressure levels\nhealthy. A potassium-rich diet may help to reduce elevated or high\nblood pressure, but be sure to get your potassium from food\nsources, not from supplements. Many fruits and vegetables, some\nmilk products, and fish are rich sources of potassium. (See box 12\non page 21.) However, fruits and vegetables are rich in the form of\npotassium (potassium with bicarbonate precursors) that favorably\naffects acid-base metabolism. This form of potassium may help to",
+   "Your Guide to Lowering Your Blood Pressure With DASH\namount recommended for healthy Americans by the 2005 “U.S.\nDietary Guidelines for Americans.” The 1,500 milligram level can\nlower blood pressure further and more recently is the amount\nrecommended by the Institute of Medicine as an adequate intake\nlevel and one that most people should try to achieve.\nThe lower your salt intake is, the lower your blood pressure.\nStudies have found that the DASH menus containing 2,300 milligrams of sodium can lower blood pressure and that an even\nlower level of sodium, 1,500 milligrams, can further reduce blood\npressure. All the menus are lower in sodium than what adults\nin the United States currently eat—about 4,200 milligrams per day\nin men and 3,300 milligrams per day in women.\nThose with high blood pressure and prehypertension may benefit\nespecially from following the DASH eating plan and reducing their\nsodium intake."
+  ],
+  "context_pages": [
+   34.0,
+   6.0,
+   20.0,
+   6.0
+  ],
+  "context_titles": [
+   "Your Guide to Lowering Your Blood Pressure With DASH",
+   "Your Guide to Lowering Your Blood Pressure With DASH",
+   "Your Guide to Lowering Your Blood Pressure With DASH",
+   "Your Guide to Lowering Your Blood Pressure With DASH"
+  ],
+  "citations": [
+   "Your Guide to Lowering Your Blood Pressure With DASH (2006), PDF page 35 (https://www.nhlbi.nih.gov/files/docs/public/heart/new_dash.pdf)",
+   "Your Guide to Lowering Your Blood Pressure With DASH (2006), PDF page 7 (https://www.nhlbi.nih.gov/files/docs/public/heart/new_dash.pdf)",
+   "Your Guide to Lowering Your Blood Pressure With DASH (2006), PDF page 21 (https://www.nhlbi.nih.gov/files/docs/public/heart/new_dash.pdf)"
+  ],
+  "top_rerank_score": 8.76,
+  "abstained": false,
+  "seconds": 2.8,
+  "condensed_query": "What daily sodium levels are used for the DASH menus?",
+  "cleaned_query": "What are the recommended daily sodium levels for the DASH diet?"
+ },
+ {
+  "id": "d07",
+  "question": "Which minerals is the DASH eating plan rich in?",
+  "page": 10,
+  "title": "DASH",
+  "reference_answer": "Potassium, magnesium and calcium.",
+  "key_phrases": [
+   "potassium"
+  ],
+  "answerable": true,
+  "answer": "The DASH eating plan is rich in potassium, calcium, and magnesium.",
+  "contexts": [
+   "Your Guide to Lowering Your Blood Pressure With DASH\nThe DASH eating plan follows heart healthy guidelines to limit\nsaturated fat and cholesterol. It focuses on increasing intake\nof foods rich in nutrients that are expected to lower blood pressure,\nmainly minerals (like potassium, calcium, and magnesium), protein,\nand fiber. It includes nutrient-rich foods so that it meets other\nnutrient requirements as recommended by the Institute of Medicine.\nThe first DASH study involved 459 adults with systolic blood\npressures of less than 160 mmHg and diastolic pressures of 80–95\nmmHg. About 27 percent of the participants had high blood\npressure. About 50 percent were women and 60 percent were\nAfrican Americans. It compared three eating plans: a plan that\nincludes foods similar to what many Americans regularly eat; a plan\nthat includes foods similar to what many Americans regularly eat\nplus more fruits and vegetables; and the DASH eating plan. All\nthree plans included about 3,000 milligrams of sodium daily.\nNone of the plans was vegetarian or used specialty foods.\nResults were dramatic. Participants who followed both the plan\nthat included more fruits and vegetables and the DASH eating plan",
+   "Your Guide to Lowering Your Blood Pressure With DASH\n5What Is the DASH Eating Plan?\nBlood pressure can be unhealthy even if it stays only slightly above\nthe normal level of less than 120/80 mmHg. The more your blood\npressure rises above normal, the greater the health risk.\nScientists supported by the National Heart, Lung, and Blood\nInstitute (NHLBI) conducted two key studies. Their findings\nshowed that blood pressures were reduced with an eating plan that\nis low in saturated fat, cholesterol, and total fat and that emphasizes\nfruits, vegetables, and fat-free or low-fat milk and milk products.\nThis eating plan—known as the DASH eating plan—also includes\nwhole grain products, fish, poultry, and nuts. It is reduced in lean\nred meat, sweets, added sugars, and sugar-containing beverages\ncompared to the typical American diet. It is rich in potassium,\nmagnesium, and calcium, as well as protein and fiber. (See box 2\nfor the DASH studies’ daily nutrient goals.)\nWhat Is the\nDASH Eating Plan?\nDaily Nutrient Goals Used in\nthe DASH Studies\n(for a 2,100 Calorie Eating Plan)\nTotal fat 27% of calories Sodium 2,300 mg*\nSaturated fat 6% of calories Potassium 4,700 mg\nProtein 18% of calories Calcium 1,250 mg",
+   "Your Guide to Lowering Your Blood Pressure With DASH\nBecause it is rich in fruits and vegetables, which are naturally lower\nin sodium than many other foods, the DASH eating plan makes it\neasier to consume less salt and sodium. Still, you may want to begin\nby adopting the DASH eating plan at the level of 2,300 milligrams\nof sodium per day and then further lower your sodium intake to\n1,500 milligrams per day.\nBoxes 7, 8, and 9 on pages 16–18 offer tips on how to reduce the\nsalt and sodium content in your diet, and boxes 10 and 11 on pages\n19 and 20 show how to use food labels to find lower sodium products.\nThe DASH eating plan also emphasizes potassium from food,\nespecially fruits and vegetables, to help keep blood pressure levels\nhealthy. A potassium-rich diet may help to reduce elevated or high\nblood pressure, but be sure to get your potassium from food\nsources, not from supplements. Many fruits and vegetables, some\nmilk products, and fish are rich sources of potassium. (See box 12\non page 21.) However, fruits and vegetables are rich in the form of\npotassium (potassium with bicarbonate precursors) that favorably\naffects acid-base metabolism. This form of potassium may help to",
+   "DASH Eating Plan\nDASH stands for Dietary Approaches to Stop Hypertension. It is an eating plan that is based on research studies sponsored by the National Heart, Lung, and Blood Institute (NHLBI). These studies showed that DASH lowers high blood pressure and improves levels of cholesterol. This reduces your risk of getting heart disease.\nThe DASH eating plan:\n- Emphasizes vegetables, fruits, and whole-grains\n- Includes fat-free or low-fat dairy products, fish, poultry, beans, nuts, and vegetable oils\n- Limits foods that are high in saturated fat. These foods include fatty meats, full-fat dairy products, and tropical oils such as coconut, palm kernel, and palm oils.\n- Limits sugar-sweetened beverages and sweets\nAlong with DASH, other lifestyle changes can help lower your blood pressure. They include staying at a healthy weight, exercising, and not smoking.\nNIH: National Heart, Lung, and Blood Institute"
+  ],
+  "context_pages": [
+   11.0,
+   10.0,
+   20.0,
+   null
+  ],
+  "context_titles": [
+   "Your Guide to Lowering Your Blood Pressure With DASH",
+   "Your Guide to Lowering Your Blood Pressure With DASH",
+   "Your Guide to Lowering Your Blood Pressure With DASH",
+   "DASH Eating Plan"
+  ],
+  "citations": [
+   "Your Guide to Lowering Your Blood Pressure With DASH (2006), PDF page 12 (https://www.nhlbi.nih.gov/files/docs/public/heart/new_dash.pdf)",
+   "Your Guide to Lowering Your Blood Pressure With DASH (2006), PDF page 11 (https://www.nhlbi.nih.gov/files/docs/public/heart/new_dash.pdf)"
+  ],
+  "top_rerank_score": 7.52,
+  "abstained": false,
+  "seconds": 2.7,
+  "condensed_query": "Which minerals is the DASH eating plan rich in?",
+  "cleaned_query": "What minerals are abundant in the DASH diet?"
+ },
+ {
+  "id": "d08",
+  "question": "How many hours of sleep do adults need to be well rested?",
+  "page": 7,
+  "title": "Healthy Sleep",
+  "reference_answer": "At least 7 to 8 hours each night.",
+  "key_phrases": [
+   "7"
+  ],
+  "answerable": true,
+  "answer": "Adults need at least 7–8 hours of sleep each night to be well rested.",
+  "contexts": [
+   "Your Guide to Healthy Sleep\n2\nYour Guide to Healthy Sleep\nDespite growing support for the idea that adequate sleep, like\nadequate nutrition and physical activity, is vital to our well-being,\npeople are sleeping less. The nonstop “24/7” nature of the world\ntoday encourages longer or nighttime work hours and offers\ncontinual access to entertainment and other activities. To keep up,\npeople cut back on sleep.\nA common myth is that people can learn to get by on little sleep\n(such as less than 6 hours a night) with no adverse effects. Research\nsuggests, however, that adults need at least 7–8 hours of sleep each\nnight to be well rested. Indeed, in 1910, most people slept 9 hours a\nnight. But recent surveys show the average adult now sleeps fewer\nthan 7 hours a night. More than one-third of adults report daytime\nsleepiness so severe that it interferes with work, driving, and social\nfunctioning at least a few days each month.\nEvidence also shows that children’s and adolescents’ sleep is shorter\nthan recommended. These trends have been linked to increased\nexposure to electronic media. Lack of sleep may have a direct effect\non children’s health, behavior, and development.\nChronic sleep loss or sleep disorders may",
+   "Your Guide to Healthy Sleep\n21\nbetween individuals, studies suggest that the optimal amount of\nsleep needed to perform adequately, avoid a sleep debt, and not have\nproblem sleepiness during the day is about 7–8 hours for adults and\nat least 10 hours for school-aged children and adolescents. Similar\namounts seem to be necessary to avoid an increased risk of develop­\ning obesity, diabetes, or cardiovascular diseases.\nQuality of sleep and the timing of sleep are as important as quantity.\nPeople whose sleep is frequently interrupted or cut short may not get\nenough of both non-REM sleep and REM sleep. Both types of sleep\nappear to be crucial for learning and memory—and perhaps for the\nrestorative benefits of healthy sleep, including the growth and repair\nof cells.\nMany people try to make up for lost sleep during the week by\nsleeping more on the weekends. But if you have lost too much sleep,\nsleeping in on a weekend does not completely erase your sleep debt.\nCertainly, sleeping more at the end of a week won’t make up for any\npoor performance you had earlier in that week. Just one night of\ninadequate sleep can negatively affect your functioning and mood\nduring at least the next day.",
+   "Sleep Disorders\n- Sleep-related breathing disorders such as sleep apnea, a condition in which you stop breathing for 10 seconds or more during sleep.\n- Sleep-related movement disorders such as restless leg syndrome (RLS), which involves tingling or prickling sensations in your legs, and a strong urge to move them.\n- Hypersomnia, which is extreme daytime sleepiness. This includes narcolepsy.\n- Circadian rhythm sleep-wake disorders, which are problems falling asleep or waking up at the right times. This may be due to shift work or jet lag.\n- Parasomnia, which is unusual behaviors during sleep or while falling asleep or waking up. This may include sleepwalking, talking, or eating during sleep.\nSome people who feel tired during the day have a true sleep disorder, while others simply don't get enough sleep. The amount of sleep you need depends on your age, lifestyle, health, and sleep patterns. Most adults need about 7-9 hours each night.\nWhat causes sleep disorders?\nThere are different causes for different sleep disorders. They may include:\n- Other health conditions, such as heart disease, lung disease, nerve disorders, or pain\n- Mental illnesses, including depression and anxiety\n- Medicines",
+   "Your Guide to Healthy Sleep\n19\nHow Much Sleep Is\nEnough?\nAnimal studies suggest that sleep is as vital as food for survival.\nRats, for example, normally live 2–3 years, but they live only\n5 weeks if they are deprived of REM sleep and only 2–3 weeks if\nthey are deprived of all sleep stages—a timeframe similar to death\ndue to starvation. But how much sleep do humans need? To help\nanswer that question, scientists look at how much people sleep when\nunrestricted, the average amount of sleep among various age groups,\nand the amount of sleep that studies reveal is necessary to function\nat your best.\nWhen healthy adults are given unlimited opportunity to sleep, they\nsleep on average between 8 and 8.5 hours a night. But sleep needs\nvary from person to person. Some people appear to need only about\n7 hours to avoid problem sleepiness, whereas others need 9 or more\nhours of sleep. Sleep needs also change throughout the life cycle.\nNewborns sleep between 16 and 18 hours a day, and children in\npreschool sleep between 11 and 12 hours a day. School-aged\nchildren and adolescents need at least 10 hours of sleep each night.\nThe hormonal influences of puberty tend to shift adolescents’ biologi­"
+  ],
+  "context_pages": [
+   7.0,
+   26.0,
+   null,
+   24.0
+  ],
+  "context_titles": [
+   "Your Guide to Healthy Sleep",
+   "Your Guide to Healthy Sleep",
+   "Sleep Disorders",
+   "Your Guide to Healthy Sleep"
+  ],
+  "citations": [
+   "Your Guide to Healthy Sleep (2011), PDF page 8 (https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf)",
+   "Your Guide to Healthy Sleep (2011), PDF page 27 (https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf)"
+  ],
+  "top_rerank_score": 10.6,
+  "abstained": false,
+  "seconds": 2.8,
+  "condensed_query": "How many hours of sleep do adults need to be well rested?",
+  "cleaned_query": "What is the recommended amount of sleep for adults to achieve optimal rest?"
+ },
+ {
+  "id": "d09",
+  "question": "What hormone makes you feel sleepy at night?",
+  "page": 12,
+  "title": "Healthy Sleep",
+  "reference_answer": "Melatonin.",
+  "key_phrases": [
+   "melatonin"
+  ],
+  "answerable": true,
+  "answer": "The hormone that makes you feel sleepy at night is melatonin.",
+  "contexts": [
+   "Your Guide to Healthy Sleep\n7\nWhat Makes You Sleep?\nAlthough you may put off going to sleep in order to squeeze more\nactivities into your day, eventually your need for sleep becomes\noverwhelming. This need appears to be due, in part, to two sub­\nstances your body produces. One substance, called adenosine,\nbuilds up in your blood while you’re awake. Then, while you sleep,\nyour body breaks down the adenosine. Levels of this substance in\nyour body may help trigger sleep when needed.\nA buildup of adenosine and many other complex factors might\nexplain why, after several nights of less than optimal amounts of\nsleep, you build up a sleep debt. This may cause you to sleep longer\nthan normal or at unplanned times during the day. Because of your\nbody’s internal processes, you can’t adapt to getting less sleep than\nyour body needs. Eventually, a lack of sleep catches up with you.\nThe other substance that helps make you sleep is a hormone called\nmelatonin. This hormone makes you naturally feel sleepy at night.\nIt is part of your internal “biological clock,” which controls when\nyou feel sleepy and your sleep patterns. Your biological clock is a\nsmall bundle of cells in your brain that works throughout the day",
+   "Your Guide to Healthy Sleep\n11\nl\nWhat about melatonin? Your body produces this hormone\nthat may cause some drowsiness and cues the brain and\nbody that it is time to fall asleep. Melatonin builds up in your\nbody during the early evening and into the first 2 hours of\nyour sleep period, and then its r\nelease stops in the middle of\nthe night.\nMelatonin is available as an over-the-counter supplement.\nBecause melatonin is considered safe when used over a\nperiod of days or weeks and seems to help people feel\nsleepy, it has been suggested as a treatment for jet lag. But\nmelatonin’s effectiveness is controversial, and its safety\nwhen used over a prolonged period is unclear. Some studies\nfind that taking melatonin supplements before bedtime for\nseveral days after arrival in a new time zone can make it\neasier to fall asleep at the proper time. Other studies find\nthat melatonin does not help relieve jet lag.\nWhat Makes You Sleep?\nJet Lag",
+   "Your Guide to Healthy Sleep\nyou feel sleepy and your sleep patterns. Your biological clock is a\nsmall bundle of cells in your brain that works throughout the day\nand night. Internal and external environmental cues, such as light\nsignals received through your eyes, control these cells. Your biologi­\ncal clock triggers your body to produce melatonin, which helps\nprepare your brain and body for sleep. As melatonin is released,\nyou’ll feel increasingly drowsy. Because of your biological clock,\nyou naturally feel the most tired between midnight and 7 a.m. You\nalso may feel mildly sleepy in the afternoon between 1 p.m. and\n4 p.m. when another increase in melatonin occurs in your body.\nYour biological clock makes you the most alert during daylight\nhours and the least alert during the early morning hours. Conse­\nquently, most people do their best work during the day. Our 24/7\nsociety, however, demands that some people work at night. Nearly\none-quarter of all workers work shifts that are not during the\ndaytime, and more than two-thirds of these workers have problem\nsleepiness and/or difficulty sleeping. Because their work schedules\nWhat Makes You Sleep?"
+  ],
+  "context_pages": [
+   12.0,
+   16.0,
+   12.0
+  ],
+  "context_titles": [
+   "Your Guide to Healthy Sleep",
+   "Your Guide to Healthy Sleep",
+   "Your Guide to Healthy Sleep"
+  ],
+  "citations": [
+   "Your Guide to Healthy Sleep (2011), PDF page 13 (https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf)"
+  ],
+  "top_rerank_score": 9.59,
+  "abstained": false,
+  "seconds": 4.8,
+  "condensed_query": "What hormone makes you feel sleepy at night?",
+  "cleaned_query": "What hormone induces sleepiness at night?"
+ },
+ {
+  "id": "d10",
+  "question": "How should a night shift worker use caffeine?",
+  "page": 14,
+  "title": "Healthy Sleep",
+  "reference_answer": "Only during the first part of the shift to promote alertness.",
+  "key_phrases": [
+   "first part"
+  ],
+  "answerable": true,
+  "answer": "A night shift worker should limit caffeine to the first part of their shift to promote alertness at night.",
+  "contexts": [
+   "Your Guide to Healthy Sleep\n9\nConsequently, you may have a hard time adjusting when you travel\nacross time zones. The light cues outside and the clocks in your new\nlocation may tell you it is 8 a.m. and you should be active, but your\nbody is telling you it is more like 4 a.m. and you should sleep. The\nend result is jet lag—sleepiness during the day, difficulty falling or\nstaying asleep at night, poor concentration, confusion, nausea, and\ngenerally feeling unwell and irritable. See “Dealing With Jet Lag” on\npage 10.\nWorking the\nNight Shift\nTry to limit night shift work, if that is possible. If you must work\nthe night shift, the following tips may help you:\nl\nl\nl\nl\nl\nIncrease your total amount of sleep by adding naps and\nlengthening the amount of time you allot for sleep.\nUse bright lights in your workplace.\nMinimize the number of shift changes so that your body’s\nbiological clock has a longer time to adjust to a nighttime\nwork schedule.\nGet rid of sound and light distractions in your bedroom\nduring your daytime sleep.\nUse caffeine only during the first part of your shift to\npromote alertness at night.\nIf you are unable to fall asleep during the day, and all else fails,",
+   "Healthy Sleep\n- Keep your bedroom cool, dark, and quiet.\n- Get rid of distractions such as TVs, computers, and phones.\n- Get enough sunlight exposure during the day.\n- If you can't fall asleep for 20 minutes, get up and do something relaxing.\n- See a health care provider if you have continued trouble sleeping. You may have a sleep disorder, such as insomnia or sleep apnea. In some cases, your provider may suggest trying a sleep study or other treatments.\nIf you are a shift worker, getting good sleep can be more challenging. You may also want to:\n- Take naps and extend your total sleep time\n- Keep the lights bright at work\n- Limit shift changes to help your body adjust\n- Limit caffeine to the first part of your shift\n- Remove sound and light distractions in your bedroom during daytime sleep (for example, use light-blocking curtains or earplugs)",
+   "Your Guide to Healthy Sleep\nyour wake time by 10 to 15 minutes a day for a few days and\ntry to advance your bed time. Decreasing light exposure\nat bedtime and increasing light exposure at wake time can\nhelp you make these adjustments. When you arrive at your\ndestination, spend a lot of time outdoors so your body gets\nthe light cues it needs to adjust to the new time zone. Take\na couple of short 10–15 minute catnaps if you feel tired, but\ndo not take long naps during the day.\nAvoid alcohol and caffeine. Although it may be tempting\nto drink alcohol to relieve the stress of travel and make it\neasier to fall asleep, you’re more likely to sleep lighter and\nwake up in the middle of the night when the ef\nfects of the\nalcohol wear off. Caffeine can help keep you awake longer,\nbut caffeine also can make it harder for you to fall asleep if\nits effects haven’t worn off by the time you are ready to go\nto bed. Therefore, it’s best to use caffeine only during the\nmorning and not during the afternoon.",
+   "Sleep Disorders\n- Mental illnesses, including depression and anxiety\n- Medicines\n- Genetics\nSometimes the cause is unknown.\nOther factors that may contribute to sleep problems include:\n- Using caffeine or alcohol \n- Having an irregular schedule, such as working the night shift\n- Aging, since older adults may sleep less, spend less time in deep sleep, and wake easily\nWhat are the symptoms of sleep disorders?\nThe symptoms of sleep disorders depend on the specific disorder. Some signs that you may have a sleep disorder include that:\n- You regularly take more than 30 minutes to fall asleep.\n- You regularly wake up several times and then have trouble falling back to sleep, or you wake up too early in the morning.\n- You often feel sleepy during the day, take frequent naps, or fall asleep at the wrong times during the day.\n- Your bed partner says that when you sleep, you snore loudly, snort, gasp, make choking sounds, or stop breathing for short periods.\n- You have creeping or tingling sensations in your legs or arms that are relieved by moving or massaging them, especially in the evening and when trying to fall asleep.\n- Your bed partner notices that your legs or arms jerk often during sleep."
+  ],
+  "context_pages": [
+   14.0,
+   null,
+   15.0,
+   null
+  ],
+  "context_titles": [
+   "Your Guide to Healthy Sleep",
+   "Healthy Sleep",
+   "Your Guide to Healthy Sleep",
+   "Sleep Disorders"
+  ],
+  "citations": [
+   "Your Guide to Healthy Sleep (2011), PDF page 15 (https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf)",
+   "MedlinePlus: Healthy Sleep (https://medlineplus.gov/healthysleep.html)"
+  ],
+  "top_rerank_score": 3.28,
+  "abstained": false,
+  "seconds": 3.2,
+  "condensed_query": "How should a night shift worker use caffeine?",
+  "cleaned_query": "What is the recommended use of caffeine for night shift workers?"
+ },
+ {
+  "id": "d11",
+  "question": "Until what age should children with sickle cell anemia keep taking preventive penicillin?",
+  "page": 30,
+  "title": "Sickle cell",
+  "reference_answer": "Twice daily from early infancy through at least age 5.",
+  "key_phrases": [
+   "5"
+  ],
+  "answerable": true,
+  "answer": "Children with sickle cell anemia (HbSS) should continue taking preventive penicillin until age 5.",
+  "contexts": [
+   "Evidence-Based Management of Sickle Cell Disease\nRecommendations\n1. Administer oral penicillin prophylaxis (125 mg for age <3 years and 250 mg for age ≥3 years) twice daily until age 5 in\nall children with HbSS.\n(Strong Recommendation, Moderate-Quality Evidence)\n2. Discontinue prophylactic penicillin in children with HbSS at age 5 unless they have had a splenectomy or invasive\npneumococcal infection. When discontinuing penicillin prophylaxis at age 5, it is important to assure that the child has\ncompleted the recommended pneumococcal vaccination series, and if not, complete the series immediately.\n(Weak Recommendation, Moderate-Quality Evidence)\n3. Consider withholding penicillin prophylaxis from children with HbSC disease and HbSβ\n+-thalassemia unless they have\nhad a splenectomy\n(Weak Recommendation, Low-Quality Evidence)\n4. Assure that people of all ages with SCD have been vaccinated against Streptococcus pneumoniae.*\n(Strong Recommendation, Moderate-Quality Evidence)\n5. Remind people with SCD, their families, and caregivers to seek immediate medical attention whenever fever\n(temperature greater than 101.3°F or 38.5°C) occurs, due to the risk for severe bacterial infections.\n(Consensus–Panel Expertise)",
+   "Evidence-Based Management of Sickle Cell Disease\nobservational study were included.34,36-38 The studies enrolled a total of 951 children under the age of 5; of these,\n94 percent were HbSS, 5 percent were HbSC, and 1 percent were HbSß0-thalassemia. The studies showed that\nprophylactic antibiotic therapy reduces the risk for pneumococcal infections in children with HbSS disease.\nThe three RCTs were of moderate methodological quality and compared penicillin to no prophylaxis. The\ninitiation of penicillin prophylaxis was associated with a significant reduction in the risk for developing serious\npneumococcal infections (2/105 vs. 13/110) and a nonsignificant reduction in mortality (0/105 deaths vs. 3/110\ndeaths; very low-quality evidence due to severe imprecision). A single trial evaluated the consequences of\ndiscontinuing penicillin prophylaxis; it suggested that prophylaxis in children who have not had a prior severe\npneumococcal infection or a splenectomy may be discontinued at age 5.\n36 Children who continued penicillin\nhad a nonsignificant reduction in systemic pneumococcal infections; there was no effect on mortality. The",
+   "Evidence-Based Management of Sickle Cell Disease\n36 Children who continued penicillin\nhad a nonsignificant reduction in systemic pneumococcal infections; there was no effect on mortality. The\nobservational study compared penicillin to spiramycin and demonstrated that penicillin was superior. However,\nthe penicillin group had a higher rate of pneumococcal vaccination, confounding the effect of antibiotics and\nmaking strong conclusions difficult. The quality of evidence is very low due to severe imprecision (i.e., small\nnumber of events) and methodological limitations. Evidence is lacking in children with genotypes other than\nSS, even though many clinicians prescribe prophylactic penicillin for them both before and after age 5.\nEVIDENCE-BASED MANAGEMENT OF SICKLE CELL DISEASE: EXPERT PANEL REPORT, 2014 13"
+  ],
+  "context_pages": [
+   31.0,
+   30.0,
+   30.0
+  ],
+  "context_titles": [
+   "Evidence-Based Management of Sickle Cell Disease",
+   "Evidence-Based Management of Sickle Cell Disease",
+   "Evidence-Based Management of Sickle Cell Disease"
+  ],
+  "citations": [
+   "Evidence-Based Management of Sickle Cell Disease (2014), PDF page 32 (https://www.nhlbi.nih.gov/sites/default/files/media/docs/sickle-cell-disease-report%20020816_0.pdf)",
+   "Evidence-Based Management of Sickle Cell Disease (2014), PDF page 31 (https://www.nhlbi.nih.gov/sites/default/files/media/docs/sickle-cell-disease-report%20020816_0.pdf)"
+  ],
+  "top_rerank_score": 8.6,
+  "abstained": false,
+  "seconds": 3.1,
+  "condensed_query": "Until what age should children with sickle cell anemia keep taking preventive penicillin?",
+  "cleaned_query": "Until what age should children with sickle cell anemia continue prophylactic penicillin therapy?"
+ },
+ {
+  "id": "d12",
+  "question": "In well controlled asthma, how often at most should a quick-relief inhaler be needed?",
+  "page": 299,
+  "title": "Asthma EPR-3",
+  "reference_answer": "No more than 2 days a week.",
+  "key_phrases": [
+   "2 days"
+  ],
+  "answerable": true,
+  "answer": "In well controlled asthma, a quick-relief inhaler should not be needed for symptom control more than 2 days a week.",
+  "contexts": [
+   "Guidelines for the Diagnosis and Management of Asthma (EPR-3)\nSection 4, Managing Asthma Long Term in Children 0–4 Years of Age and 5–11 Years of Age\n317\nAugust 28, 2007\nFIGURE 4–4c. USUAL DOSAGES FOR QUICK-RELIEF\nMEDICATIONS IN CHILDREN*\nMedication Dosage Form 0–4 Years 5–11 Years Comments\nInhaled Short-Acting Beta2-Agonists\nMDI\nAlbuterol CFC 90 mcg/puff,\n200 puffs/canister\n1–2 puffs\n5 minutes before\nexercise\n2 puffs 5 minutes\nbefore exercise\nAlbuterol HFA 90 mcg/puff,\n200 puffs/canister\n2 puffs every 4–6\nhours as needed\n2 puffs every 4–6\nhours as needed\n\u000e Differences in potencies exist, but\nall products are essentially\ncomparable on a per puff basis.\n\u000e An increasing use or lack of\nexpected effect indicates\ndiminished control of asthma.\n\u000e Not recommended for long-term\ndaily treatment. Regular use\nexceeding 2 days/week for\nsymptom control (not prevention of\nEIB) indicates the need for\nadditional long-term control\ntherapy.\n\u000e May double usual dose for mild\nexacerbations.\nLevalbuterol HFA 45 mcg/puff,\n200 puffs/canister\nSafety and\nefficacy not\nestablished in\nchildren <4 years\n2 puffs every\n4–6 hours as\nneeded\n\u000e Should prime the inhaler by\nreleasing 4 actuations prior to use.\n\u000e Periodically clean HFA actuator, as\ndrug may plug orifice.",
+   "Guidelines for the Diagnosis and Management of Asthma (EPR-3)\nControl of Environmental Factors and Comorbid Conditions That Affect Asthma” which includes\ndiscussion of the role of allergen immunotherapy, and “Component 2: Education for a\nPartnership in Asthma Care.” Figure 4–5 presents treatment options for the stepwise approach\nfor managing asthma youths ≥12 years of age and adults. The recommendations for steps of\npharmacologic therapy are intended to be general guidelines for assisting, not replacing, clinical\ndecisionmaking. The recommendations are not intended to be prescriptions for individual\ntreatment.\nINTERMITTENT ASTHMA\nThe Expert Panel recommends the following therapy for intermittent asthma:\nStep 1 Care\n\u000e SABA taken as needed to treat symptoms is usually sufficient therapy for intermittent\nasthma (EPR⎯2 1997). If effective in relieving infrequent symptoms and normalizing\npulmonary function, intermittent use of SABA can continue on an as-needed basis. If\nsignificant symptoms recur or SABA is required for quick-relief treatment more than 2 days a\nweek (with the exception of using SABA for exacerbations caused by viral infections and for\nEIB), the patient should be treated for persistent asthma (See below.).",
+   "Guidelines for the Diagnosis and Management of Asthma (EPR-3)\nSection 3, Component 4: Medications\n230\nAugust 28, 2007\nThe Expert Panel concludes the following regarding the use of LABAs:\n\u000e LABAs are used as an adjunct to ICS therapy for providing long-term control of\nsymptoms (Evidence A). Of the adjunctive therapies available, LABA is the preferred\ntreatment to combine with ICS in youths ≥12 years of age and adults (Evidence A).\n\u000e LABAs are not recommended for use as monotherapy for long-term control of\npersistent asthma (Evidence A).\n\u000e Use of LABA is not currently recommended to treat acute symptoms or exacerbations\nof asthma (Evidence D). Studies are underway examining the potential use of formoterol\nin acute exacerbations and in adjustable-dose therapy in combination with ICS; see the\ndiscussion below in the section on “Quick-Relief Medications” and on “Inhaled Short-Acting\nBeta2-Agonists.”\n\u000e LABA may be used before exercise to prevent EIB (Evidence B), but frequent and\nchronic use of LABA for EIB may indicate poorly controlled asthma which should be\nmanaged with daily anti-inflammatory therapy.\n\u000e Safety issues have been raised regarding LABAs. The Expert Panel reviewed the",
+   "Guidelines for the Diagnosis and Management of Asthma (EPR-3)\nSection 3, Component 1: Measures of Asthma Assessment and Monitoring\n80\nAugust 28, 2007\nFIGURE 3–8. VALIDATED INST RUMENTS FOR ASSESSMENT AN D MONITORING OF ASTHMA\n\u000e Asthma Control Questionnaire (Juniper et al. 1999b)\n\u000e Asthma Therapy Assessment Questionnaire (Vollmer et al. 1999) (See below.)\n\u000e Asthma Control Test (Nathan et al. 2004) (See below.)\n\u000e Asthma Control score (Boulet et al. 2002)\nASTHMA THERAPY ASSESSMENT QUESTIONNAIRE© (ATAQ)\n1. In the past 4 weeks did you miss any work, school, or normal daily\nactivities because of your asthma? (1 point for YES)\n2. In the past 4 weeks, did you wa ke up at night because of your\nasthma? (1 point for YES)\n3. Do you believe your asthma was well controlled in the past 4 weeks?\n(1 point for NO)\n4. Do you use an inhaler for quick relief from asthma symptoms? If yes,\nwhat is the highest number of puffs in 1 day you took of this inhaler? (1\npoint for more than 12)\nTotal points = 0–4, with more points indicating more control problems\nSource: Adapted and reprinted with permission from Merck and Co., Inc.\nCopyright © 1997, 1998, 1999 Merck and Co., Inc. All Rights Reserved."
+  ],
+  "context_pages": [
+   339.0,
+   355.0,
+   252,
+   102.0
+  ],
+  "context_titles": [
+   "Guidelines for the Diagnosis and Management of Asthma (EPR-3)",
+   "Guidelines for the Diagnosis and Management of Asthma (EPR-3)",
+   "Guidelines for the Diagnosis and Management of Asthma (EPR-3)",
+   "Guidelines for the Diagnosis and Management of Asthma (EPR-3)"
+  ],
+  "citations": [
+   "Guidelines for the Diagnosis and Management of Asthma (EPR-3) (2007), PDF page 340 (https://www.nhlbi.nih.gov/sites/default/files/media/docs/asthgdln_1.pdf)",
+   "Guidelines for the Diagnosis and Management of Asthma (EPR-3) (2007), PDF page 356 (https://www.nhlbi.nih.gov/sites/default/files/media/docs/asthgdln_1.pdf)",
+   "Guidelines for the Diagnosis and Management of Asthma (EPR-3) (2007), PDF page 253 (https://www.nhlbi.nih.gov/sites/default/files/media/docs/asthgdln_1.pdf)",
+   "Guidelines for the Diagnosis and Management of Asthma (EPR-3) (2007), PDF page 103 (https://www.nhlbi.nih.gov/sites/default/files/media/docs/asthgdln_1.pdf)"
+  ],
+  "top_rerank_score": 4.16,
+  "abstained": false,
+  "seconds": 3.6,
+  "condensed_query": "In well controlled asthma, how often at most should a quick-relief inhaler be needed?",
+  "cleaned_query": "In well-controlled asthma, how often should a quick-relief inhaler be used?"
+ }
+]

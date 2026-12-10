@@ -148,10 +148,16 @@ def download_embedding():
 # ── Free local cross-encoder reranker ────────────────────────────────────────
 # Already implemented — kept here unchanged.
 # Uses cross-encoder/ms-marco-MiniLM-L-6-v2 (free, local, no API needed).
+_RERANKER = None
+
+
 def get_reranker():
-    from sentence_transformers import CrossEncoder
-    model = CrossEncoder("cross-encoder/ms-marco-MiniLM-L-6-v2")
-    return model
+    # Loaded once and reused: it used to be re-loaded from disk on every request.
+    global _RERANKER
+    if _RERANKER is None:
+        from sentence_transformers import CrossEncoder
+        _RERANKER = CrossEncoder("cross-encoder/ms-marco-MiniLM-L-6-v2")
+    return _RERANKER
 
 
 def rerank_documents(query: str, docs: List[Document], top_n: int = 3) -> List[Document]:

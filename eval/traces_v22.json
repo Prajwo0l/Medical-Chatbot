@@ -1,0 +1,489 @@
+[
+ {
+  "id": "q01",
+  "question": "Why is peritoneal dialysis often the best treatment option for infants and children?",
+  "page": 59,
+  "reference_answer": "Their small size can make vein access difficult.",
+  "key_phrases": [
+   "vein access"
+  ],
+  "answerable": true,
+  "answer": "Peritoneal dialysis is often the best treatment option for infants and children because their small size can make vein access difficult to maintain. It is suitable for stable acute kidney failure patients who are not in immediate crisis.",
+  "contexts": [
+   "Hemofiltration treatment will generally be used until kid-\nney failure is reversed.\nPeritoneal dialysis\nPeritoneal dialysis may be used if an acute kidney\nfailure patient is stable and not in immediate crisis. In\nperitoneal dialysis (PD), the lining of the patient’s\nabdomen, the peritoneum, acts as a blood filter. A flexible\ntube-like instrument (catheter) is surgically inserted into\nthe patient’s abdomen. During treatment, the catheter is\nused to fill the abdominal cavity with dialysate. Waste\nproducts and excess fluids move from the patient’s blood-\nstream into the dialysate solution. After a certain time\nperiod, the waste-filled dialysate is drained from the\nabdomen, and replaced with clean dialysate. There are\nthree type of peritoneal dialysis, which vary according to\ntreatment time and administration method.\nPeritoneal dialysis is often the best treatment option\nfor infants and children. Their small size can make vein\naccess difficult to maintain. It is not recommended for\npatients with abdominal adhesions or other abdominal\ndefects (like a hernia) that might reduce the efficiency of\nthe treatment. It is also not recommended for patients",
+   "week until acute kidney failure is reversed.\nBlood pressure changes associated with hemodialy-\nsis may pose a risk for patients with heart problems. Peri-\ntoneal dialysis may be the preferred treatment option in\nthese cases.\nHemofiltration\nHemofiltration, also called continuous renal replace-\nment therapy (CRRT), is a slow, continuous blood filtra-\ntion therapy used to control acute kidney failure in criti-\ncally ill patients. These patients are typically very sick\nand may have heart problems or circulatory problems.\nThey cannot handle the rapid filtration rates of hemodial-\nysis. They also frequently need antibiotics , nutrition ,\nvasopressors, and other fluids given through a vein to\ntreat their primary condition. Because hemofiltration is\ncontinuous, prescription fluids can be given to patients in\nkidney failure without the risk of fluid overload.\nLike hemodialysis, hemofiltration uses an ECC. A\nhollow fiber hemofilter is used instead of a dialyzer to\nremove fluids and toxins. Instead of a dialysis machine, a\nblood pump makes the blood flow through the ECC. The\nvolume of blood circulating through the ECC in hemofil-\ntration is less than that in hemodialysis. Filtration rates"
+  ],
+  "context_pages": [
+   59.0,
+   58.0
+  ],
+  "top_rerank_score": 7.95,
+  "abstained": false,
+  "seconds": 10.3,
+  "condensed_query": "What are the advantages of peritoneal dialysis as a treatment option for infants and children?"
+ },
+ {
+  "id": "q02",
+  "question": "What percentage of children born to HIV-positive women will be infected with the virus?",
+  "page": 88,
+  "reference_answer": "Between 15 and 30 percent.",
+  "key_phrases": [
+   "15-30%"
+  ],
+  "answerable": true,
+  "answer": "Between 15-30% of children born to HIV-positive women will be infected with the virus.",
+  "contexts": [
+   "AIDS in children\nSince AIDS can be transmitted from an infected moth-\ner to the child during pregnancy, during the birth process, or\nthrough breast milk, all infants born to HIV-positive moth-\ners are a high-risk group. As of 2000, it was estimated that\n87% of HIV-positive women are of childbearing age; 41%\nof them are drug abusers. Between 15-30% of children born\nto HIV-positive women will be infected with the virus.\nAIDS is one of the 10 leading causes of death in chil-\ndren between one and four years of age. The interval\nbetween exposure to HIV and the development of AIDS is\nshorter in children than in adults. Infants infected with HIV\nhave a 20-30% chance of developing AIDS within a year\nand dying before age three. In the remainder, AIDS pro-\ngresses more slowly; the average child patient survives to\nseven years of age. Some survive into early adolescence.\nCauses and symptoms\nBecause HIV destroys immune system cells, AIDS\nis a disease that can affect any of the body’s major organ\nsystems. HIV attacks the body through three disease\nprocesses: immunodeficiency, autoimmunity, and ner-\nvous system dysfunction.\nImmunodeficiency describes the condition in which",
+   "for Disease Control and Prevention (CDC) reported that\n120,223 (includes only those cases in areas that have confi-\ndential HIV reporting) in the United States are HIV-posi-\ntive, and 311,701 are living with AIDS (includes only those\ncases where vital status is known). Of these patients, 44%\nare gay or bisexual men, 20% are heterosexual intravenous\ndrug users, and 17% are women. In addition, approximate-\nly 1,000-2,000 children are born each year with HIV infec-\ntion. The World Health Organization (WHO) estimates that\n33 million adults and 1.3 million children worldwide were\nliving with HIV/AIDS as of 1999 with 5.4 million being\nnewly infected that year. Most of these cases are in the\ndeveloping countries of Asia and Africa.\nRisk factors\nAIDS can be transmitted in several ways. The risk\nfactors for HIV transmission vary according to category:\n• Sexual contact. Persons at greatest risk are those who\ndo not practice safe sex, those who are not monoga-\nmous, those who participate in anal intercourse, and\nthose who have sex with a partner with symptoms of\nadvanced HIV infection and/or other sexually trans-\nmitted diseases (STDs). In the United States and",
+   "HIV infection to the infant. HIV-infected mothers are\nadvised not to breastfeed in order to prevent transmission\nof the virus to the newborn.\nEfavirenz has been associated with a high frequency\nof skin rash, 27% in adults and 40% in children. Nevirap-\nine has been associated with severe liver damage and\nskin reactions. All of the non-nucleoside reverse tran-\nscriptase inhibitors are pregnancy category C, based on\nanimal studies.\nKEY TERMS\nAntiviral drugs —Medicines that cure or control\nvirus infections.\nBioavailability —A measure of the amount of drug\nthat is actually absorbed from a given dose.\nImmune system —The body’s natural defenses\nagainst disease and infection.\nInflammation —Pain, redness, swelling, and heat\nthat usually develop in response to injury or illness.\nInsomnia —A sleep disorder characterized by\ninability to either fall asleep or to stay asleep.\nMutates—Undergoes a spontaneous change in the\nmake-up of genes or chromosomes.\nPancreas—A gland located beneath the stomach.\nThe pancreas produces juices that help break down\nfood and secretes insulin that helps the body use\nsugar for energy.\nPregnancy category—A system of classifying drugs"
+  ],
+  "context_pages": [
+   88.0,
+   87.0,
+   317.0
+  ],
+  "top_rerank_score": 8.03,
+  "abstained": false,
+  "seconds": 3.1,
+  "condensed_query": "What is the percentage of children born to HIV-positive mothers who are infected with HIV?"
+ },
+ {
+  "id": "q03",
+  "question": "Where and in what year was Frederick Matthias Alexander born?",
+  "page": 117,
+  "reference_answer": "In 1869 in Tasmania, Australia.",
+  "key_phrases": [
+   "1869"
+  ],
+  "answerable": true,
+  "answer": "Frederick Matthias Alexander was born in 1869 in Tasmania, Australia.",
+  "contexts": [
+   "lems, repetitive strain injury, benefits during pregnancy\nand childbirth , help in applying physical therapy and\nrehabilitative exercises, improvements in strain caused by\ncomputer use, improvements in the posture and perfor-\nmance of school children, and improvements in vocal and\ndramatic performance among the benefits offered by the\ntechnique.\nDescription\nOrigins\nFrederick Matthias Alexander was born in 1869 in\nTasmania, Australia. He became an actor and Shake-\nspearean reciter, and early in his career he began to suffer\nfrom strain on his vocal chords. He sought medical atten-\ntion for chronic hoarseness, but after treatment with a\nrecommended prescription and extensive periods of rest,\nhis problem persisted.\nAlexander realized that his hoarseness began about\nan hour into a dramatic performance and reasoned that it\nwas something he did in the process of reciting that\ncaused him to lose his voice. Returning to his medical\ndoctor, Alexander told him of his observation. When the\ndoctor admitted that he didn’t know what Alexander was\ndoing to injure his vocal chords, Alexander decided to try\nand find out for himself.\nThus began a decade of self-observation and discov-",
+   "this release in daily activity, they may experience tight-\nness or soreness in the connective tissue. This is caused\nby the connective tissue adapting to the lengthened and\nreleased muscles and the expanded range of movement\nin the joints.\nOccasionally students may get light-headed during a\nlesson as contracted muscles release and effect the circu-\nlatory or respiratory functioning.\nForceful contraction of muscles and rigid postures\noften indicate suppression of emotion. As muscles\nrelease during or after an Alexander lesson, students may\nexperience strong surges of emotion or sudden changes\nin mood. In some cases, somatic memories surface,\nbringing to consciousness past injury or trauma. This can\ncause extreme anxiety, and referrals may be made by the\nteacher for counseling.\nResearch and general acceptance\nAlexander became well known among the intellectu-\nal, artistic, and medical communities in London, Eng-\nland, during the first half of the twentieth century.\nAmong Alexander’s supporters were John Dewey,\nAldous Huxley, Bernard Shaw, and renowned scientists\nRaymond Dart, G.E. Coghill, Charles Sherrington, and\nNikolaas Tinbergen.",
+   "doing to injure his vocal chords, Alexander decided to try\nand find out for himself.\nThus began a decade of self-observation and discov-\nery. Using as many as three mirrors to observe himself in\nthe act of reciting, normal speaking, and later standing,\nwalking, and sitting, Alexander managed to improve his\ncoordination and to overcome his vocal problems. One of\nhis most startling discoveries was that in order to change\nthe way he used his body he had to change the way he\nwas thinking, redirecting his thoughts in such a way that\nhe did not produce unnecessary tension when he attempt-\ned speech or movement. After making this discovery at\nthe end of the nineteenth century, Alexander became a\npioneer in body-mind medicine.\nAt first, performers and dancers sought guidance\nfrom Alexander to overcome physical complaints and\nto improve the expression and spontaneity of their\nperformances. Soon a great number of people sought\nhelp from his teaching for a variety of physical and\nmental disorders.\nThe Alexander technique is primarily taught one-\non-one in private lessons. Introductory workshops or\nworkshops for special applications of the technique",
+   "GEORGE GOODHEART (1918– )\nDr. George Goodheart was born in Detroit, Michi-\ngan, in 1918 and became a second-generation doctor of\nchiropractic. He graduated from the National College of\nChiropractic in 1939 and is recognized as the founder\nand developer of Applied Kinesiology. After he joined\nthe U.S. Air Force as an aviation cadet in World War II,\nhe received a promotion to major at the age of 22. He\nwas the youngest ever to attain that rank. He served in\nactive duty from 1941-1946 and continued as a mem-\nber of the Air Force Reserve until the mid-1950s.\nDr. Goodheart held numerous positions of distinc-\ntion during his career, including director of the National\nChiropractic Mutual Insurance Company and director\nfor the International College of Applied Kinesiology-\nU.S.A. He also lectured and taught throughout the Unit-\ned States, Japan, Europe, and Australia; and he was the\nofficial doctor of chiropractic for the Lake Placed Winter\nOlympic Games in 1980. He contributes to a variety of\ntrade publications on a regular basis.\nIn 1998 Dr. Goodheart received a Lifetime\nAchievement Award from the International College of\nKinesiology. Earlier, in 1987 he was honored with the"
+  ],
+  "context_pages": [
+   117.0,
+   118.0,
+   117.0,
+   357
+  ],
+  "top_rerank_score": 9.18,
+  "abstained": false,
+  "seconds": 3.4,
+  "condensed_query": "Where and when was Frederick Matthias Alexander born?"
+ },
+ {
+  "id": "q04",
+  "question": "What happens to the partial pressure of oxygen at 18,000 feet?",
+  "page": 146,
+  "reference_answer": "It drops to one-half its sea-level value.",
+  "key_phrases": [
+   "one-half"
+  ],
+  "answerable": true,
+  "answer": "At 18,000 feet (5,486 m), the partial pressure of oxygen drops to one-half its value at sea level, resulting in a substantially lower amount of oxygen available for an individual to inhale. This condition is known as hypoxia.",
+  "contexts": [
+   "Altitude sickness occurs because the partial pressure\nof oxygen decreases with altitude. (Partial pressure is a\nterm applied to gases that is similar to the way the term\nconcentration is applied to liquid solutions.) For instance,\nat 18,000 feet (5,486 m) the partial pressure of oxygen\ndrops to one-half its value at sea level and, therefore, there\nis a substantially lower amount of oxygen available for the\nindividual to inhale. This is known as hypoxia. Further-\nmore, since there is less oxygen to inhale, less oxygen\nreaches the blood. This is known as hypoxemia. These two\nconditions are the major factors that form the basis for all\nthe medical problems associated with altitude sickness.\nAs a person becomes hypoxemic, his natural\nresponse is to breathe more rapidly (hyperventilate). This\nis the body’s attempt to bring in more oxygen at a rapid\nrate. This attempt at alleviating the effects of the hypoxia\nat higher altitudes is known as acclimatization, and it\noccurs during the first few days. Acclimatization is a\nresponse that occurs in individuals who travel from lower\nto higher altitudes. There are groups of people who have\nlived at high altitudes (for example, in the Himalayan",
+   "Resources\nBOOKS\nVan de Graff, Kent M., and Stuart I. Fox. Concepts of Human\nAnatomy and Physiology. Dubuque, IA: Wm. C. Brown\nPublishers 1986.\nORGANIZATIONS\nAmerican Medical Association. 515 N. State St., Chicago, IL\n60612. (312) 464-5000. <http://www.ama-assn.org>.\nOTHER\n“When and Why an Autopsy is Ordered After Death.”Universi-\nty of Texas Lifetime Health Letter9, no.5 (May 1997): 4-5.\nJeffrey P. Larson, RPT\nAviation medicine\nDefinition\nAlso known as aerospace medicine, flight medicine,\nor space medicine, aviation medicine is a medical spe-\ncialty that focuses on the physical and psychological\nconditions associated with flying and space travel.\nPurpose\nSince flying airplanes and spacecraft involves great\nrisk and physical demands, such as changes in gravity\nand oxygen, pilots and astronauts need medical experts\nto protect their safety and the public’s safety.\nDescription\nPressure changes\nIn the United States, the Federal Aviation Adminis-\ntration (FAA) requires all pilots who fly above 14,500 ft\n(4,420 m) to be prepared for pressure changes caused by\nlower oxygen levels at high altitude. Pilots must either\nhave a pressurized cabin or access to an oxygen mask.",
+   "100% oxygen is a common first step. Secondary steps\noften include support of the cardiovascular system\nthrough drugs or other treatment, treatment of lung dis-\nease, transfusions, or administration of anecdotes for poi-\nsoning, as appropriate.\nPrognosis\nA good prognosis is dependent on the ability to treat\nthe underlying cause of the low oxygen levels. If cardio-\nvascular and respiratory systems can be supported ade-\nquately, recovery from the injury to the tissue is possible,\nalthough extent of injury to the brain can be difficult to\nassess. The exact amount of recovery varies with the\namount of injury sustained, where significant injury brings\na poorer prognosis. As recovery occurs, both psychologi-\ncal and neurological abnormalities may appear, persist,\nand can improve. Some problems seen after anoxia\ninclude mental confusion, personality changes, amnesia\nor other types of memory loss,hallucinations, and persis-\ntent myoclonus (involuntary contractions of the muscles).\nPrevention\nHypoxemic anoxia can be avoided by utilizing sup-\nplemental oxygen when in high altitudes and being\naware of the early symptoms of altitude sickness and",
+   "PERIODICALS\nDavidson, T. M., C. Murphy, and A. A. Jalowayski. “Smell\nImpairment. Can It Be Reversed?” Postgraduate Medicine\n98 (July 1995): 107-109, 112.\nJ. Ricker Polsdorfer, MD\nAnoxemia see Anoxia\nAnoxia\nDefinition\nAnoxia is a condition characterized by an absence of\noxygen supply to an organ or a tissue.\nDescription\nAnoxia results when oxygen is not being delivered to\na part of the body. If the condition does not involve total\noxygen deprivation, it is often called hypoxia, although\nthe two terms have been used interchangeably. A related\ncondition, anoxemia, occurs when the blood circulates\nbut contains a below normal amount of oxygen.\nThe five types of anoxia or hypoxia include hypox-\nemic, anemic, affinity, stagnant, and histotoxic. Hypox-\nemic anoxia happens when the oxygen pressure outside\nthe body is so low that the hemoglobin, the chemical\nwhich carries oxygen in the red blood cells (RBCs), is\nunable to become fully loaded with the gas. This results in\ntoo little oxygen reaching the tissues and can occur in suf-\nfocation when a person is at high altitude, where the pres-\nsure of oxygen in the air is much less than at sea level."
+  ],
+  "context_pages": [
+   146.0,
+   440.0,
+   230.0,
+   229.0
+  ],
+  "top_rerank_score": 7.41,
+  "abstained": false,
+  "seconds": 3.6,
+  "condensed_query": "What is the effect of altitude on the partial pressure of oxygen at 18,000 feet?"
+ },
+ {
+  "id": "q05",
+  "question": "What proportion of patients with amyloidosis have carpal tunnel syndrome?",
+  "page": 175,
+  "reference_answer": "One of four patients.",
+  "key_phrases": [
+   "one of four"
+  ],
+  "answerable": true,
+  "answer": "One of four patients with amyloidosis has carpal tunnel syndrome.",
+  "contexts": [
+   "hard, and kidney failure may result. It is not unusual for a\npatient to lose 20-25 pounds and develop a distaste for\nmeat, eggs, and other protein-rich foods. Cholesterol ele-\nvations that don’t respond to medication and protein in\nthe urine (proteinuria) are common.\nNervous system\nNervous system symptoms often appear in patients\nwith familial amyloidosis. Inflammation and degenera-\ntion of the peripheral nerves ( peripheral neuropathy )\nmay be present. One of four patients with amyloidosis\nhas carpal tunnel syndrome , a painful disorder that\ncauses numbness or tingling in response to pressure on\nnerves around the wrist. Amyloidosis that affects nerves\nto the feet can cause burning or numbness in the toes and\nsoles and eventually weaken the legs. If nerves control-\nling bowel function are involved, bouts of diarrhea\nalternate with periods of constipation . If the disease\naffects nerves that regulate blood pressure, patients may\nfeel dizzy or faint when they stand up suddenly.\nLiver and spleen\nThe most common symptoms are enlargement of\nthese organs. Liver function is not usually affected until\nquite late in the course of the disease. Protein accumula-",
+   "called granulomas; a disease called amyloidosis ,i n\nwhich a starchy substance called amyloid is deposited in\nabnormal places throughout the body, interfering with\nthe function of whatever structure it is present within; or\ninvasion of the adrenal glands by cancer.\nIn about 75% of all patients, Addison’s disease\ntends to be a very gradual, slowly developing disease.\nSignificant symptoms are not noted until about 90% of\nthe adrenal cortex has been destroyed. The most com-\nmon symptoms include fatigue and loss of energy,\ndecreased appetite, nausea, vomiting, diarrhea ,\nabdominal pain, weight loss, muscle weakness, dizzi-\nness when standing, dehydration , unusual areas of\ndarkened (pigmented) skin, and dark freckling. As the\ndisease progresses, the patient may appear to have very\ntanned, or bronzed skin, with darkening of the lining of\nthe mouth, vagina, and rectum, and dark pigmentation\nof the area around the nipples (aereola). As dehydration\nbecomes more severe, the blood pressure will continue\nto drop and the patient will feel increasingly weak and\nlight-headed. Some patients have psychiatric symp-\ntoms, including depression and irritability. Women lose",
+   "recurring fever)\n• granulomatous ileitis (inflammation of the small intes-\ntine)\n• Hodgkin’s disease (cancer of the lymphatic system)\n• leprosy\n• osteomyelitits (bacterial infection of bone and bone\nmarrow)\n• rheumatoid arthritis\nFamilial or hereditary amyloidosis is the only inher-\nited form of the disease. It occurs in members of most\nethnic groups, and each family has a distinctive pattern\nof symptoms and organ involvement. Hereditary amyloi-\ndosis is though to be autosomal dominant, which means\nthat only one copy of the defective gene is necessary to\ncause the disease. A child of a parent with familial amy-\nloidosis has a 50-50 chance of developing the disease.\nAmyloidosis can involve any organ or system in the\nbody. The heart, kidneys, gastrointestinal system, and\nnervous system are affected most often. Other common\nsites of amyloid accumulation include the brain, joints,\nliver, spleen, pancreas, respiratory system, and skin.\nCauses and symptoms\nThe cause of amyloidosis is unknown. Most patients\nhave gastrointestinal abnormalities, but other symptoms\nvary according to the organ(s) or system(s) affected by\nthe disease. Usually the affected organs are rubbery, firm,"
+  ],
+  "context_pages": [
+   175.0,
+   67.0,
+   174.0
+  ],
+  "top_rerank_score": 2.48,
+  "abstained": false,
+  "seconds": 3.1,
+  "condensed_query": "What is the proportion of patients with amyloidosis who develop carpal tunnel syndrome?"
+ },
+ {
+  "id": "q06",
+  "question": "Which drugs are ophthalmic anesthetics used to numb the eye?",
+  "page": 204,
+  "reference_answer": "Proparacaine and tetracaine.",
+  "key_phrases": [
+   "proparacaine"
+  ],
+  "answerable": true,
+  "answer": "The ophthalmic anesthetics used for ocular anesthesia are proparacaine and tetracaine. They are used to numb the eye before certain eye examinations, measuring eye pressure, or removing stitches or foreign objects from the eye. These drugs are to be given only by a trained health care professional.",
+  "contexts": [
+   "OPHTHALMIC ANESTHETICS. Other local anesthetics\nare designed for use in the eye. The ophthalmic anesthetics\nproparacaine and tetracaine are used to numb the eye\nbefore certain eye examinations. Eye doctors may also use\nthese medicines before measuring eye pressure or remov-\ning stitches or foreign objects from the eye. These drugs\nare to be given only by a trained health care professional.\nRecommended dosage\nThe recommended dosage depends on the type of\nlocal anesthetic and the purpose for which it is being\nused. When using a nonprescription local anesthetic, fol-\nlow the directions on the package. Questions concerning\nhow to use a product should be referred to a medical doc-\ntor, dentist, or pharmacist.\nPrecautions\nPeople who strongly feel that they cannot psycho-\nlogically cope with being awake and alert during certain\nprocedures may not be good candidates for local or\nregional anesthesia. Other medications may be given in\nconjunction with the anesthetic, however, to relieve anxi-\nety and help the patient relax.\nLocal anesthetics should be used only for the condi-\ntions for which they are intended. For example, a topical\nanesthetic meant to relieve sunburn pain should not be",
+   "Dental anesthetics (non-injectable)\nDental anesthetics should not be used if certain\nkinds of infections are present. Check package directions\nor check with a dentist or medical doctor if uncertain.\nDental anesthetics should be used only for temporary\npain relief. If problems such as toothache, mouth sores,\nor pain from dentures or braces continue, check with a\ndentist. Check with a doctor if sore throat pain is severe,\nlasts more than two days, or is accompanied by other\nsymptoms such as fever, headache, skin rash, swelling,\nnausea, or vomiting.\nPatients should not eat or chew gum while the mouth\nis numb from a dental anesthetic. There is a risk of acci-\ndently biting the tongue or the inside of the mouth. Also\nnothing should be eaten or drunk for one hour after\napplying a dental anesthetic to the back of the mouth or\nthroat, since the medicine may interfere with swallowing\nand may cause choking . If normal feeling does not\nreturn to the mouth within a few hours after receiving a\ndental anesthetic or if it is difficult to open the mouth,\ncheck with a dentist.\nOphthalmic anesthetics\nWhen anesthetics are used in the eye, it is important",
+   "check with a dentist.\nOphthalmic anesthetics\nWhen anesthetics are used in the eye, it is important\nnot to rub or wipe the eye until the effect of the anesthet-\nic has worn off and feeling has returned. Rubbing the eye\nwhile it is numb could cause injury.\nSide effects\nSide effects of regional or local anesthetics vary\ndepending on the type of anesthetic used and the way it is\nadministered. Anyone who has unusual symptoms fol-\nlowing the use of an anesthetic should get in touch with\nhis or her doctor immediately.\nParalysis after regional anesthesia, for example an\nepidural or spinal block, is extremely rare, but can occur.\nParalysis reportedly occurs even less frequently than\ndeaths due to general anesthesia.\nThere is a small risk of developing a severe\nheadache called a spinal headache following a spinal or\nepidural block. This headache is severe when the patient\nis upright and hardly felt when the patient lies down.\nThough rare, it can occur and can be treated by perform-\ning a blood patch, in which a small amount of the\npatient’s own blood is injected into the area in the back\nwhere the anesthetic was injected. The blood clots and",
+   "psychological comfort by not losing consciousness.\nDescription\nRegional anesthesia typically affects a larger area than\nlocal anesthesia, for example, everything below the waist.\nAs a result, regional anesthesia may be used for more\ninvolved or complicated surgical or medical procedures.\nRegional anesthetics are injected. Local anesthesia involves\nthe injection into the skin or muscle or application to the\nskin of an anesthetic directly where pain will occur. Local\nanesthesia can be divided into four groups: injectable, topi-\ncal, dental (non-injectable), and ophthalmic.\nLocal and regional anesthesia work by altering the\nflow of sodium molecules into nerve cells or neurons\nthrough the cell membrane. Exactly how the anesthetic\ndoes this is not understood, since the drug apparently\ndoes not bind to any receptor on the cell surface and does\nnot seem to affect the release of chemicals that transmit\nnerve impulses (neurotransmitters) from the nerve cells.\nIt is known, however, that when the sodium molecules do\nnot get into the neurons, nerve impulses are not generat-\ned and pain impulses are not transmitted to the brain. The\nduration of action of an anesthetic depends on the type"
+  ],
+  "context_pages": [
+   204.0,
+   205.0,
+   205.0,
+   203.0
+  ],
+  "top_rerank_score": 6.67,
+  "abstained": false,
+  "seconds": 3.4,
+  "condensed_query": "What are the ophthalmic anesthetics used for ocular anesthesia?"
+ },
+ {
+  "id": "q07",
+  "question": "When do pregnant women usually have their first ultrasound?",
+  "page": 233,
+  "reference_answer": "Between 8 and 12 weeks of gestation.",
+  "key_phrases": [
+   "8 and 12 weeks"
+  ],
+  "answerable": true,
+  "answer": "Pregnant women usually will have their first ultrasound anytime between 8 and 12 weeks of gestation.",
+  "contexts": [
+   "waves better. In certain cases, the technician may insert a\nplastic probe into the woman’s vaginal canal to get a\nclearer picture of the fetus. Early in pregnancy, the test\nmay need to be done with a full bladder.\nUnlike x rays, ultrasound is safe to use during preg-\nnancy. It does not cause any known side-effects that\nwould harm the mother or baby.\nPregnant women usually will have their first ultra-\nsound anytime between 8 and 12 weeks of gestation. In\nnormal cases, the technician is able to identify a fetal\nheartbeat, which appears as a flashing light on the screen.\nCloser to the due date, physicians use ultrasound to make\nsure the fetus is in the correct position to exit the birth\ncanal head first.\nSometimes an ultrasound will show that a fetus has\nstopped growing, or a gestational sac has formed without\na fetus, and a miscarriage has occurred. Later in pregnan-\ncy, it also may show that the child is in a breech position,\noriented feet first, which can cause a difficult labor.\nTests for birth defects\nMost obstetricians offer parents a variety of ways to\nfind out if their developing child might have birth\ndefects such as spina bifida and Down Syndrome . An",
+   "PERIODICALS\nParkey, Paula. “Birth Defects: Is Prenatal Screening Advis-\nable?” CBS HealthWatch(April, 2000). <http://www.\ncbshealthwatch.com/cx/viewarticle/214798>.\nORGANIZATIONS\nAmerican College of Obstetricians and Gynecologists.409 12th\nStreet SW, Washington, DC 20024-2188. (202) 638-5577.\n<http://www.acog.org>.\nMarch of Dimes Birth Defects Foundation. P.O. Box 1657,\nWilkes-Barre, PA 18703. 1-800-367-6630. <http://www.\nmodimes.org>.\nMelissa Knopper\nAntepartum testing\nDefinition\nAntepartum testing consists of a variety of tests per-\nformed late in pregnancy to verify fetal well-being, as\njudged by the baby’s heart rate and other characteristics.\nAntepartum tests include the nonstress test (NST), bio-\nphysical profile, and contraction stress test (CST).\nPurpose\nAntepartum testing is performed after 32 weeks of\npregnancy so that the couple and the doctor can be\nKEY TERMS\nUltrasound— A device that records sound waves\nas they bounce off a developing fetus to create an\nimage, which is projected onto a large computer\nscreen\nBreech position —When a child is oriented feet\nfirst in the mother’s uterus just before delivery.\nAlpha fetoprotein screen— A test that measures the",
+   "not process sugar, can also cause birth defects in the child.\nAn abnormal amount of amniotic fluid may indicate or\ncause birth defects. Amniotic fluid is the liquid that sur-\nrounds and protects the unborn child in the uterus. Too lit-\ntle of this fluid can interfere with lung or limb develop-\nment. Too much amniotic fluid can accumulate if the\nfetus has a disorder that interferes with swallowing.\nDiagnosis\nIf there is a family history of birth defects or if the\nmother is over 35 years old, then screening tests can be\ndone during pregnancy to gain information about the\nhealth of the baby.\n• Alpha-fetoprotein test. This is a simple blood test that\nmeasure the level of a substance called alpha-fetopro-\ntein that is associated with some major birth defects. An\nabnormally high or low level may indicate the need for\nfurther testing.\n• Ultrasound. The use of sound waves to examine the\nshape, function, and age of the fetus is a common proce-\ndure. It can also detect many malformations, such as\nspina bifida, limb defects, and heart and kidney problems.\n• Amniocentesis. This test is usually done between the\n13th and 15th weeks of pregnancy. A small sample of",
+   "Some tests, such as amniocentisis, carry a small risk\nof a miscarriage or other complications that could harm\nthe mother or baby.\nDescription\nWomen who become pregnant undergo a wide vari-\nety of tests throughout the nine months before delivery.\nIn the early stages, physicians order blood tests to screen\nfor possible disorders or infections, such as human\nimmunodeficiency virus (HIV), which can pass from the\nmother to the fetus. Later, the focus shifts to checking on\nfetal well-being with a variety of technological tools\nsuch as ultrasound scans. Descriptions of the most com-\nmon tests and procedures used during pregnancy are\nlisted below.\nWhen a woman first learns she is pregnant, her\nphysician will run a series of routine urine and blood\ntests to determine her blood type, check for anemia and\ngestational diabetes, make sure she is immune to rubel-\nla (German measles ) and check for infectious diseases\nlike HIV , hepatitis, chlamydia or syphilis . Physicians\nalso usually do pelvic exam to screen for cervical can-\ncer and check the patient’s blood pressure. As the preg-\nnancy progresses, more tests will follow.\nUltrasound\nUltrasound is a device that records sound waves as"
+  ],
+  "context_pages": [
+   233.0,
+   234.0,
+   505.0,
+   232
+  ],
+  "top_rerank_score": 4.91,
+  "abstained": false,
+  "seconds": 2.9,
+  "condensed_query": "When is the typical timing for the first ultrasound during pregnancy?"
+ },
+ {
+  "id": "q08",
+  "question": "Why should patients taking some antirheumatic drugs have regular blood counts?",
+  "page": 320,
+  "reference_answer": "The drugs may reduce white blood cells, red blood cells, or both.",
+  "key_phrases": [
+   "regular blood counts"
+  ],
+  "answerable": true,
+  "answer": "Regular blood count monitoring is necessary for patients on antirheumatic medications because these drugs may cause serious blood problems by reducing the ability of the blood forming organs to produce blood cells. Additionally, some patients taking these medications may develop eye problems and multiple sclerosis.",
+  "contexts": [
+   "or other internal organs.\nTreatment\nMost cases of AP resolve completely without treat-\nment. Nonetheless, a hospital stay is required because of\nthe possibility of serious complications. Non-aspirin pain\nrelievers may be given for joint pain. Corticosteroids(like\nprednisone) are sometimes used, although not all special-\nists agree on their utility. Kidney involvement requires\nmonitoring and correction of blood fluids and electrolytes.\nPatients with severe kidney complications may\nrequire a kidney biopsy so that tissue can be analyzed.\nEven after all other symptoms subside, elevated levels of\nblood or protein in the urine may persist for months and\nrequire regular monitoring. Hypertension or kidney fail-\nure may develop months or even years after the acute\nphase of the disease. Kidney failure requires dialysis or\ntransplantation.\nPlasmapheresis , which removes antibodies from\nthe blood, has been tried for AP with mixed results.\nPrognosis\nMost people who develop AP become better on their\nown after several weeks. About half of all patients have\nat least one recurrence. Cases that do not have kidney\ncomplications usually have the best prognosis.\nResources\nPERIODICALS",
+   "of white blood cells, red blood cells, or both. Patients tak-\ning these drugs should have regular blood counts.\nEntanercept (Enbrel) may also cause blood prob-\nlems, and some patients who received this drug have\ndeveloped eye problems and multiple sclerosis. It is not\ncertain whether these reactions were caused by entaner-\ncept, but multiple sclerosis has been seen in patients tak-\ning other drugs which act against tumor necrosis factor.\nInteractions\nAntirheumatic drugs may interact with a variety of\nother medicines or other antirheumatic drugs. When this\nhappens, the effects of one or both of the drugs may\nchange, or the risk of side effects may be greater. Anyone\nwho takes this type of drug should inform the prescribing\nphysician about any other medication he or she is taking.\nAmong the drugs that may interact with antirheumatic\ndrugs are phenytoin (Dilantin), aspirin, sulfa drugs such\nas Bactrim and Gantrisin, tetracycline and some other\nantibiotics and cimetidine (Tagamet). NSAIDs such as\nibuprofen (Motrin, Advil) are also known to interact with\nother classes of antirheumatic drugs.\nResources\nORGANIZATION\nArthritis Foundation. 1300 W. Peachtree St., Atlanta, GA",
+   "who are not taking anti-inflammatory drugs, the bleeding\ntime test is not usually necessary.\nPrecautions\nBefore administering the test, patients should be\nquestioned about what medications they may be taking.\nSome medications will adversely affect the results of the\nbleeding time test. These medications include anticoagu-\nlants, diuretics , anticancer drugs , sulfonamides , thi-\nazide, aspirin and aspirin-containing preparations, and\nnonsteroidal anti-inflammatory drugs . The test may\nalso be affected by anemia (a deficiency in red blood\ncells). Since the taking of aspirin or related drugs are the\nmost common cause of prolonged bleeding time, no\naspirin should be taken two weeks prior to the test.\nGALE ENCYCLOPEDIA OF MEDICINE 2514\nBleeding time\nGEM -0433 to 0624 - B  10/22/03 6:08 PM  Page 514",
+   "or woman is using it at the time of conception. Anyone\nwho uses this drug and is sexually active should consult\nwith a physician about an effective birth control method.\nOther common side effects of antirheumatic drugs\ninclude abdominal cramps, diarrhea, dizziness, loss of\nappetite, headache , nausea, vomiting, fever and chills,\nand mouth sores. A variety of other side effects may\noccur. Anyone who has unusual symptoms while taking\nantirheumatic drugs should notify the treating physician.\nThe gold compounds may cause serious blood prob-\nlems by reducing the ability of the blood forming organs to\nproduce blood cells. These drugs may decrease the number\nGALE ENCYCLOPEDIA OF MEDICINE 2306\nAntirheumatic drugs\nGEM - 0001 to 0432 - A  10/22/03 1:42 PM  Page 306"
+  ],
+  "context_pages": [
+   123,
+   320.0,
+   527,
+   319.0
+  ],
+  "top_rerank_score": -1.35,
+  "abstained": false,
+  "seconds": 3.9,
+  "condensed_query": "Why is regular blood count monitoring necessary for patients on antirheumatic medications?"
+ },
+ {
+  "id": "q09",
+  "question": "How are picture boards used in language rehabilitation?",
+  "page": 349,
+  "reference_answer": "Pictures of everyday objects and activities are placed together and the person points to them to communicate ideas.",
+  "key_phrases": [
+   "picture boards"
+  ],
+  "answerable": true,
+  "answer": "Picture boards are utilized in language rehabilitation by having pictures of everyday objects and activities placed together, allowing the individual to point to certain pictures to convey ideas and communicate with others.",
+  "contexts": [
+   "names of the objects may also be repetitively spoken\naloud as part of an exercise and practice routine.\n• Picture boards. Pictures of everyday objects and activi-\nties are placed together, and the individual points to\ncertain pictures to convey ideas and communicate with\nothers.\n• Workbooks. Reading and writing exercises are used to\nsharpen word recall and regain reading and writing\nabilities. Hearing comprehension is also redeveloped\nusing these exercises.\n• Computers. Computer software can be used to improve\nspeech, reading, recall, and hearing comprehension by,\nfor example, displaying pictures and having the indi-\nvidual find the right word.\nPrognosis\nThe degree to which an individual can recover lan-\nguage abilities is highly dependent on how much brain\ndamage occurred and the location and cause of the origi-\nnal brain injury. Other factors include the individual’s\nage, general health, motivation and willingness to partici-\npate in speech therapy, and whether the individual is left\nor right handed. Language areas may be located in both\nthe left and right hemispheres in left-handed individuals.\nLeft-handed individuals are, therefore, more likely to",
+   "py typically allows patients to gain some level of insight\ninto their feelings and lets them to work through these\nissues in a constructive manner. Art therapy is typically\npracticed with individual, group, or family psychothera-\npy (talk therapy). While a therapist may provide critical\nguidance for these activities, a key feature of effective art\ntherapy is that the patient/artist, not the therapist, directs\nthe interpretation of the artwork.\nArt therapy can be a particularly useful treatment\ntool for children, who frequently have limited language\nskills. By drawing or using other visual means to express\ntroublesome feelings, younger patients can begin to\naddress these issues, even if they cannot identify or label\nthese emotions with words. Art therapy is also valuable\nfor adolescents and adults who are unable or unwilling to\ntalk about thoughts and feelings.\nBeyond its use in mental health treatment, art thera-\npy is also used with traditional medicine to treat organic\ndiseases and conditions. The connection between mental\nand physical health is well documented, and art therapy\ncan promote healing by relieving stress and allowing the\npatient to develop coping skills.",
+   "stand what is being said or read. The individual\nmaintains the ability to speak, but speech may con-\ntain unnecessary or made-up words.\npy must begin as soon as possible following the injury.\nAlthough there are no medical or surgical procedures\ncurrently available to treat this condition, aphasia result-\ning from stroke or head injury may improve through the\nuse of speech therapy. For most individuals, however, the\nprimary emphasis is placed on making the most of\nretained language abilities and learning to use other\nmeans of communication to compensate for lost lan-\nguage abilities.\nSpeech therapy is tailored to meet individual needs,\nbut activities and tools that are frequently used include\nthe following:\n• Exercise and practice. Weakened muscles are exercised\nby repetitively speaking certain words or making facial\nexpressions, such as smiling.\n• Picture cards. Pictures of everyday objects are used to\nimprove word recall and increase vocabulary. The\nGALE ENCYCLOPEDIA OF MEDICINE 2 335\nAphasia\nGEM - 0001 to 0432 - A  10/22/03 1:42 PM  Page 335"
+  ],
+  "context_pages": [
+   349.0,
+   381.0,
+   348.0
+  ],
+  "top_rerank_score": 1.31,
+  "abstained": false,
+  "seconds": 3.1,
+  "condensed_query": "How are picture boards utilized in language rehabilitation?"
+ },
+ {
+  "id": "q10",
+  "question": "What does an arthroscope contain?",
+  "page": 378,
+  "reference_answer": "Magnifying lenses and glass-coated fibers that send light into the joint.",
+  "key_phrases": [
+   "magnifying lenses"
+  ],
+  "answerable": true,
+  "answer": "An arthroscope contains magnifying lenses, glass-coated fibers that send concentrated light into the joint, and a camera attached to it that allows the surgeon to see a clear image of the joint.",
+  "contexts": [
+   "anesthesia. Because of this, oxygen, suction, and moni-\ntoring equipment must be available. The patient’s cardiac\nstatus should always be monitored in the event that any\ncardiac abnormalities arise during the arthroscopy.\nDescription\nThe arthroscope is an instrument used to look direct-\nly into the joint. It contains magnifying lenses and glass-\ncoated fibers that send concentrated light into the joint. A\ncamera attached to the arthroscope allows the surgeon to\nsee a clear image of the joint. This image is then trans-\nferred to a monitor located in the operating room at the\ntime of the arthroscopy. This video technology is also\nimportant for documentation of the arthroscopic proce-\ndure. For example, if the surgeon decides after the arthro-\nscopic examination that a conventional approach to sur-\ngically expose or “open” the joint (arthrotomy) must be\nused, a good photographic record will be useful when the\nsurgeon returns to execute the final surgical plan.\nThe procedure requires the surgeon to make several\nsmall incisions (portals) through the skin’s surface into\nthe joint. Through one or two of the portals, a large-bore",
+   "of a joint. After making an incision about the size of a\nbuttonhole in the patient’s skin, a sterile sodium chloride\nsolution is injected to distend the joint. The arthroscope,\nan instrument the size of a pencil, is then inserted into the\njoint. The arthroscope has a lens and a lighting system\nthrough which the structures inside the joint are transmit-\nted to a miniature television camera attached to the end\nof the arthroscope. The surgeon uses irrigation and suc-\ntion to remove blood and debris from the joint before\nexamining it. Other incisions may be made in order to\nsee other parts of the joint or to insert additional instru-\nments. Looking at the interior of the joint on the televi-\nsion screen, the surgeon can then determine the amount\nor type of injury and, if necessary, take a biopsy speci-\nmen or repair or correct the problem. Arthroscopic\nsurgery can be used to remove floating bits of cartilage\nand treat minor tears and other disorders. When the pro-\ncedure is finished, the arthroscope is removed and the\njoint is irrigated. The site of the incision is bandaged.\nArthroscopic surgery is used to diagnose and treat\njoint problems, most commonly in the knee, but also in the",
+   "Arthroscopic surgery is used to diagnose and treat\njoint problems, most commonly in the knee, but also in the\nshoulder, elbow, ankle, wrist, and hip. Some of the most\ncommon joint problems seen with an arthroscope are:\n• inflammation in the knee, shoulder, elbow, wrist, or ankle\n• injuries to the shoulder (rotator cuff tendon tears,\nimpingement syndrome, and recurrent dislocations),\nknee (cartilage tears, wearing down of or injury to the\ncartilage cushion, and anterior cruciate ligament tears\nwith instability), and wrist (carpal tunnel syndrome)\n• loose bodies of bone and/or cartilage in the knee, shoul-\nder, elbow, ankle, or wrist\nGALE ENCYCLOPEDIA OF MEDICINE 2362\nArthroscopic surgery\nGEM - 0001 to 0432 - A  10/22/03 1:42 PM  Page 362"
+  ],
+  "context_pages": [
+   378.0,
+   375.0,
+   375.0
+  ],
+  "top_rerank_score": 2.57,
+  "abstained": false,
+  "seconds": 3.3,
+  "condensed_query": "What components are included in an arthroscope?"
+ },
+ {
+  "id": "q11",
+  "question": "How much more likely is a person with high cholesterol, high blood pressure and smoking to develop atherosclerosis?",
+  "page": 407,
+  "reference_answer": "Eight times more likely than someone with none of these risk factors.",
+  "key_phrases": [
+   "eight times"
+  ],
+  "answerable": true,
+  "answer": "A person who has all three of these risk factors—high cholesterol, high blood pressure, and cigarette smoking—is eight times more likely to develop atherosclerosis than is a person who has none.",
+  "contexts": [
+   "called lipoproteins also raise the risk of coronary artery\ndisease. These substances are the targets of much current\nresearch. The role of triglycerides, another fat that circu-\nlates in the blood, in forming atherosclerotic plaques is\nunclear. High levels of triglycerides are often associated\nwith diabetes, obesity, and low levels of high-density\nlipoproteins (HDL cholesterol). The more HDL (“good”)\ncholesterol, in the blood, the less likely is coronary artery\ndisease. These risk factors are all modifiable. Non-modi-\nfiable risk factors are heredity, sex, and age.\nRisk factors that can be changed:\n• Cigarette/tobacco smoke—Smoking increases both the\nchance of developing atherosclerosis and the chance of\ndying from coronary heart disease. Second hand smoke\nmay also increase risk.\n• High blood cholesterol—Cholesterol, a soft, waxy sub-\nstance, comes from foods such as meat, eggs, and other\nanimal products and is produced in the liver. Age, sex,\nheredity, and diet affect cholesterol. Total blood choles-\nterol is considered high at levels above 240 mg/dL and\nborderline at 200-239 mg/dL. High-risk levels of low-\ndensity lipoprotein (LDL cholesterol) begin at 130-159\nmg/dL.",
+   "can cause a heart attack if it completely blocks the\nblood flow in the heart (coronary) arteries. It can cause a\nstroke if it completely blocks the brain (carotid) arteries.\nAtherosclerosis can also occur in the arteries of the neck,\nkidneys, thighs, and arms, causing kidney failure or gan-\ngrene and amputation.\nCauses and symptoms\nAtherosclerosis can begin in the late teens, but it\nusually takes decades to cause symptoms. Some people\nexperience rapidly progressing atherosclerosis during\ntheir thirties, others during their fifties or sixties. Athero-\nsclerosis is complex. Its exact cause is still unknown. It is\nthought that atherosclerosis is caused by a response to\ndamage to the endothelium from high cholesterol , high\nblood pressure, and cigarette smoking. A person who has\nall three of these risk factors is eight times more likely to\ndevelop atherosclerosis than is a person who has none.\nPhysical inactivity, diabetes, and obesity are also risk\nfactors for atherosclerosis. High levels of the amino acid\nhomocysteine and abnormal levels of protein-coated fats\ncalled lipoproteins also raise the risk of coronary artery\ndisease. These substances are the targets of much current",
+   "borderline at 200-239 mg/dL. High-risk levels of low-\ndensity lipoprotein (LDL cholesterol) begin at 130-159\nmg/dL.\n• High triglycerides—Most fat in food and in the body\ntakes the form of triglycerides. Blood triglyceride lev-\nels above 400 mg/dL have been linked to coronary\nartery disease in some people. Triglycerides, however,\nare not nearly as harmful as LDL cholesterol.\n• High blood pressure—Blood pressure of 140 over 90 or\nhigher makes the heart work harder, and over time, both\nweakens the heart and harms the arteries.\n• Physical inactivity—Lack of exercise increases the risk\nof atherosclerosis.\n• Diabetes mellitus—The risk of developing atheroscle-\nrosis is seriously increased for diabetics and can be\nlowered by keeping diabetes under control. Most dia-\nbetics die from heart attacks caused by atherosclerosis.\n• Obesity—Excess weight increases the strain on the\nheart and increases the risk of developing atherosclero-\nsis even if no other risk factors are present.\nRisk factors that cannot be changed:\n• Heredity—People whose parents have coronary artery\ndisease, atherosclerosis, or stroke at an early age are at\nincreased risk. The high rate of severe hypertension"
+  ],
+  "context_pages": [
+   407.0,
+   407.0,
+   407.0
+  ],
+  "top_rerank_score": 2.47,
+  "abstained": false,
+  "seconds": 3.1,
+  "condensed_query": "What is the increased risk of developing atherosclerosis in individuals with hyperlipidemia, hypertension, and a history of tobacco use?"
+ },
+ {
+  "id": "q12",
+  "question": "What goes wrong in autoimmune disorders?",
+  "page": 436,
+  "reference_answer": "The immune system cannot distinguish self cells from invaders and attacks the body's own cells.",
+  "key_phrases": [
+   "cannot distinguish"
+  ],
+  "answerable": true,
+  "answer": "I don't have enough information in my reference material to answer that.",
+  "contexts": [
+   "Autoimmune disorders\nDefinition\nAutoimmune disorders are conditions in which a\nperson’s immune system attacks the body’s own cells,\ncausing tissue destruction.\nDescription\nAutoimmunity is accepted as the cause of a wide\nrange of disorders, and it is suspected to be responsible for\nmany more. Autoimmune diseases are classified as either\ngeneral, in which the autoimmune reaction takes place\nsimultaneously in a number of tissues, or organ specific, in\nwhich the autoimmune reaction targets a single organ.\nAutoimmune disorders include the following:\n• Systemic lupus erythematosus . A general autoim-\nmune disease in which antibodies attack a number of\ndifferent tissues. The disease recurs periodically and is\nseen mainly in young and middle-aged women.\n• Rheumatoid arthritis . Occurs when the immune sys-\ntem attacks and destroys the tissues that line bone joints\nand cartilage. The disease occurs throughout the body,\nalthough some joints may be more affected than others.\n• Goodpasture’s syndrome. Occurs when antibodies are\ndeposited in the membranes of both the lung and kid-\nneys, causing both inflammation of kidney glomerulus\n(glomerulonephritis) and lung bleeding. It is typically",
+   "affects the myelin sheath, which coats nerve cells. It\ncauses progressive muscle weakness and paralysis.\n• Multiple sclerosis . An autoimmune disorder that may\ninvolve a virus affects the central nervous system, caus-\ning loss of coordination and muscle control.\nCauses and symptoms\nTo further understand autoimmune disorders, it is\nhelpful to understand the workings of the immune sys-\ntem. The purpose of the immune system is to defend the\nbody against attack by infectious microbes (germs) and\nforeign objects . When the immune system attacks an\ninvader, it is very specific—a particular immune system\ncell will only recognize and target one type of invader.\nTo function properly, the immune system must not only\ndevelop this specialized knowledge of individual\ninvaders, but it must also learn how to recognize and\nnot destroy cells that belong to the body itself. Every\ncell carries protein markers on its surface that identifies\nit in one of two ways: what kind of cell it is (e.g. nerve\ncell, muscle cell, blood cell, etc.) and to whom that cell\nbelongs. These markers are called major histocompata-\nbility complexes (MHCs). When functioning properly,",
+   "its hormones. Levels of both cortisol and aldosterone\ndrop, and numerous functions throughout the body are\ndisrupted.\nAddison’s disease occurs in about four in every\n100,000 people. It strikes both men and women of all ages.\nCauses and symptoms\nThe most common cause of Addison’s disease is the\ndestruction and/or shrinking (atrophy) of the adrenal\ncortex. In about 70% of all cases, this atrophy is\nbelieved to occur due to an autoimmune disorder. In an\nautoimmune disorder, the immune system of the body,\nresponsible for identifying foreign invaders such as\nviruses or bacteria and killing them, accidentally begins\nto identify the cells of the adrenal cortex as foreign, and\ndestroy them. In about 20% of all cases, destruction of\nthe adrenal cortex is caused by tuberculosis . The\nremaining cases of Addison’s disease may be caused by\nfungal infections, such as histoplasmosis , coccidiomy-\ncosis, and cryptococcosis , which affect the adrenal\ngland by producing destructive, tumor-like masses\nGALE ENCYCLOPEDIA OF MEDICINE 2 53\nAddison’s disease\nGEM - 0001 to 0432 - A  10/22/03 1:41 PM  Page 53"
+  ],
+  "context_pages": [
+   435.0,
+   435.0,
+   66.0
+  ],
+  "top_rerank_score": 2.42,
+  "abstained": true,
+  "seconds": 2.9,
+  "condensed_query": "What are the pathophysiological mechanisms involved in autoimmune disorders?"
+ },
+ {
+  "id": "q13",
+  "question": "In bartonellosis, what percentage of the host's red blood cells can be destroyed?",
+  "page": 465,
+  "reference_answer": "Up to 90%.",
+  "key_phrases": [
+   "90%"
+  ],
+  "answerable": true,
+  "answer": "I don't have enough information in my reference material to answer that.",
+  "contexts": [
+   "cy caused by the destruction of the red blood cells.\nHost—The organism that harbors or nourishes\nanother organism (parasite). In bartonellosis, the\nperson infected with Bartonella basilliformis.\nVector—An organism, such as insects or rodents,\nthat can transmit disease to humans.\nMore than 7,000 people perished. Some survivors later\ndeveloped a skin disease, called verruga peruana (Peru-\nvian warts). These skin lesions were observed prior to\nthe 1871 outbreak—perhaps as far back as the pre-\nColumbian era—but a connection to Oroya fever was\nunknown. In 1885, a young medical researcher, Daniel\nCarrion, inoculated himself with blood from a lesion to\nstudy the course of the skin disease. When he became ill\nwith Oroya fever, the connection became apparent.\nOroya fever is often called Carrion’s disease in honor of\nhis fatal experiment.\nThe bacteria, Bartonella bacilliformis , was isolated\nby Alberto Barton in 1909, but wasn’t identified as the\ncause of the fever until 1940. The Bartonella genus\nincludes at least 11 bacteria species, four of which cause\nhuman diseases, including cat-scratch disease and\nbacillary angiomatosis . However, bartonellosis refers",
+   "by biting a new host, possibly a human. To pass on the\nparasites, the tick must be attached to the skin for 36-48\nhours. Once in the bloodstream, Babesia microti enters a\nred blood cell, reproduces by cell division, and destroys\nthe cell. Humans infected with Babesia microti produce\nantibodies that can be helpful in diagnosing the infection.\nCauses and symptoms\nBabesia microti live and divide within red blood\ncells, destroying the cells and causing anemia. The\nmajority of people who are infected have no visible\nsymptoms. In those who become ill, symptoms appear\none to six weeks following the tick bite. Because the\nticks are small, many patients have no recollection of a\ntick bite. The symptoms are flu-like and include tired-\nness, loss of appetite, fever, drenching sweats, and mus-\ncle pain. Nausea, vomiting, headache , shaking chills,\nblood in the urine, and depression can occur.\nPersons who are over 40 years old, have had their\nspleen removed (splenectomized), and/or have a serious\ndisease ( cancer, AIDS, etc.) are at a greater risk for\nsevere babesiosis. In severe cases of babesiosis, up to\n85% of the blood cells can be infected. This causes a",
+   "bloodstream or lesions can confirm the diagnosis.\nTreatment\nAntibiotics are the mainstay of bartonellosis treat-\nment. The bacteria are susceptible to several antibiotics,\nincluding chloramphenicol, penicillins , and aminogly-\ncosides. Blood transfusions may be necessary to treat the\nanemia caused by bartonellosis.\nPrognosis\nAntibiotics have dramatically decreased the fatality\nassociated with bartonellosis. Prior to the development of\nantibiotics, the fever was fatal in 40% of cases. With\nantibiotic treatment, that rate has dropped to 8%. Fatali-\nties can result from complications associated with severe\nanemia and secondary infections. Once the infection is\nhalted, an individual can recover fully.\nPrevention\nAvoiding sandfly bites is the primary means of pre-\nvention. Sandfly eradication programs have been helpful\nin decreasing the sandfly population, and insect repellant\ncan be effective in preventing sandfly bites.\nResources\nBOOKS\nDaly, Jennifer S. “Bartonella Species.” In Infectious Diseases.\n2nd ed. Ed. Sherwood F. Gorbach, John S. Bartlett, and\nNeil R. Blacklow. Philadelphia: W. B. Saunders Co., 1998.\nPERIODICALS\nAlexander, Bruce. “A Review of Bartonellosis in Ecuador and",
+   "calculate the hematocrit and the red blood cell indices\n(measures of the size and hemoglobin content of the red\nblood cells). Technologists then examine a stained blood\nsmear under the microscope to identify any abnormali-\nties in the appearance of the red blood cells and to report\nthe types and percentages of white blood cells observed.\nThe red blood cell (RBC) count determines the total\nnumber of red cells (erythrocytes) in a sample of blood.\nThe red cells, the most numerous of the cellular ele-\nments, carry oxygen from the lungs to the body’s tissues.\nHemoglobin (Hgb) is the protein-iron compound in the\nred blood cells that enables them to transport oxygen. Its\nconcentration corresponds closely to the RBC count.\nAlso closely tied to the RBC and hemoglobin values is\nthe hematocrit (Hct), which measures the percentage of\nred blood cells in the total blood volume. The hematocrit\n(expressed as percentage points) is normally about three\ntimes the hemoglobin concentration (reported as grams\nper deciliter).\nRed blood cell indices provide information about the\nsize and hemoglobin content of the red cells. They are\nuseful in differentiating types of anemias. The indices"
+  ],
+  "context_pages": [
+   464.0,
+   446.0,
+   465.0,
+   534.0
+  ],
+  "top_rerank_score": 0.96,
+  "abstained": true,
+  "seconds": 2.8,
+  "condensed_query": "What percentage of red blood cells can be destroyed in bartonellosis?"
+ },
+ {
+  "id": "q14",
+  "question": "How is a sample collected in a drill bone biopsy?",
+  "page": 552,
+  "reference_answer": "After local anesthetic, a needle is turned in a half-circle to extract a core sample from the bone.",
+  "key_phrases": [
+   "half-circle"
+  ],
+  "answerable": true,
+  "answer": "In a drill biopsy, after the skin covering the bone has been cleansed and the patient is given a local anesthetic, the doctor waits until the area is numb. The surgeon then turns the needle in a half-circle to extract a sample from the core of the bone, which is drawn into the hollow stem of the biopsy needle. The sample is then sent to a laboratory for examination under a microscope.",
+  "contexts": [
+   "A drill biopsy is generally used to obtain a small\nspecimen. After the skin covering the bone has been\ncleansed with an antiseptic and shaved, the patient is\ngiven a local anesthetic. The doctor will not begin the\nprocedure until the anesthetic has numbed the area from\nwhich the bone is to be removed, but the patient may feel\npressure or mild pain when the needle pierces the bone.\nThe surgeon turns the needle in a half-circle to extract a\nsample from the core, or innermost part, of the bone. The\nsample is drawn into the hollow stem of the biopsy nee-\ndle. The sample is then sent to a laboratory, where it is\nexamined under a microscope.\nAn open biopsy is used when a larger specimen is\nneeded. After the area covering the bone has been\ncleansed with an antiseptic and shaved, the patient is\ngiven a general anesthetic. After the anesthetic takes\neffect and the patient is unconscious, the surgeon makes\nan incision and removes a bone specimen. The specimen\nis sent to the laboratory for immediate analysis. Results\nof that analysis may indicate that additional surgery\nshould be performed right away.\nPreparation\nNo special preparation is needed for a drill biopsy,",
+   "the cortex, or outer covering of the bone. At least half a\nteaspoon of marrow is withdrawn from the bone by a\nsyringe attached to the needle. The patient may experi-\nence discomfort when the needle is inserted or when the\nmarrow is aspirated. If more marrow is needed, the nee-\ndle is repositioned slightly, a new syringe is attached, and\na second sample is taken. The samples are transferred\nfrom the syringes to slides and vials, then sent to a labo-\nratory for analysis.\nBone marrow biopsy may be performed immediately\nbefore or after bone marrow aspiration. The procedure uti-\nlizes a special large-bore needle that is used to drill out a\ncore of marrow. In bone marrow biopsy, the needle is\ninserted, rotated from side to side, withdrawn, and reinsert-\ned at a different angle. This procedure is repeated if needed\nuntil a small core, about 0.4 inches (1 cm) long, is separat-\ned from the bone marrow. The needle is again removed,\nand a piece of fine wire threaded through its tip transfers\nthe specimen onto sterile gauze. The patient may feel dis-\ncomfort or pressure when the needle is inserted and experi-\nence a brief, pulling sensation when the marrow is with-",
+   "growth stimulation depends on the type, location, and\nseverity of the fracture and the age and general health of\nthe patient.\nResources\nPERIODICALS\nMayo Clinic. “Fractures - Treatment Methods are Tailored to\nthe Break.” Mayo Clinic Health Letter 14, no. 4\n(Apr.1996):1-3.\nTish Davidson\nBone infection see Osteomyelitis\nBone marrow aspiration \nand biopsy\nDefinition\nBone marrow aspiration, also called bone marrow\nsampling, is the removal by suction of fluid from the\nsoft, spongy material that lines the inside of most bones.\nBone marrow biopsy, or needle biopsy, is the removal of\na small piece of bone marrow.\nKEY TERMS\nAnode—The positive electrode to which an elec-\ntromagnetic current flows.\nCathode—The negative electrode from which an\nelectromagnetic current flows.\nPurpose\nBone marrow aspiration is used to:\n• pinpoint the cause of abnormal blood test results\n• confirm a diagnosis or check the status of severe ane-\nmia (abnormally low numbers of red blood cells in the\nbloodstream) of unknown cause, or other irregularities\nin the way blood cells are produced or become mature\n• evaluate abnormalities in the blood’s ability to store\niron\n• diagnose infection\nBone marrow biopsy is used to:"
+  ],
+  "context_pages": [
+   552.0,
+   561.0,
+   560.0
+  ],
+  "top_rerank_score": 6.45,
+  "abstained": false,
+  "seconds": 5.8,
+  "condensed_query": "What is the procedure for collecting a sample in a drill bone biopsy?"
+ },
+ {
+  "id": "q15",
+  "question": "Why do brain biopsy patients usually stay in hospital for a few days?",
+  "page": 581,
+  "reference_answer": "General anesthesia is required.",
+  "key_phrases": [
+   "few days"
+  ],
+  "answerable": true,
+  "answer": "I don't have enough information in my reference material to answer that.",
+  "contexts": [
+   "should be performed right away.\nPreparation\nNo special preparation is needed for a drill biopsy,\nbut a patient must fast for at least 12 hours before an\nopen biopsy.\nAftercare\nPain medication will be prescribed after a biopsy,\nand vital signs will be monitored until they return to nor-\nmal. Most patients can go home in about an hour. If bone\nwas removed from the spine, the patient may stay in the\nhospital overnight. The surgical site must be kept clean\nand dry for 48 hours, and the patient’s doctor should be\nnotified if any of these symptoms appear:\n•f e v e r\n• headache\n• pain on movement\n• inflammation or pus near the biopsy site\n• bleeding through the bandage at the biopsy site\nRisks\nRisks include bone fracture, injury to nearby tissue,\nand infection. Bleeding is a rare complication. Factors\nthat increase risk include:\n• stress\n• obesity\n• poor nutrition\nKEY TERMS\nBiopsy—Removal and examination of tissue to\ndetermine if cancer is present.\nOsteomyelitis —An infection of the bone that is\nusually treated with antibiotics but sometimes\nrequires surgery.\nOsteoporosis—Thinning and loss of bone tissue.\n• chronic illness\n• some medications\n• mind-altering drugs\nNormal results",
+   "concern. Either x ray or ultrasound guidance is used. The\npatient is awake and usually sitting up.\nThere are two types of breast biopsy considered\nhere, excisional and incisional. An excisional biopsy is a\nsurgical procedure, where the entire area of concern and\nsome surrounding tissue is removed. It is usually done as\nan outpatient procedure, in a hospital or free standing\nsurgery center. The patient may be awake, and is some-\ntimes given medication to make her drowsy. The area to\nbe operated on is numbed with local anesthetic. Infre-\nquently, general anesthesia is used.\nAn excisional biopsy itself usually takes under one\nhour. The total amount of time spent at the facility\ndepends on the type of anesthesia used, whether a needle\nlocalization was done, and the extent of the surgery.\nIf a mass is very large, an incisional biopsy may be\nperformed. In this case only a portion of the area is\nremoved and sent for analysis. The procedure is the same\nas an excisional biopsy in other respects.\nNeedle biopsy\nA needle biopsy removes part of the suspicious area\nfor examination. There are two types, aspiration biopsy\n(using a fine needle), and large core needle biopsy. Either",
+   "the bone biopsy must be told about any prescription and\nover-the-counter medications the patient is taking, and\nabout allergies or reactions the patient has had to anes-\nthetics or pain relievers. Special care must be taken with\npatients who have experienced bleeding problems.\nDescription\nA bone biopsy involves using a special drill or other\nsurgical instruments to remove bone from the patient’s\nbody. The procedure usually lasts about 30 minutes and\nmay be performed in the hospital, a doctor’s office, or a\nsurgical center.\nGALE ENCYCLOPEDIA OF MEDICINE 2538\nBone biopsy\nGEM -0433 to 0624 - B  10/22/03 6:08 PM  Page 538"
+  ],
+  "context_pages": [
+   552.0,
+   588.0,
+   551.0
+  ],
+  "top_rerank_score": -1.6,
+  "abstained": true,
+  "seconds": 3.0,
+  "condensed_query": "What is the typical hospital stay duration for patients undergoing a brain biopsy and the reasons for it?"
+ },
+ {
+  "id": "q16",
+  "question": "How is bronchiectasis diagnosed?",
+  "page": 610,
+  "reference_answer": "Chest x ray, CT scans and sputum culture.",
+  "key_phrases": [
+   "sputum"
+  ],
+  "answerable": true,
+  "answer": "The diagnostic methods for bronchiectasis include chest x-rays, which may reveal evidence of bronchiectasis, and CT scans, which are particularly good at revealing the thick, dilated bronchial walls. Sputum needs to be collected and cultured to examine it microscopically for the specific type of organism responsible for infection. A careful search for other underlying diseases is also important.",
+  "contexts": [
+   "late reaction to the skin test, in which a red, sore,\nswollen area develops about six to eight hours after the\ninitial reaction.\nAspergillus can sometimes be seen under a micro-\nscope slide made from the patient’s sputum, but the diag-\nnosis is considered definite only when the fungus is cul-\ntured in the laboratory. Aspergillus is easy to culture, and\ncan be identified when it is stained with periodic acid-\nSchiff (PAS), Calcofluor, or potassium hydroxide (KOH)\npreparations.\nDiagnostic imaging\nChest x rays and CT scans are used to check for the\npresence of fluid accumulation in the lungs and signs of\nbronchiectasis.\nTreatment\nABPA is usually treated with prednisone (Meti-\ncorten) or other corticosteroids taken by mouth, and\nwith bronchodilators.\nAntifungal drugs are not used to treat ABPA because\nit is caused by an allergic reaction to Aspergillus rather\nthan by direct infection of tissue.\nFollow-up care\nPatients with ABPA should be given periodic\ncheckups with chest x rays and a spirometer test. A\nspirometer is an instrument that evaluates the patient’s\nlung capacity.\nPrognosis\nMost patients with ABPA respond well to corticos-",
+   "National Organization for Rare Disorders. P.O. Box 8923, New\nFairfield, CT 06812-8923. (800) 999-6673. <http://www.\nrarediseases.org>.\nKEY TERMS\nAntifungal —A medicine used to treat infections\ncaused by a fungus.\nAntigen —A substance that stimulates the produc-\ntion of antibodies.\nBronchiectasis —A disorder of the bronchial tubes\nmarked by abnormal stretching, enlargement, or\ndestruction of the walls. Bronchiectasis is usually\ncaused by recurrent inflammation of the airway and\nis a diagnostic criterion of ABPA.\nBronchodilator —A medicine used to open up the\nbronchial tubes (air passages) of the lungs.\nEosinophil —A type of white blood cell containing\ngranules that can be stained by eosin (a chemical\nthat produces a red stain).\nEosinophilia—An abnormal increase in the number\nof eosinophils in the blood.\nHemoptysis—The coughing up of large amounts of\nblood. Hemoptysis can occur as a complication of\nABPA.\nHypersensitivity —An excessive response by the\nbody to a foreign substance.\nImmunoglobulin E (IgE)—A type of protein in blood\nplasma that acts as an antibody to activate allergic\nreactions. About 50% of patients with allergic disor-",
+   "Diagnosis\nChest x ray may reveal evidence of bronchiectasis,\nand CT scans are particularly good at revealing the thick,\ndilated bronchial walls of bronchiectasis. Sputum will\nneed to be collected and cultured (grown in a laboratory\ndish), in order to examine it microscopically for the spe-\ncific type of organism responsible for infection. A careful\nsearch for other underlying diseases is important, look-\ning in particular for ciliary abnormalities, cystic fibrosis,\nor immunoglobulin deficiencies.\nTreatment\nTreatment should involve efforts to resolve any\nunderlying disorder. Infections will require antibiotics ,\nobstruction may require the removal of a foreign object or\ntumor. Medications are available to help thin the sputum,\nso that it can be more effectively coughed up. Rhythmic\nclapping on the chest and back, while the patient assumes\na number of positions (head down, primarily), may help\nthe lungs to drain more effectively. This is called chest\nphysical therapy, or percussion and postural drainage.\nWhen a particular area of the lung is constantly and\nseverely infected, surgery may be needed to remove it. When\nbleeding occurs from irritated bronchial tubes and over-",
+   "oli). In bronchiectasis, the diameter of the bronchi is\nunusually large. Examination of the walls of the bronchial\ntubes reveals destruction of the normal structural elements,\nwith replacement by scar tissue. Pus collects within the\nbronchi, and the normal flow of oxygen into the lungs, and\ncarbon dioxide out of the lungs (air exchange) is impaired.\nThe bronchi show signs of inflammation, with swelling\nand invasion by a variety of immune cells. The inflamed\nareas show signs of increased growth of blood vessels. The\narea of the lung which should be served by a diseased\nbronchial tube is also prone to inflammation and infection.\nCauses and symptoms\nPrior to the widespread use of immunizations,\nbronchiectasis was often the result of a serious infection\nwith either measles or whooping cough . Currently,\nviruses that cause influenza (flu) or influenza-like syn-\ndromes, as well as a number of bacteria may precede the\ndevelopment of bronchiectasis. Patients who have been\ninfected with tuberculosis or the virus which causes\nAIDS (HIV or human immunodeficiency virus) also\nhave an increased chance of bronchiectasis.\nA number of pre-existing conditions may cause an"
+  ],
+  "context_pages": [
+   121.0,
+   122.0,
+   610.0,
+   609.0
+  ],
+  "top_rerank_score": 6.23,
+  "abstained": false,
+  "seconds": 3.0,
+  "condensed_query": "What are the diagnostic methods for bronchiectasis?"
+ },
+ {
+  "id": "x01",
+  "question": "What is the capital of France?",
+  "page": null,
+  "reference_answer": "Should decline: not covered by the book.",
+  "key_phrases": [],
+  "answerable": false,
+  "answer": "I don't have enough information in my reference material to answer that.",
+  "contexts": [
+   "Source: Medical_book.pdf | Page: 4\n\nIntroduction.................................................... ix\nAdvisory Board.............................................. xi\nContributors ................................................. xiii\nEntries\nVolume 1: A-B.............................................. 1\nVolume 2: C-F.......................................... 625\nVolume 3: G-M....................................... 1375\nVolume 4: N-S........................................ 2307\nVolume 5: T-Z........................................ 3237\nOrganizations ............................................ 3603\nGeneral Index............................................ 3625\nGALE ENCYCLOPEDIA OF MEDICINE 2 V\nCONTENTS",
+   "ever, remains largely unsupported by the medical estab-\nlishment. The American Medical Association has been\nresistant to researching it, as it is based on concepts very\ndifferent from the Western scientific model.\nSeveral forms of acupuncture are being used today in\nAmerica. Japanese acupuncture uses extremely thin nee-\ndles and does not incorporate herbal medicine in its prac-\ntice. Auricular acupuncture uses acupuncture points only\non the ear, which are believed to stimulate and balance\ninternal organs. In France, where acupuncture is very pop-\nular and more accepted by the medical establishment, neu-\nrologist Paul Nogier developed a system of acupuncture\nbased on neuroendocrine theory rather than on traditional\nChinese concepts, which is gaining some use in America.\nBasic ideas of Chinese medicine\nChinese medicine views the body as a small part of\nthe universe, and subject to universal laws and principles\nof harmony and balance. Chinese medicine does not\ndraw a sharp line, as Western medicine does, between\nmind and body. The Chinese system believes that emo-\ntions and mental states are every bit as influential on dis-\nease as purely physical mechanisms, and considers fac-",
+   "of essential oils and their healing and antiseptic properties,\nin his 1964 book Aromatherapie, traitement des maladies\npar les essences des plantes, which popularized the use of\nessential oils for medical and psychiatric treatment through-\nout France. Later, French biochemist Mauguerite Maury\npopularized the cosmetic benefits of essential oils, and in\n1977 Robert Tisserand wrote the first English language\nbook on the subject,The Art of Aromatherapy, which intro-\nduced massage as an adjunct treatment to aromatherapy and\nsparked its popularity in the United Kingdom.\nIn aromatherapy, essential oils are carefully selected\nfor their medicinal properties. As essential oils are\nabsorbed into the bloodstream through application to the\nskin or inhalation, their active components trigger certain\npharmalogical effects (e.g., pain relief).\nIn addition to physical benefits, aromatherapy has\nstrong psychological benefits. The volatility of an oil, or\nthe speed at which it evaporates in open air, is thought to\nbe linked to the specific psychological effect of an oil. As\na rule of thumb, oils that evaporate quickly are consid-\nered emotionally uplifting, while slowly-evaporating oils",
+   "Source: Medical_book.pdf | Page: 288"
+  ],
+  "context_pages": [
+   4.0,
+   54.0,
+   362,
+   288.0
+  ],
+  "top_rerank_score": -9.14,
+  "abstained": true,
+  "seconds": 1.9,
+  "condensed_query": "What is the capital of France?"
+ },
+ {
+  "id": "x02",
+  "question": "How do I configure a Kubernetes cluster?",
+  "page": null,
+  "reference_answer": "Should decline: not covered by the book.",
+  "key_phrases": [],
+  "answerable": false,
+  "answer": "I don't have enough information in my reference material to answer that.",
+  "contexts": [
+   "Source: Medical_book.pdf | Page: 4\n\nIntroduction.................................................... ix\nAdvisory Board.............................................. xi\nContributors ................................................. xiii\nEntries\nVolume 1: A-B.............................................. 1\nVolume 2: C-F.......................................... 625\nVolume 3: G-M....................................... 1375\nVolume 4: N-S........................................ 2307\nVolume 5: T-Z........................................ 3237\nOrganizations ............................................ 3603\nGeneral Index............................................ 3625\nGALE ENCYCLOPEDIA OF MEDICINE 2 V\nCONTENTS",
+   "Dollinger, Malin, et al. Everyone’s Guide to Cancer Therapy:\nHow Cancer is Diagnosed, Treated, and Managed Day to\nDay. 3rd ed. Kansas City: Andres & McMeel, 1998.\nMorra, Marion E., and Eve Potts. Choices: The New, Most Up-\nTo-Date Sourcebook for Cancer Information.New York:\nAvon Books, 1994.\nMurphy, Gerald P., Lois B. Morris, and Dianne Lange.\nInformed Decisions: The Complete Book of Cancer Diag-\nnosis, Treatment and Recovery.New York: Viking, 1997.\nORGANIZATIONS\nAmerican Cancer Society. 1599 Clifton Rd., NE, Atlanta, GA\n30329-4251. (800) 227-2345. <http://www.cancer.org>.\nAmerican Foundation for Urologic Disease. 300 W. Pratt St.,\nSuite 401. Baltimore, MD 21201. Phone: (800)-828-7866.\nCancer Research Institute. 681 Fifth Ave., New York, N.Y .\n10022. (800) 992-2623. <http://www.cancerresearch.org>.\nNational Cancer Institute. Building 31, Room 10A31, 31 Cen-\nter Drive, MSC 2580, Bethesda, MD 20892-2580. (800)\n422-6237. <http://www.nci.nih.gov>.\nNational Kidney and Urologic Diseases Information Clearing-\nhouse (NKUDIC). 3 Information Way, Bethesda, MD\n20892-3580. (800) 891-5388. <http://www.niddk.nih.\ngov/health/urolog/pubs/kuorg/kuorg.htm>.",
+   "Benzodiazepines are controlled drugs under federal\nlaw. Buspirone is not a controlled substance and has no\nestablished abuse potential.\nRecommended dosage\nBenzodiazepines should be administered 30 to 60\nminutes before exposure to the anticipated stress.\nDosage should be individualized to minimize sedation.\nThe normal dose of alprazolam is 0.25–0.5 mg. The\nusual dose of lorazepam is 2–3 mg. Doses may be repeat-\ned if necessary.\nBuspirone is initially dosed at 5 mg t.i.d. (3 times a\nday.) Increase the dosage 5 mg/day, at intervals of two to\nthree days, as needed. Do not exceed 60 mg/day. Two to\nthree weeks may be required before a satisfactory response\nis seen.\nPrecautions\nBenzodiazepines should not be used in patients with\npsychosis , acute narrow angle glaucoma , or liver dis-\nease. The drugs can act as respiratory depressants and\nshould be avoided in patients with respiratory conditions.\nBenzodiazepines are potentially addictive and should not\nbe administered to patients with substance abuse disor-\nders. Because benzodiazepines are sedative, they should\nbe avoided in patients who must remain alert. Their use\nfor periods over four months has not been documented.",
+   "affects the myelin sheath, which coats nerve cells. It\ncauses progressive muscle weakness and paralysis.\n• Multiple sclerosis . An autoimmune disorder that may\ninvolve a virus affects the central nervous system, caus-\ning loss of coordination and muscle control.\nCauses and symptoms\nTo further understand autoimmune disorders, it is\nhelpful to understand the workings of the immune sys-\ntem. The purpose of the immune system is to defend the\nbody against attack by infectious microbes (germs) and\nforeign objects . When the immune system attacks an\ninvader, it is very specific—a particular immune system\ncell will only recognize and target one type of invader.\nTo function properly, the immune system must not only\ndevelop this specialized knowledge of individual\ninvaders, but it must also learn how to recognize and\nnot destroy cells that belong to the body itself. Every\ncell carries protein markers on its surface that identifies\nit in one of two ways: what kind of cell it is (e.g. nerve\ncell, muscle cell, blood cell, etc.) and to whom that cell\nbelongs. These markers are called major histocompata-\nbility complexes (MHCs). When functioning properly,"
+  ],
+  "context_pages": [
+   4.0,
+   523.0,
+   245,
+   435.0
+  ],
+  "top_rerank_score": -10.84,
+  "abstained": true,
+  "seconds": 1.7,
+  "condensed_query": "How do I configure a Kubernetes cluster?"
+ },
+ {
+  "id": "x03",
+  "question": "Who won the 2018 FIFA World Cup?",
+  "page": null,
+  "reference_answer": "Should decline: not covered by the book.",
+  "key_phrases": [],
+  "answerable": false,
+  "answer": "I don't have enough information in my reference material to answer that.",
+  "contexts": [
+   "• cysts at the end of the spine\n• blockage in the esophagus or intestines\n• liver disease causing liver cells to die\n• defects in the abdominal wall\n• kidney or urinary tract defects or disease\n• brittle bone disease\nLevels may also be high if there is too little fluid in\nthe amniotic sac around the fetus, more than one devel-\noping fetus, or a pregnancy that is farther along than\nestimated.\nFor unknown reasons, abnormally low AFP may\nindicate that the fetus has an increased risk of Down\nsyndrome . Down syndrome is a condition that\nincludes mental retardation and a distinctive physical\nappearance linked to an abnormality of chromosome\n21 (called trisomy 21). If the screening test indicates\nan abnormally low AFP, amniocentesis is used to diag-\nnosis the problem. Abnormally low levels of AFP can\nalso occur when the fetus has died or when the mother\nis overweight.\nAFP is often part of a “triple check” blood test that\nanalyzes three substances as risk indicators of possible\nbirth defects: AFP, estriol, and human chorionic\ngonadotropin (HCG). When all three substances are mea-\nsured in the mother’s blood, the accuracy of the test\nresults increases.",
+   "Source: Medical_book.pdf | Page: 118",
+   "Source: Medical_book.pdf | Page: 484",
+   "Source: Medical_book.pdf | Page: 489"
+  ],
+  "context_pages": [
+   140.0,
+   118.0,
+   484.0,
+   489.0
+  ],
+  "top_rerank_score": -9.36,
+  "abstained": true,
+  "seconds": 1.4,
+  "condensed_query": "Who won the 2018 FIFA World Cup?"
+ }
+]

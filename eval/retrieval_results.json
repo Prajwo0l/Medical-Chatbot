@@ -1,0 +1,522 @@
+{
+ "dense": [
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q01"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q02"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q03"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q04"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q05"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q06"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q07"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 0.5,
+   "id": "q08"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q09"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q10"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q11"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q12"
+  },
+  {
+   "page@3": true,
+   "phrase@3": false,
+   "page@10": true,
+   "phrase@10": false,
+   "rr": 1.0,
+   "id": "q13"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q14"
+  },
+  {
+   "page@3": true,
+   "phrase@3": false,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 0.5,
+   "id": "q15"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q16"
+  }
+ ],
+ "dense+rerank": [
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q01"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q02"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q03"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q04"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q05"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q06"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q07"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q08"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q09"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q10"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q11"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q12"
+  },
+  {
+   "page@3": true,
+   "phrase@3": false,
+   "page@10": true,
+   "phrase@10": false,
+   "rr": 0.3333333333333333,
+   "id": "q13"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q14"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q15"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q16"
+  }
+ ],
+ "bm25-seed": [
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q01"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q02"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q03"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q04"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q05"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q06"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q07"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q08"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q09"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q10"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q11"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q12"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q13"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q14"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q15"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q16"
+  }
+ ],
+ "hybrid": [
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q01"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q02"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q03"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q04"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q05"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q06"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q07"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 0.5,
+   "id": "q08"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q09"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q10"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q11"
+  },
+  {
+   "page@3": false,
+   "phrase@3": false,
+   "page@10": false,
+   "phrase@10": false,
+   "rr": 0.0,
+   "id": "q12"
+  },
+  {
+   "page@3": true,
+   "phrase@3": false,
+   "page@10": true,
+   "phrase@10": false,
+   "rr": 1.0,
+   "id": "q13"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q14"
+  },
+  {
+   "page@3": true,
+   "phrase@3": false,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 0.5,
+   "id": "q15"
+  },
+  {
+   "page@3": true,
+   "phrase@3": true,
+   "page@10": true,
+   "phrase@10": true,
+   "rr": 1.0,
+   "id": "q16"
+  }
+ ]
+}
